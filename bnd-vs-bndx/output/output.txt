@@ -1,0 +1,10 @@
+Monthly returns 2013-07 to 2026-09 (159 months), market prices
+Correlation BND vs BNDX: 0.86
+Correlation with VT: BND 0.43, BNDX 0.43
+BND                  return 1.84%/yr  volatility 4.77%  max drawdown -17.3%
+BNDX                 return 2.31%/yr  volatility 4.05%  max drawdown -14.9%
+70% BND / 30% BNDX   return 1.99%/yr  volatility 4.43%  max drawdown -16.3%
+50% BND / 50% BNDX   return 2.08%/yr  volatility 4.26%  max drawdown -15.7%
+Whole portfolio, 80% VT and 20% bonds, rebalanced monthly:
+  80% VT / 20% BND                 return 9.39%/yr  volatility 11.72%  max drawdown -23.3%
+  80% VT / 13.3% BND / 6.7% BNDX   return 9.43%/yr  volatility 11.70%  max drawdown -23.2%
