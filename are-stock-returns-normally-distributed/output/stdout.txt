@@ -1,0 +1,9 @@
+daily n=26253 exkurt=17.0 skew=-0.46 >4SD 192 vs 1.66
+monthly exkurt=6.5  annual exkurt=1.25 skew=-1.05
+EWMA-scaled exkurt=5.9 min z=-15.5
+1987: -0.1741 z_full=-17.8 z_trailing=-20.7 z_ewma=-11.2
+clustering: 192 days, 33/101 years, windows share 0.807, 1941-86 10
+t df=2.48; mixture w=[0.82 0.18] sd=[0.0062 0.0216]; hill alpha=2.95
+implied down counts {"4": {"observed": 110, "normal": 0.8314651118448958, "student_t": 121.88881331449703, "mixture": 136.4357821551285}, "5": {"observed": 56, "normal": 0.007525463716544465, "student_t": 71.39268152556593, "mixture": 39.110886394444066}, "6": {"observed": 33, "normal": 2.590088544517459e-05, "student_t": 45.90302634157233, "mixture": 8.94805873950314}}
+acf {"returns": {"1": 0.0472731147351469, "5": 0.009460996651471482, "20": 0.016044544326978053, "60": -0.004050598072363749}, "absolute_returns": {"1": 0.29914732317260884, "5": 0.31109140766869303, "20": 0.2239144634347262, "60": 0.13795438893292383}}
+ex-US ['1990-07-02', '2026-10-30'] exkurt=7.3 >4SD 52 vs 0.60; US same window exkurt=10.2 >4SD 55

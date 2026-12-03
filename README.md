@@ -15,7 +15,8 @@ numpy, pandas, openpyxl and yfinance, and downloads its AQR and Yahoo inputs;
 `portable-alpha-and-return-stacking`, `factor-loadings-expected-returns` and
 `quant-investing-factor-risk-models` need numpy, pandas and yfinance;
 `random-stocks-vs-index-fund` needs numpy, pandas, openpyxl and yfinance;
-`mean-variance-optimization` needs numpy and scipy;
+`mean-variance-optimization`, `are-stock-returns-normally-distributed` and
+`gaussian-copula-2008-financial-crisis` need numpy and scipy;
 `r-squared-trap`, `most-stocks-lose-to-tbills` and `dividends-are-not-free-money`
 need numpy and matplotlib, and `safe-withdrawal-rate` and `tals-leverage-simulator`
 also need pandas; these five render Shorts and need ffmpeg for the video, and
@@ -62,13 +63,16 @@ python3 <folder>/<script>.py
 | `are-junk-bonds-worth-it` | [Are Junk Bonds Worth It? High Yield vs. Treasuries, Plus Commercial Paper and MBS](https://summitward.com/learn/are-junk-bonds-worth-it) | Vanguard high-yield, Treasury, investment-grade, GNMA and total bond funds against global stocks, January 1997 to September 2026: sleeve statistics, Newey-West regressions on stocks and Treasuries, 60/40 vs 60/20/20 vs 40/40/20 portfolios with same-volatility stock/Treasury mixes, stock down-year table, ETF robustness from 2007; and expected carry for HYG and USHY on November 25, 2026 from Moody's default and recovery rates (needs numpy, pandas and yfinance) |
 | `bnd-vs-bndx` | [BND vs BNDX](https://summitward.com/compare/bnd-vs-bndx) | Monthly correlation of BND and BNDX, July 2013 to September 2026, and the return, volatility and drawdown of BND/BNDX mixes and of an 80% VT / 20% bond portfolio with and without BNDX (needs numpy, pandas and yfinance) |
 | `tlt-vs-edv` | [TLT vs EDV](https://summitward.com/compare/tlt-vs-edv) | Ten-year total returns of TLT and EDV to the same end date (2015-2025) from dividend-adjusted market prices, with a check against each prospectus window (needs pandas and yfinance) |
+| `are-stock-returns-normally-distributed` | [Are Stock Returns Normally Distributed? What 100 Years of Daily Data Show](https://summitward.com/learn/are-stock-returns-normally-distributed) | Fat tails in Kenneth French's daily U.S. market returns, July 1926 to May 2026: days beyond 3 to 6 standard deviations against a normal, a fitted Student t and a two-state normal mixture; clustering; EWMA volatility scaling; Hill tail exponents; and a developed ex-U.S. check from 1990 |
+| `gaussian-copula-2008-financial-crisis` | [Did the Gaussian Copula Cause the 2008 Financial Crisis?](https://summitward.com/learn/gaussian-copula-2008-financial-crisis) | SciPy reference for the guide and its Copula Lab: Gaussian and Student t copula joint tails, t-copula tail dependence, and tranche expected losses for a 100-loan one-factor teaching model |
 
 ## Data sources
 
 - S&P 500, Baa corporate and 10-year Treasury annual returns: Aswath Damodaran,
   [Historical Returns on Stocks, Bonds and Bills](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html),
   NYU Stern. Used with attribution.
-- Developed ex-US and emerging market annual returns, and US size and
+- Developed ex-US and emerging market annual returns, daily US and
+  Developed ex-US market and factor returns, and US size and
   book-to-market, beta and variance portfolios and factors, and US
   book-to-market x operating profitability portfolios: Kenneth R. French,
   [Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html).
