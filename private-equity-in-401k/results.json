@@ -60,36 +60,106 @@
     "20y": 1.47,
     "25y": 2.29
   },
+  "cambridge_other_spread_pts": {
+    "MSCI World/ACWI": {
+      "10y": 1.15,
+      "15y": 3.09,
+      "20y": 3.38,
+      "25y": 3.4
+    },
+    "Russell 2000": {
+      "10y": 2.81,
+      "15y": 3.29,
+      "20y": 3.28,
+      "25y": 3.16
+    }
+  },
+  "decomposition_25y": {
+    "pe_vs_acwi": 3.4,
+    "pe_vs_r3000": 2.29,
+    "r3000_vs_acwi_mpme": 1.11
+  },
+  "forecasts": {
+    "aqr_2026": {
+      "U.S. buyouts (net of fees)": 4.2,
+      "U.S. large-cap equity": 3.9,
+      "Global equity": 4.2,
+      "U.S. small-cap equity": 5.1,
+      "U.S. private credit": 2.6,
+      "U.S. high yield": 2.7
+    },
+    "aqr_buyout_build": {
+      "gross_real": 7.1,
+      "all_in_fees": 3.5,
+      "net_bottom_up": 3.6,
+      "top_down_zero_alpha": 4.8
+    },
+    "aqr_buyout_minus_us_large": 0.3,
+    "aqr_buyout_minus_global": 0.0,
+    "aqr_2020_edge": 0.8,
+    "vanguard_2026": {
+      "Buyout": 8.0,
+      "U.S. equity": 4.0,
+      "Global equity": 5.0
+    },
+    "vanguard_buyout_minus_us_equity": 4.0,
+    "vanguard_buyout_minus_global_equity": 3.0
+  },
+  "fee_identity": {
+    "fee_gap_pts": [
+      0.24,
+      0.59
+    ],
+    "gross_sleeve_edge_pts": [
+      5.7,
+      7.45
+    ]
+  },
   "sensitivity_pct": {
     "Two points behind": {
       "edge_pts": -2.0,
       "10%": -4.2,
       "20%": -8.3
     },
-    "Cambridge 10-year spread": {
+    "Cambridge 10y vs Russell 3000": {
       "edge_pts": -0.36,
       "10%": -0.8,
       "20%": -1.6
     },
-    "Zero edge": {
+    "AQR 2026, buyouts vs global equity": {
       "edge_pts": 0.0,
       "10%": 0.0,
       "20%": 0.0
     },
-    "AQR forward estimate": {
-      "edge_pts": 0.8,
-      "10%": 1.8,
-      "20%": 3.6
+    "AQR 2026, buyouts vs U.S. large cap": {
+      "edge_pts": 0.3,
+      "10%": 0.7,
+      "20%": 1.3
     },
-    "Cambridge 20-year spread": {
-      "edge_pts": 1.47,
-      "10%": 3.3,
-      "20%": 6.7
+    "Cambridge 10y vs MSCI ACWI": {
+      "edge_pts": 1.15,
+      "10%": 2.5,
+      "20%": 5.2
     },
-    "Cambridge 25-year spread": {
+    "Cambridge 25y vs Russell 3000": {
       "edge_pts": 2.29,
       "10%": 5.1,
       "20%": 10.6
+    },
+    "Vanguard 2026 vs global equity (approx.)": {
+      "edge_pts": 3.0,
+      "10%": 6.8,
+      "20%": 14.1
+    },
+    "Cambridge 25y vs MSCI ACWI": {
+      "edge_pts": 3.4,
+      "10%": 7.7,
+      "20%": 16.2
+    },
+    "Vanguard 2026 vs U.S. equity (approx.)": {
+      "edge_pts": 4.0,
+      "10%": 9.2,
+      "20%": 19.4
     },
     "Vanguard 20% case (implied)": {
       "edge_pts": 4.5,
@@ -99,9 +169,9 @@
   },
   "stale_nav": {
     "paid": 10.0,
-    "owned": 9.5,
-    "transfer": 0.5,
-    "stayer_loss_pct": 0.58
+    "owned": 9.8,
+    "transfer": 0.2,
+    "stayer_loss_pct": 0.23
   },
   "smoothing": {
     "0.25": {

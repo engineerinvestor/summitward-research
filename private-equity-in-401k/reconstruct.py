@@ -7,11 +7,17 @@ Standard library only. Inputs are typed in from:
 - Vanguard, "Private assets in defined contribution plans: Benefits, risks,
   and implications," October 2025, Figure 3 and footnotes 7 and 10.
 - Cambridge Associates, "US Private Equity: Index and Selected Benchmark
-  Statistics," June 30, 2026, pooled horizon returns against the Russell 3000
-  modified public market equivalent (mPME).
-- AQR (Ilmanen, Chandra and McQuinn, Journal of Alternative Investments,
-  Winter 2020), forward-looking net-of-fee edge of U.S. private equity over
-  public equity, about 0.8 percentage points.
+  Statistics," June 30, 2026, page 3: pooled horizon returns against three
+  modified public market equivalents (mPMEs): the Russell 3000, the Russell
+  2000 and MSCI World/ACWI (gross; MSCI World to 1987, ACWI from 1988).
+- AQR, "2026 Capital Market Assumptions for Major Asset Classes," January
+  2026: 5-to-10-year expected real compound returns (Exhibits 6, A1, A3, A4,
+  A6). U.S. buyouts are net of fees and as of September 30, 2025; the public
+  estimates are as of December 31, 2025. AQR's 2020 paper (Ilmanen, Chandra
+  and McQuinn) put the forward edge at about 0.8 points; kept as background.
+- Vanguard, "An optimistic but measured outlook for private equity," February
+  17, 2026: VCMM median 10-year nominal returns as of October 31, 2025, net of
+  fund fees, zero manager alpha (chart description on the page).
 
 Run: python3 reconstruct.py   (writes results.json next to this file)
 """
@@ -41,7 +47,7 @@ FIG3 = {
 }
 
 # Cambridge Associates, June 30, 2026: PE pooled horizon return, Russell 3000
-# mPME, and the published spread in basis points.
+# mPME, and the published spread ("value-add") in basis points.
 CAMBRIDGE = {
     "3y": (7.48, 20.31, -1282),
     "5y": (7.16, 12.95, -579),
@@ -50,7 +56,40 @@ CAMBRIDGE = {
     "20y": (12.88, 11.42, 147),
     "25y": (12.77, 10.48, 229),
 }
-AQR_FORWARD_EDGE = 0.8  # percentage points, net of fees
+# The other two mPMEs in the same table: (mPME return, published value-add bp).
+CAMBRIDGE_OTHER = {
+    "MSCI World/ACWI": {
+        "10y": (13.86, 115),
+        "15y": (11.27, 309),
+        "20y": (9.50, 338),
+        "25y": (9.37, 340),
+    },
+    "Russell 2000": {
+        "10y": (12.20, 281),
+        "15y": (11.06, 329),
+        "20y": (9.60, 328),
+        "25y": (9.60, 316),
+    },
+}
+
+# AQR 2026 expected real returns, percent a year.
+AQR_2026 = {
+    "U.S. buyouts (net of fees)": 4.2,
+    "U.S. large-cap equity": 3.9,
+    "Global equity": 4.2,
+    "U.S. small-cap equity": 5.1,
+    "U.S. private credit": 2.6,
+    "U.S. high yield": 2.7,
+}
+AQR_BUYOUT_BUILD = {"gross_real": 7.1, "all_in_fees": 3.5, "net_bottom_up": 3.6,
+                    "top_down_zero_alpha": 4.8}  # fmt: skip
+AQR_2020_EDGE = 0.8  # background only
+
+# Vanguard VCMM medians, nominal, percent a year (approximate, as published).
+VANGUARD_2026 = {"Buyout": 8.0, "U.S. equity": 4.0, "Global equity": 5.0}
+
+# Figure 3 fee ranges, basis points (interquartile, institutional classes).
+FIG3_FEES_BP = {"passive": (6, 16), "private_20": (30, 75)}
 
 
 def saving_rate(year: int, years: int = YEARS) -> float:
@@ -137,21 +176,85 @@ def main() -> None:
     for h, (pe, pme, bps) in CAMBRIDGE.items():
         out["cambridge_spread_pts"][h] = bps / 100
         print(f"   {h:>4}: PE {pe:5.2f}%  mPME {pme:5.2f}%  spread {bps / 100:+.2f}")
+    out["cambridge_other_spread_pts"] = {}
+    for index, rows in CAMBRIDGE_OTHER.items():
+        out["cambridge_other_spread_pts"][index] = {}
+        print(f"   vs {index}:")
+        for h, (pme, bps) in rows.items():
+            out["cambridge_other_spread_pts"][index][h] = bps / 100
+            print(f"   {h:>4}: mPME {pme:5.2f}%  spread {bps / 100:+.2f}")
+    r3k_25 = CAMBRIDGE["25y"][1]
+    acwi_25, acwi_bps = CAMBRIDGE_OTHER["MSCI World/ACWI"]["25y"]
+    r3k_bps = CAMBRIDGE["25y"][2]
+    geo = r3k_25 - acwi_25
+    print(
+        f"   25y decomposition: PE vs ACWI {acwi_bps / 100:+.2f} = PE vs Russell 3000 "
+        f"{r3k_bps / 100:+.2f} + Russell 3000 vs ACWI mPME {geo:+.2f}"
+    )
+    out["decomposition_25y"] = {
+        "pe_vs_acwi": acwi_bps / 100,
+        "pe_vs_r3000": r3k_bps / 100,
+        "r3000_vs_acwi_mpme": round(geo, 2),
+    }
+
+    print("\n4b. Forward estimates")
+    aqr_edge = (
+        AQR_2026["U.S. buyouts (net of fees)"] - AQR_2026["U.S. large-cap equity"]
+    )
+    aqr_edge_g = AQR_2026["U.S. buyouts (net of fees)"] - AQR_2026["Global equity"]
+    vg_edge = VANGUARD_2026["Buyout"] - VANGUARD_2026["U.S. equity"]
+    vg_edge_g = VANGUARD_2026["Buyout"] - VANGUARD_2026["Global equity"]
+    for k, v in AQR_2026.items():
+        print(f"   AQR 2026 {k:<28}{v:4.1f}% real")
+    print(f"   AQR buyout minus U.S. large cap: {aqr_edge:+.1f} points")
+    print(f"   AQR buyout minus global equity: {aqr_edge_g:+.1f} points")
+    for k, v in VANGUARD_2026.items():
+        print(f"   Vanguard VCMM {k:<14}about {v:3.0f}% nominal")
+    print(f"   Vanguard buyout minus U.S. equity: about {vg_edge:+.0f} points")
+    print(f"   Vanguard buyout minus global equity: about {vg_edge_g:+.0f} points")
+    out["forecasts"] = {
+        "aqr_2026": AQR_2026,
+        "aqr_buyout_build": AQR_BUYOUT_BUILD,
+        "aqr_buyout_minus_us_large": round(aqr_edge, 2),
+        "aqr_buyout_minus_global": round(aqr_edge_g, 2),
+        "aqr_2020_edge": AQR_2020_EDGE,
+        "vanguard_2026": VANGUARD_2026,
+        "vanguard_buyout_minus_us_equity": vg_edge,
+        "vanguard_buyout_minus_global_equity": vg_edge_g,
+    }
+
+    print("\n4c. Fee identity: Delta R = w * Delta r_gross - Delta f")
+    gap = FIG3["private_20"]["ret"] - FIG3["passive"]["ret"]
+    w = FIG3["private_20"]["private_share"]
+    lo_f = (FIG3_FEES_BP["private_20"][0] - FIG3_FEES_BP["passive"][0]) / 10_000
+    hi_f = (FIG3_FEES_BP["private_20"][1] - FIG3_FEES_BP["passive"][1]) / 10_000
+    g_lo, g_hi = (gap + lo_f) / w, (gap + hi_f) / w
+    print(
+        f"   20% fund costs {lo_f:.2%} to {hi_f:.2%} more than passive; "
+        f"sleeve edge before fees {g_lo:.2%} to {g_hi:.2%}"
+    )
+    out["fee_identity"] = {
+        "fee_gap_pts": [round(100 * lo_f, 2), round(100 * hi_f, 2)],
+        "gross_sleeve_edge_pts": [round(100 * g_lo, 2), round(100 * g_hi, 2)],
+    }
 
     print("\n5. Change in the age-65 balance for Vanguard's modeled worker")
     print("   (public net return 6.9%; sleeve edge applied to the private share)")
     edges = {
-        "Cambridge 10-year spread": -0.36,
-        "Zero edge": 0.0,
-        "AQR forward estimate": AQR_FORWARD_EDGE,
-        "Cambridge 20-year spread": 1.47,
-        "Cambridge 25-year spread": 2.29,
-        "Vanguard 20% case (implied)": 4.5,
         "Two points behind": -2.0,
+        "Cambridge 10y vs Russell 3000": -0.36,
+        "AQR 2026, buyouts vs global equity": 0.0,
+        "AQR 2026, buyouts vs U.S. large cap": 0.3,
+        "Cambridge 10y vs MSCI ACWI": 1.15,
+        "Cambridge 25y vs Russell 3000": 2.29,
+        "Cambridge 25y vs MSCI ACWI": 3.40,
+        "Vanguard 2026 vs global equity (approx.)": 3.0,
+        "Vanguard 2026 vs U.S. equity (approx.)": 4.0,
+        "Vanguard 20% case (implied)": 4.5,
     }
     base = balance_at_retirement(0.069)
     table = {}
-    print(f"   {'edge (pts)':<32}{'10% sleeve':>12}{'20% sleeve':>12}")
+    print(f"   {'edge (pts)':<50}{'10% sleeve':>12}{'20% sleeve':>12}")
     for label, e in sorted(edges.items(), key=lambda kv: kv[1]):
         row = {}
         for w in (0.10, 0.20):
@@ -159,26 +262,33 @@ def main() -> None:
             row[f"{int(w * 100)}%"] = round(100 * (bal / base - 1), 1)
         table[label] = {"edge_pts": e, **row}
         print(
-            f"   {label + f' ({e:+.2f})':<32}{row['10%']:>11.1f}%{row['20%']:>11.1f}%"
+            f"   {label + f' ({e:+.2f})':<50}{row['10%']:>11.1f}%{row['20%']:>11.1f}%"
         )
     out["sensitivity_pct"] = table
 
     print("\n6. Illustrative stale-NAV transfer")
-    reported, true_value, exit_share = 100.0, 95.0, 0.10
+    # A fund reports $100: $80 public, $20 private. The private holdings would
+    # sell for 10% below their reported value.
+    reported, private_share, discount, exit_share = 100.0, 0.20, 0.10, 0.10
+    true_value = reported * (1 - private_share) + reported * private_share * (
+        1 - discount
+    )
     paid = reported * exit_share
     owned = true_value * exit_share
     transfer = paid - owned
     remaining_true = true_value - paid
     print(
-        f"   Fund reports ${reported:.0f}, assets worth ${true_value:.0f}. "
-        f"Leavers holding {exit_share:.0%} get ${paid:.2f} for a claim worth "
-        f"${owned:.2f}; stayers' assets fall from ${true_value - owned:.2f} to "
-        f"${remaining_true:.2f}, a {transfer / (true_value - owned):.2%} loss."
+        f"   Fund reports ${reported:.0f} with {private_share:.0%} private, and the "
+        f"private holdings would sell {discount:.0%} below reported value, so the "
+        f"assets are worth ${true_value:.2f}. Leavers holding {exit_share:.0%} get "
+        f"${paid:.2f} for a claim worth ${owned:.2f}; stayers' assets fall from "
+        f"${true_value - owned:.2f} to ${remaining_true:.2f}, a "
+        f"{transfer / (true_value - owned):.2%} loss."
     )
     out["stale_nav"] = {
-        "paid": paid,
-        "owned": owned,
-        "transfer": transfer,
+        "paid": round(paid, 2),
+        "owned": round(owned, 2),
+        "transfer": round(transfer, 2),
         "stayer_loss_pct": round(100 * transfer / (true_value - owned), 2),
     }
 
