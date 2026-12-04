@@ -1,0 +1,120 @@
+{
+  "window": [
+    "2023-12-29",
+    "2026-11-30"
+  ],
+  "years": 2.921,
+  "trading_days": 731,
+  "cumulative_pct": {
+    "VT": 53.9,
+    "RSSB": 42.5,
+    "RSST": 62.3,
+    "SPY": 59.2,
+    "BND": 8.2,
+    "IEF": 5.7,
+    "VT+IEF-BIL": 43.4,
+    "VT+BND-BIL": 46.4,
+    "IEF-BIL": -6.6
+  },
+  "cagr_pct": {
+    "VT": 15.9,
+    "RSSB": 12.89,
+    "RSST": 18.02,
+    "SPY": 17.27,
+    "BND": 2.74,
+    "IEF": 1.93,
+    "VT+IEF-BIL": 13.12,
+    "VT+BND-BIL": 13.95,
+    "IEF-BIL": -2.31
+  },
+  "calendar_year_pct": {
+    "2024": {
+      "VT": 16.5,
+      "RSSB": 10.7,
+      "RSST": 18.4,
+      "SPY": 24.9,
+      "BND": 1.4,
+      "IEF": -0.6,
+      "VT+IEF-BIL": 9.9,
+      "VT+BND-BIL": 12.1,
+      "IEF-BIL": -5.5
+    },
+    "2025": {
+      "VT": 22.4,
+      "RSSB": 25.2,
+      "RSST": 19.9,
+      "SPY": 17.7,
+      "BND": 7.1,
+      "IEF": 8.0,
+      "VT+IEF-BIL": 27.1,
+      "VT+BND-BIL": 25.8,
+      "IEF-BIL": 3.7
+    },
+    "2026": {
+      "VT": 7.9,
+      "RSSB": 2.9,
+      "RSST": 14.3,
+      "SPY": 8.3,
+      "BND": -0.3,
+      "IEF": -1.5,
+      "VT+IEF-BIL": 2.7,
+      "VT+BND-BIL": 3.9,
+      "IEF-BIL": -4.7
+    }
+  },
+  "gaps": {
+    "RSSB vs VT": {
+      "cagr_gap_pts": -3.01,
+      "tracking_error_daily_pct": 6.42,
+      "tracking_error_monthly_pct": 4.86,
+      "std_error_pts": 2.85
+    },
+    "VT+IEF-BIL vs VT (overlay result)": {
+      "cagr_gap_pts": -2.78,
+      "tracking_error_daily_pct": 5.93,
+      "tracking_error_monthly_pct": 5.96,
+      "std_error_pts": 3.49
+    },
+    "RSSB vs VT+IEF-BIL (fund vs replica)": {
+      "cagr_gap_pts": -0.23,
+      "tracking_error_daily_pct": 4.03,
+      "tracking_error_monthly_pct": 1.6,
+      "std_error_pts": 0.94
+    },
+    "VT+BND-BIL vs VT": {
+      "cagr_gap_pts": -1.96,
+      "tracking_error_daily_pct": 4.74,
+      "tracking_error_monthly_pct": 4.59,
+      "std_error_pts": 2.69
+    },
+    "RSSB vs VT+BND-BIL": {
+      "cagr_gap_pts": -1.06,
+      "tracking_error_daily_pct": 4.04,
+      "tracking_error_monthly_pct": 1.27,
+      "std_error_pts": 0.74
+    },
+    "RSST vs VT": {
+      "cagr_gap_pts": 2.12,
+      "tracking_error_daily_pct": 14.09,
+      "tracking_error_monthly_pct": 10.73,
+      "std_error_pts": 6.28
+    },
+    "RSST vs SPY": {
+      "cagr_gap_pts": 0.75,
+      "tracking_error_daily_pct": 13.66,
+      "tracking_error_monthly_pct": 10.48,
+      "std_error_pts": 6.13
+    }
+  },
+  "ann_vol_pct": {
+    "VT": 15.2,
+    "RSSB": 16.9,
+    "RSST": 24.8,
+    "SPY": 16.1,
+    "BND": 4.7,
+    "IEF": 5.9,
+    "VT+IEF-BIL": 16.9,
+    "VT+BND-BIL": 16.9,
+    "IEF-BIL": 5.9
+  }
+}
