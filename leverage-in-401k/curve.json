@@ -1,0 +1,22 @@
+{
+  "backtest_window": [
+    "2003-01",
+    "2024-12"
+  ],
+  "months": 264,
+  "ten_year_month_before_window_pct": 4.03,
+  "ten_year_last_month_pct": 4.39,
+  "three_month_mean_pct": 1.6,
+  "months_three_month_under_0_25_pct": 108,
+  "slope_10y_minus_3m_mean_pts": 1.42,
+  "today": {
+    "date": "12/03/2026",
+    "ten_year_pct": 5.08,
+    "three_month_pct": 4.34,
+    "slope_pts": 0.74
+  },
+  "sources": {
+    "history": "Federal Reserve H.15 via DBnomics (FED/H15 RIFLGFCY10_N.M, RIFLGFCM03_N.M), monthly averages",
+    "today": "U.S. Treasury daily par yield curve rates"
+  }
+}

@@ -28,6 +28,17 @@ annual reports and issuer pages:
    end). A negative gap leaves the payout unchanged, since losses stay inside
    the fund.
 
+6. The same case at the gap in the issuer's own backtest: a 100/100 of
+   global stocks and a 2/5/10/30-year Treasury futures ladder returned 10.4%
+   a year against 8.8% for global stocks (December 2002 to December 2024,
+   gross of fees), 1.6 points, or 1.27 points net of RSSB's 0.39% expense
+   ratio and VT's 0.06%.
+
+`curve.py` (standard library only) measures how steep the Treasury curve was
+over that backtest (Fed H.15 monthly 10-year and 3-month constant-maturity
+yields via DBnomics) and on a given day (Treasury's daily par yield curve).
+Output: `curve.json`.
+
 `returns.py` (numpy, pandas, yfinance) measures the realized gaps from
 dividend-adjusted market prices, January 2024 through November 2026: RSSB,
 RSST and VT, and costless daily-rebalanced replicas of RSSB (VT plus IEF or
@@ -36,6 +47,7 @@ yearly gap. Output: `returns.json`.
 
 ```bash
 python3 analyze.py
+python3 curve.py
 pip install numpy pandas yfinance && python3 returns.py
 ```
 
@@ -66,6 +78,9 @@ pip install numpy pandas yfinance && python3 returns.py
 - VT: [Vanguard International Equity Index Funds annual report, fiscal year ended October 31, 2025](https://www.sec.gov/Archives/edgar/data/857489/000110465925125085/tm2530396d11_ncsr.htm);
   qualified share from [Vanguard's 2025 qualified dividend income figures](https://advisors.vanguard.com/tax-center/qualified-dividend-income) (74.78%)
 - Prices: Yahoo Finance via yfinance (dividend-adjusted closes)
+- Issuer backtest: [RSSB presentation, January 2025](https://www.returnstackedetfs.com/rssb/presentation/), "Potential Benefits of Diversification" (read December 3, 2026)
+- VT expense ratio 0.06% as of February 27, 2026: [Vanguard VT profile](https://investor.vanguard.com/investment-products/etfs/profile/vt)
+- Yields: Federal Reserve H.15 via [DBnomics](https://db.nomics.world/FED/H15); [Treasury daily par yield curve rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve)
 
 ## Figures the guide quotes
 
@@ -93,6 +108,14 @@ end:
 
 RSSB when its return differs from VT's, 24% bracket: -1 point a year -$4,382;
 -0.5 point -$1,983; +0.5 point +$4,872; +1 point +$9,670.
+
+RSSB at the issuer backtest's net gap (+1.27 points a year): +$12,519 at the
+24% bracket, +$19,391 at the top rate (gross 1.6 points: +$16,266 / +$25,105).
+
+Over that backtest the 10-year yield averaged 4.03% in December 2002 and
+4.39% in December 2024; 3-month bills averaged 1.60% and were under 0.25% in
+108 of 264 months; the 10-year beat 3-month bills by 1.42 points on average.
+On December 3, 2026: 10-year 5.08%, 3-month 4.34%, a 0.74-point slope.
 
 Realized, January 2024 through November 2026: RSSB 12.9% a year, VT 15.9%,
 the VT + IEF - BIL replica 13.1% (RSSB trailed it by 0.2 point a year); the

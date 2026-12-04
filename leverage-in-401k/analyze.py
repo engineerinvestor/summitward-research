@@ -88,6 +88,15 @@ EXTRA_ORDINARY_SHARE = {"RSSB": 0.4, "NTSX": 0.4, "RSST": 1.0, "RSSY": 1.0}
 AMOUNT, RETURN, YEARS = 40_000, 0.07, 20
 GAPS = (-0.01, -0.005, 0.0, 0.005, 0.01)
 
+# The issuer's own backtest (RSSB presentation, January 2025, "Potential
+# Benefits of Diversification"; Bloomberg indexes, monthly rebalancing,
+# Dec 31, 2002 to Dec 31, 2024, gross of fees and taxes): a 100/100 of global
+# stocks plus a 2/5/10/30-year Treasury futures ladder financed at 1-3 month
+# T-bills returned 10.4% a year against 8.8% for global stocks. Net of RSSB's
+# 0.39% expense ratio and VT's 0.06% (Vanguard, as of Feb 27, 2026):
+ISSUER_BACKTEST_GAP_GROSS = 0.104 - 0.088
+ISSUER_BACKTEST_GAP_NET = ISSUER_BACKTEST_GAP_GROSS - (0.0039 - 0.0006)
+
 
 def split(oi: float, ltcg: float, roc: float, qdi: float) -> tuple[float, float, float]:
     """Shares of a distribution that are non-qualified OI, qualified, LTCG."""
@@ -238,6 +247,19 @@ def main() -> None:
                 gap, bp, _, _ = compare(fund, case, gap=g)
                 cells.append(f"{g:+.1%}: {gap:+,.0f} ({bp:+.1f} bp)")
             print(f"  {fund} {case_name:12} " + "; ".join(cells))
+
+    print(
+        "\nRSSB at the issuer backtest's gap to global stocks"
+        f" ({ISSUER_BACKTEST_GAP_GROSS:.2%} gross, {ISSUER_BACKTEST_GAP_NET:.2%} net"
+        " of the expense-ratio difference), A - B:"
+    )
+    for case_name, case in CASES.items():
+        cells = []
+        for label, g in (("net", ISSUER_BACKTEST_GAP_NET), ("gross", ISSUER_BACKTEST_GAP_GROSS)):
+            gap, bp, _, _ = compare("RSSB", case, gap=g)
+            hold, hold_bp, _, _ = compare("RSSB", case, gap=g, sell=False)
+            cells.append(f"{label} {gap:+,.0f} ({bp:+.1f} bp; never sell {hold:+,.0f})")
+        print(f"  {case_name:12} " + "; ".join(cells))
 
     # One year repeated: RSSB's December 2025 payout with that year's character.
     _y, ps, nav, oi, ltcg, roc, qdi, _p = PAYOUTS["RSSB"][2]
