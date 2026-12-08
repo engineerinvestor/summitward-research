@@ -10,7 +10,11 @@ gap (overnight minus trading hours) with iid and Newey-West (10 lags) t-stats,
 annualized volatility and the overnight leg's share of daily variance, the
 price-only version, a check against the Bespoke figures the New York Times
 published in 2018, data-quality flags, weekend nights, the overnight-only
-strategy against buy-and-hold before and after a per-round-trip cost, a power
+strategy against buy-and-hold before and after a per-round-trip cost, the same
+strategy against a mix of SPY and T-bills with matching volatility (with Sharpe
+ratios, drawdowns and the break-even cost), a test of whether the 1990s gap
+differs from the later one, a 95% confidence interval for the 2001-2026 gap,
+rolling 10-year windows, the dividend-reinvestment convention, a power
 calculation, and the NightShares fund window. It writes `overnight-returns.json`,
 the per-month sums the guide's explorer reads (identical to the file in the
 site repo).
@@ -22,7 +26,10 @@ exchanges began overnight trading on 2026-12-06. Not committed; downloaded into
 `.cache/` on first run (`--refresh` re-downloads). Yahoo's daily open is a
 single reported price and may differ from the official opening auction; 237
 SPY days where the open equals the prior close or the same day's close are
-flagged, and the script reports the gap with them dropped.
+flagged, and the script reports the gap with them dropped. T-bill returns are
+the monthly risk-free rate from Kenneth French's data library
+(`F-F_Research_Data_Factors_CSV.zip`), spread evenly over each month's trading
+days; months not yet in the file reuse the latest value.
 
 Needs numpy and pandas.
 
@@ -30,7 +37,7 @@ Needs numpy and pandas.
 python3 analyze.py
 ```
 
-Output quoted in the guide (run 2026-12-07; full printout in `output.txt`):
+Output quoted in the guide (run 2026-12-08; full printout in `output.txt`):
 
 ```
 == SPY total return (dividends in the overnight leg)  (1993-02-01 to 2026-12-04)

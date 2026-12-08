@@ -10,13 +10,15 @@ explorer. For each trading day t:
 
 Buy-and-hold is r_on + r_id. Prices are Yahoo's unadjusted daily bars (split
 adjusted, which leaves every ratio above unchanged); dividends come from
-Yahoo's dividend events. The sample ends 2026-12-04, the last session before
+Yahoo's dividend events. T-bill returns are Kenneth French's monthly risk-free
+rate, spread evenly over each month's trading days. The sample ends 2026-12-04, the last session before
 exchange overnight trading began on 2026-12-06.
 
 Writes overnight-returns.json next to this script: per-month sums only (no
 raw prices), the same file the guide's explorer reads, enough to rebuild any
 window's growth paths, mean gap and t-stat exactly. Prints every number the
-guide quotes. Yahoo responses are cached in the uncommitted .cache/.
+guide quotes. Yahoo and Fama-French downloads are cached in the uncommitted
+.cache/.
 
 Usage:  python3 analyze.py [--refresh]      (needs numpy and pandas)
 """
@@ -25,6 +27,7 @@ import json
 import math
 import sys
 import urllib.request
+import zipfile
 from datetime import UTC, date, datetime
 from pathlib import Path
 
@@ -37,6 +40,10 @@ OUT = HERE / "overnight-returns.json"
 END = date(2026, 12, 4)
 TICKERS = ["SPY", "QQQ", "IWM"]
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15"
+FF_URL = (
+    "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/"
+    "F-F_Research_Data_Factors_CSV.zip"
+)
 
 
 def fetch(ticker: str, refresh: bool) -> dict:
@@ -99,6 +106,49 @@ def nw_t(x: np.ndarray, lags: int = 10) -> float:
         w = 1 - k / (lags + 1)
         s += 2 * w * (e[k:] @ e[:-k]) / n
     return x.mean() / math.sqrt(s / n)
+
+
+def load_rf(refresh: bool) -> pd.Series:
+    """Monthly one-month T-bill return (Fama-French RF), decimal, by month."""
+    CACHE.mkdir(parents=True, exist_ok=True)
+    path = CACHE / "ff_factors_monthly.zip"
+    if refresh or not path.exists():
+        req = urllib.request.Request(FF_URL, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            path.write_bytes(resp.read())
+    with zipfile.ZipFile(path) as z:
+        text = z.read(z.namelist()[0]).decode("latin-1")
+    rows = {}
+    for line in text.splitlines():
+        parts = [p.strip() for p in line.split(",")]
+        if len(parts) == 5 and len(parts[0]) == 6 and parts[0].isdigit():
+            per = pd.Period(f"{parts[0][:4]}-{parts[0][4:]}", "M")
+            rows[per] = float(parts[4]) / 100
+    return pd.Series(rows)
+
+
+def daily_rf(df: pd.DataFrame, rf_m: pd.Series) -> pd.Series:
+    """Log T-bill return per trading day; months past the file reuse the last."""
+    per = df.index.to_period("M")
+    missing = sorted({str(p) for p in per if p not in rf_m.index})
+    if missing:
+        print(
+            f"  (T-bill months not yet in the French file, last value reused: {missing})"
+        )
+    rate = np.array([rf_m.get(p, rf_m.iloc[-1]) for p in per])
+    days = pd.Series(per).map(pd.Series(per).value_counts()).to_numpy()
+    return pd.Series(np.log1p(rate) / days, index=df.index)
+
+
+def perf(lr: np.ndarray, rf: np.ndarray, yrs: float) -> tuple:
+    """CAGR (years = months / 12), log-return vol, Sharpe vs T-bills, max drawdown."""
+    simple, rf_s = np.expm1(lr), np.expm1(rf)
+    ex = simple - rf_s
+    sharpe = ex.mean() / ex.std(ddof=1) * math.sqrt(252)
+    wealth = np.exp(np.cumsum(lr))
+    dd = (wealth / np.maximum.accumulate(wealth) - 1).min()
+    vol = lr.std(ddof=1) * math.sqrt(252)
+    return math.exp(lr.sum() / yrs) - 1, vol, sharpe, dd
 
 
 def stats(df: pd.DataFrame) -> dict:
@@ -256,6 +306,81 @@ def main() -> None:
             f"  {name} buy-and-hold: {math.exp((on + idr) / yrs) - 1:.2%} a year,"
             f" vol {s['vol_bh']:.1%}"
         )
+    print("\nDividend convention (buy-and-hold, 1993-2026):")
+    prev_close = (spy["open"] + spy["div"]) / np.exp(spy["on"])
+    at_close = np.log((spy["close"] + spy["div"]) / prev_close).sum()
+    at_open = (spy["on"] + spy["id"]).sum()
+    print(
+        f"  reinvested at the open (this decomposition) ${math.exp(at_open):.2f};"
+        f" at the close ${math.exp(at_close):.2f};"
+        f" difference {math.exp(at_open - at_close) - 1:+.2%}"
+    )
+
+    print(
+        "\nIs the decline from the 1990s itself significant? (difference in mean gap)"
+    )
+    early = spy.loc["1993":"1999", "d"].to_numpy()
+    for a in ["2000", "2001"]:
+        late = spy.loc[a:"2026", "d"].to_numpy()
+        diff = early.mean() - late.mean()
+        se = math.hypot(
+            early.std(ddof=1) / math.sqrt(len(early)),
+            late.std(ddof=1) / math.sqrt(len(late)),
+        )
+        se_nw = math.hypot(early.mean() / nw_t(early), late.mean() / nw_t(late))
+        print(
+            f"  1993-1999 minus {a}-2026: {diff * 1e4:.2f} bp/day,"
+            f" t iid {diff / se:.2f}, t NW {diff / se_nw:.2f}"
+            " (break year chosen after seeing the data)"
+        )
+    late = spy.loc["2001":"2026", "d"].to_numpy()
+    m, se = late.mean(), late.std(ddof=1) / math.sqrt(len(late))
+    se_nw = m / nw_t(late)
+    print(
+        f"  2001-2026 gap 95% CI, x252 (log points a year):"
+        f" {252 * (m - 1.96 * se):+.1%} to {252 * (m + 1.96 * se):+.1%} iid,"
+        f" {252 * (m - 1.96 * se_nw):+.1%} to {252 * (m + 1.96 * se_nw):+.1%} NW;"
+        f" point estimate {252 * m:+.1%}"
+    )
+    w = 2520
+    roll_m = spy["d"].rolling(w).mean()
+    roll_t = roll_m / (spy["d"].rolling(w).std() / math.sqrt(w))
+    recent = spy.index.year >= 2010
+    rm, rt = roll_m[recent], roll_t[recent]
+    print(
+        f"  rolling 10-year (2,520-day) windows ending 2010 or later: {len(rt)};"
+        f" |t| > 1.96 in {int((rt.abs() > 1.96).sum())};"
+        f" mean gap {rm.min() * 1e4:.2f} to {rm.max() * 1e4:.2f} bp/day"
+    )
+
+    print("\nAgainst T-bills: Sharpe ratios and a same-volatility SPY/T-bill mix")
+    rf_m = load_rf(refresh)
+    rf_all = daily_rf(spy, rf_m)
+    for name in ["1993-2026", "2001-2026"]:
+        sub = spy.loc[name[:4] : name[5:]]
+        rf = rf_all.loc[sub.index].to_numpy()
+        yrs = sub.index.to_period("M").nunique() / 12
+        on, bh = sub["on"].to_numpy(), (sub["on"] + sub["id"]).to_numpy()
+        wgt = on.std(ddof=1) / bh.std(ddof=1)
+        for _ in range(5):  # match the mix's log-return volatility exactly
+            mix = np.log1p(wgt * np.expm1(bh) + (1 - wgt) * np.expm1(rf))
+            wgt *= on.std(ddof=1) / mix.std(ddof=1)
+        mix = np.log1p(wgt * np.expm1(bh) + (1 - wgt) * np.expm1(rf))
+        print(
+            f"  {name}: T-bills {math.exp(rf.sum() / yrs) - 1:.2%} a year;"
+            f" matching mix holds {wgt:.1%} SPY, rebalanced daily"
+        )
+        rows = [("buy-and-hold", bh), (f"SPY/T-bill mix {wgt:.0%}", mix)]
+        for c_bp in [0, 0.25, 1]:
+            rows.append((f"overnight-only {c_bp} bp", on + math.log(1 - c_bp / 1e4)))
+        for label, lr in rows:
+            cagr, vol, sh, dd = perf(lr, rf, yrs)
+            print(
+                f"    {label:24} {cagr:6.2%} a year, vol {vol:5.1%},"
+                f" Sharpe {sh:5.2f}, max drawdown {dd:6.1%}"
+            )
+        be = 1 - math.exp((mix.sum() - on.sum()) / len(on))
+        print(f"    overnight-only matches the mix at {be * 1e4:.2f} bp per round trip")
     for c_bp in [0.5, 1, 2, 5]:
         drag = math.exp(252 * math.log(1 - c_bp / 1e4)) - 1
         print(f"  round-trip cost {c_bp} bp x 252 = {drag:.2%} a year")
