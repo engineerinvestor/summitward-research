@@ -1,0 +1,70 @@
+
+== SPY total return (dividends in the overnight leg)  (1993-02-01 to 2026-12-04)
+window      days   ON $1  DAY $1  B&H $1  ONshr  gap bp  t iid   t NW  volON volDAY  varON
+1993-2026   8520   26.04    1.16   30.24    96%    3.65   2.89   3.12  10.7%  15.2%    33%
+1993-1999   1748    3.96    0.96    3.82   103%    8.10   3.22   3.56   7.9%  14.0%    26%
+2000-2009   2515    1.53    0.59    0.90   nan%    3.80   1.36   1.48  11.7%  19.0%    27%
+2010-2019   2516    2.28    1.55    3.53    65%    1.54   0.86   0.91   8.9%  11.4%    37%
+2020-2026   1741    1.88    1.32    2.49    69%    2.03   0.68   0.73  13.4%  14.8%    44%
+2000-2026   6772    6.57    1.21    7.92    91%    2.50   1.72   1.86  11.3%  15.5%    34%
+2001-2026   6520    5.19    1.69    8.78    76%    1.72   1.17   1.28  11.3%  15.2%    35%
+1996-2025   7550   17.25    1.08   18.65    97%    3.67   2.63   2.87  11.1%  15.8%    33%
+
+SPY price-only 1993-2026: overnight $14.27, buy-and-hold $16.57
+Bespoke check (price only, to 2018-01-31): overnight +573.6%, day -4.7%, buy-and-hold +541.6%
+
+Flagged days (Open == prior Close or Open == Close): 237, 139 before 2001
+Dropping them: gap 3.81 bp/day, t iid 2.94, t NW 3.18
+Price-only gap: 2.94 bp/day, t 2.33
+
+Monday opens (weekend) mean overnight 3.15 bp, other nights 3.98 bp
+  difference t (Welch) -0.39; variance ratio Monday/other 1.59
+
+Overnight-only vs buy-and-hold before costs (difference = -day leg):
+  1993-2026: overnight-only $26.04 vs buy-and-hold $30.24; mean day leg +0.18 bp/day
+  1993-1999: overnight-only $3.96 vs buy-and-hold $3.82; mean day leg -0.22 bp/day
+  2000-2009: overnight-only $1.53 vs buy-and-hold $0.90; mean day leg -2.10 bp/day
+  2010-2019: overnight-only $2.28 vs buy-and-hold $3.53; mean day leg +1.74 bp/day
+  2020-2026: overnight-only $1.88 vs buy-and-hold $2.49; mean day leg +1.60 bp/day
+
+CAGR and volatility (years = months / 12, as in the explorer):
+  1993-2026 overnight-only, 0 bp round trip: 10.09% a year, vol 10.7%
+  1993-2026 overnight-only, 0.25 bp round trip: 9.40% a year, vol 10.7%
+  1993-2026 overnight-only, 1 bp round trip: 7.36% a year, vol 10.7%
+  1993-2026 buy-and-hold: 10.57% a year, vol 18.6%
+  2001-2026 overnight-only, 0 bp round trip: 6.54% a year, vol 11.3%
+  2001-2026 overnight-only, 0.25 bp round trip: 5.87% a year, vol 11.3%
+  2001-2026 overnight-only, 1 bp round trip: 3.90% a year, vol 11.3%
+  2001-2026 buy-and-hold: 8.71% a year, vol 19.1%
+  round-trip cost 0.5 bp x 252 = -1.25% a year
+  round-trip cost 1 bp x 252 = -2.49% a year
+  round-trip cost 2 bp x 252 = -4.92% a year
+  round-trip cost 5 bp x 252 = -11.84% a year
+
+Statistical power (one-sample test of the mean gap vs zero, 80%, 5%):
+  full-sample gap: sd 1.168%, gap 3.65 bp -> 8,033 days = 32 years
+  2001-2026 gap: sd 1.184%, gap 1.72 bp -> 37,265 days = 148 years
+  2001-2026 mean gap standard error 1.47 bp; a change of 1.72 bp needs SE <= 0.61 bp for 80% power, so a before/after test cannot reach it at any post-period length
+  a 5 bp gap at the 2001-2026 sd: 4,401 days = 17.5 years
+
+NightShares windows (first overnight = 2022-06-29 open):
+  SPY 2022-06-29..2023-05-31: overnight -6.12%, day +18.41%, buy-and-hold +11.16%
+  IWM 2022-06-29..2023-05-31: overnight -4.44%, day +6.87%, buy-and-hold +2.12%
+
+== QQQ total return  (1999-03-11 to 2026-12-04)
+window      days   ON $1  DAY $1  B&H $1  ONshr  gap bp  t iid   t NW  volON volDAY  varON
+2000-2009   2515    2.44    0.21    0.52   nan%    9.73   2.18   2.55  16.6%  30.8%    23%
+2010-2019   2516    3.43    1.50    5.16    75%    3.28   1.50   1.72  10.3%  14.0%    36%
+2020-2026   1741    2.23    1.43    3.20    69%    2.55   0.68   0.75  15.9%  19.3%    40%
+2000-2026   6772   18.71    0.45    8.51   137%    5.49   2.64   3.03  14.4%  22.8%    29%
+2001-2026   6520   12.93    1.03   13.32    99%    3.88   1.97   2.25  13.8%  20.9%    31%
+
+== IWM total return  (2000-05-30 to 2026-12-04)
+window      days   ON $1  DAY $1  B&H $1  ONshr  gap bp  t iid   t NW  volON volDAY  varON
+2000-2009   2413    3.48    0.44    1.53   291%    8.55   2.39   2.69  13.1%  23.9%    24%
+2010-2019   2516    2.71    1.13    3.06    89%    3.47   1.47   1.61  10.4%  16.0%    29%
+2020-2026   1741    3.05    0.59    1.81   188%    9.41   2.42   2.75  16.7%  19.7%    42%
+2000-2026   6670   28.67    0.30    8.48   157%    6.86   3.67   4.11  13.2%  20.1%    31%
+2001-2026   6520   20.61    0.39    8.03   145%    6.09   3.23   3.66  13.2%  20.0%    31%
+
+Wrote overnight-returns.json (407 months)

@@ -17,6 +17,7 @@ numpy, pandas, openpyxl and yfinance, and downloads its AQR and Yahoo inputs;
 `random-stocks-vs-index-fund` needs numpy, pandas, openpyxl and yfinance;
 `mean-variance-optimization`, `are-stock-returns-normally-distributed` and
 `gaussian-copula-2008-financial-crisis` need numpy and scipy;
+`overnight-stock-returns` needs numpy and pandas and downloads Yahoo prices;
 `r-squared-trap`, `most-stocks-lose-to-tbills` and `dividends-are-not-free-money`
 need numpy and matplotlib, and `safe-withdrawal-rate` and `tals-leverage-simulator`
 also need pandas; these five render Shorts and need ffmpeg for the video, and
@@ -67,6 +68,7 @@ python3 <folder>/<script>.py
 | `tlt-vs-edv` | [TLT vs EDV](https://summitward.com/compare/tlt-vs-edv) | Ten-year total returns of TLT and EDV to the same end date (2015-2025) from dividend-adjusted market prices, with a check against each prospectus window (needs pandas and yfinance) |
 | `are-stock-returns-normally-distributed` | [Are Stock Returns Normally Distributed? What 100 Years of Daily Data Show](https://summitward.com/learn/are-stock-returns-normally-distributed) | Fat tails in Kenneth French's daily U.S. market returns, July 1926 to May 2026: days beyond 3 to 6 standard deviations against a normal, a fitted Student t and a two-state normal mixture; clustering; EWMA volatility scaling; Hill tail exponents; and a developed ex-U.S. check from 1990 |
 | `gaussian-copula-2008-financial-crisis` | [Did the Gaussian Copula Cause the 2008 Financial Crisis?](https://summitward.com/learn/gaussian-copula-2008-financial-crisis) | SciPy reference for the guide and its Copula Lab: Gaussian and Student t copula joint tails, t-copula tail dependence, and tranche expected losses for a 100-loan one-factor teaching model |
+| `overnight-stock-returns` | [Do Stocks Make All Their Money Overnight? What 23/5 Trading Changes](https://summitward.com/learn/overnight-stock-returns) | SPY, QQQ and IWM daily returns split into overnight (close to open, dividends included) and trading-hours (open to close) legs from 1993 to December 4, 2026: growth of $1 by decade, the mean daily gap with iid and Newey-West t-stats, variance shares, price-only and Bespoke checks, flagged opens, overnight-only against buy-and-hold at 0 and 1 bp a round trip, the power calculation, the NightShares window, and the per-month sums the guide's explorer reads |
 
 ## Data sources
 
@@ -110,6 +112,9 @@ python3 <folder>/<script>.py
   and not redistributed here.
 - ETF prices: Yahoo Finance adjusted closes via yfinance, downloaded by the
   scripts that use them and not redistributed here.
+- Daily ETF opens, closes and dividends for `overnight-stock-returns`: Yahoo
+  Finance chart API, downloaded by the script and not redistributed here; the
+  committed `overnight-returns.json` holds monthly sums of log returns only.
 
 ## License
 
