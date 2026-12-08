@@ -1,37 +1,50 @@
 == A. Cost of leftover stock-specific risk (model) ==
 ERP 5%, market vol 15.29%, horizon 20 years, expected edge 0
- 20 stocks TE 8% w 100%: gamma 2.14  CE -0.684%/yr  break-even 0.684%/yr  median drag 0.320%/yr  20y band -34.4%/+34.1%  P(trail) 57.1%  E[max rel DD] 36.1%
- 20 stocks TE 8% w 60%: gamma 3.56  CE -0.411%/yr  break-even 0.684%/yr  median drag 0.115%/yr  20y band -21.2%/+21.1%  P(trail) 54.3%  E[max rel DD] 23.6%
-100 stocks TE 4% w 100%: gamma 2.14  CE -0.171%/yr  break-even 0.171%/yr  median drag 0.080%/yr  20y band -17.7%/+17.7%  P(trail) 53.6%  E[max rel DD] 20.1%
-100 stocks TE 4% w 60%: gamma 3.56  CE -0.103%/yr  break-even 0.171%/yr  median drag 0.029%/yr  20y band -10.7%/+10.7%  P(trail) 52.1%  E[max rel DD] 12.6%
-300 stocks TE 2% w 100%: gamma 2.14  CE -0.043%/yr  break-even 0.043%/yr  median drag 0.020%/yr  20y band -8.9%/+8.9%  P(trail) 51.8%  E[max rel DD] 10.6%
+ 20 stocks TE 8% w 100%: gamma 2.14  CE -0.684%/yr  break-even 0.684%/yr  median drag 0.320%/yr  20y band -34.4%/+34.1%  P(trail) 57.1%  E[max rel DD] 35.1%
+ 20 stocks TE 8% w 60%: gamma 3.56  CE -0.411%/yr  break-even 0.684%/yr  median drag 0.115%/yr  20y band -21.2%/+21.1%  P(trail) 54.3%  E[max rel DD] 23.1%
+100 stocks TE 4% w 100%: gamma 2.14  CE -0.171%/yr  break-even 0.171%/yr  median drag 0.080%/yr  20y band -17.7%/+17.7%  P(trail) 53.6%  E[max rel DD] 19.8%
+100 stocks TE 4% w 60%: gamma 3.56  CE -0.103%/yr  break-even 0.171%/yr  median drag 0.029%/yr  20y band -10.7%/+10.7%  P(trail) 52.1%  E[max rel DD] 12.5%
+300 stocks TE 2% w 100%: gamma 2.14  CE -0.043%/yr  break-even 0.043%/yr  median drag 0.020%/yr  20y band -8.9%/+8.9%  P(trail) 51.8%  E[max rel DD] 10.5%
 300 stocks TE 2% w 60%: gamma 3.56  CE -0.026%/yr  break-even 0.043%/yr  median drag 0.007%/yr  20y band -5.4%/+5.4%  P(trail) 51.1%  E[max rel DD] 6.5%
 Total volatility with 4% TE: 15.80% vs 15.29%
 
 == Paper footnotes 3 and 4 ==
 fn3: 15% market + 6% TE -> 16.16% total volatility
 fn4: 6% TE x sqrt(20) = 0.2683 log; wealth -23.5% / +30.8%
-fn4: E[max rel DD] = sqrt(pi/2) x 6% x sqrt(20) = 0.336 log = 28.6% simple
+fn4: E[max rel DD] = sqrt(pi/2) x 6% x sqrt(20) = 0.336 log (1 - exp(-E) = 28.6%); expected simple 27.9%
+check: E[sup|W|] on [0,1] by series 1.2533141373 vs sqrt(pi/2) 1.2533141373
 
 == Calculator test vectors ==
-{'w': 1.0, 'te': 0.04, 'a': 0.0, 'gamma': 2.138725, 'ce_change': -0.001711, 'breakeven': 0.001711, 'median_growth_drag': 0.0008, 'log_edge': -0.0008, 'p16': -0.177071, 'p50': -0.015873, 'p84': 0.176902, 'p_trail': 0.535635, 'mdd_zero_edge_log': 0.2242, 'mdd_zero_edge_simple': 0.200844}
-{'w': 0.6, 'te': 0.08, 'a': 0.0, 'gamma': 3.564542, 'ce_change': -0.004106, 'breakeven': 0.006844, 'median_growth_drag': 0.001152, 'log_edge': -0.001152, 'p16': -0.211563, 'p50': -0.022777, 'p84': 0.211213, 'p_trail': 0.542737, 'mdd_zero_edge_log': 0.26904, 'mdd_zero_edge_simple': 0.235887}
-{'w': 1.0, 'te': 0.06, 'a': 0.01, 'gamma': 2.138725, 'ce_change': 0.00615, 'breakeven': 0.00385, 'median_growth_drag': -0.0082, 'log_edge': 0.0082, 'p16': -0.09907, 'p50': 0.178214, 'p84': 0.540841, 'p_trail': 0.270536, 'mdd_zero_edge_log': 0.336299, 'mdd_zero_edge_simple': 0.285591}
+{'w': 1.0, 'te': 0.04, 'a': 0.0, 'beta': 1.0, 'gamma': 2.138725, 'beta_part': 0.0, 'stock_vol': 0.158046, 'ce_change': -0.001711, 'breakeven': 0.001711, 'median_growth_drag': 0.0008, 'log_edge': -0.0008, 'p16': -0.177071, 'p50': -0.015873, 'p84': 0.176902, 'p_trail': 0.535635, 'mdd_zero_edge_log': 0.2242, 'mdd_zero_edge_log_in_wealth': 0.200844, 'mdd_zero_edge_simple': 0.197604}
+{'w': 0.6, 'te': 0.08, 'a': 0.0, 'beta': 1.0, 'gamma': 3.564542, 'beta_part': 0.0, 'stock_vol': 0.172564, 'ce_change': -0.004106, 'breakeven': 0.006844, 'median_growth_drag': 0.001152, 'log_edge': -0.001152, 'p16': -0.211563, 'p50': -0.022777, 'p84': 0.211213, 'p_trail': 0.542737, 'mdd_zero_edge_log': 0.26904, 'mdd_zero_edge_log_in_wealth': 0.235887, 'mdd_zero_edge_simple': 0.23145}
+{'w': 1.0, 'te': 0.06, 'a': 0.01, 'beta': 1.0, 'gamma': 2.138725, 'beta_part': 0.0, 'stock_vol': 0.164251, 'ce_change': 0.00615, 'breakeven': 0.00385, 'median_growth_drag': -0.0082, 'log_edge': 0.0082, 'p16': -0.09907, 'p50': 0.178214, 'p84': 0.540841, 'p_trail': 0.270536, 'mdd_zero_edge_log': 0.336299, 'mdd_zero_edge_log_in_wealth': 0.285591, 'mdd_zero_edge_simple': 0.279159}
+Beta at 4.6% tracking error, 100% stocks, no expected return over the market:
+  beta 0.90: break-even -0.274%/yr (beta part -0.500%) CE +0.274%/yr
+  beta 1.00: break-even +0.226%/yr (beta part +0.000%) CE -0.226%/yr
+  beta 1.10: break-even +0.726%/yr (beta part +0.500%) CE -0.726%/yr
+  beta 1.20: break-even +1.226%/yr (beta part +1.000%) CE -1.226%/yr
+70/30 VTI/AVUV preset (TE 4.6%, beta 1.07): break-even 0.576%/yr, of which beta 0.350% and tracking error 0.226%; CE at 0.5% expected -0.076%/yr
+Clamp: beta 1.2 with 1% TE uses TE 0.0306 (|beta-1| x sigma)
+Edge detection: a 1% edge at 8% TE is IR 0.125; (1.96/IR)^2 = 246 years
 
 == B. US small value vs. the market (Ken French, before costs) ==
-small_value_full: 192607-202609 TE 13.84% active +3.44%/yr IR 0.25 | worst rel DD 55.4% (192705 to 193112) | longest below peak 20.5y (200604 to 202609) | end vs Mar 2006 -42.2%, vs Sep 2020 +22.3% | 10y windows trailing 17.1% of 1084 | zero-drift E[max rel DD] 82.4%
+small_value_full: 192607-202609 TE 13.84% active +3.44%/yr IR(log) 0.25 | worst rel DD 55.4% (192705 to 193112) | longest below peak 20.5y (200604 to 202609) | end vs Mar 2006 -42.2%, vs Sep 2020 +22.3% | 10y windows trailing 17.1% of 1084 | zero-drift E[max rel DD] 78.5% (1 - exp(-E[log DD]) 82.4%) | VR(120) 0.94
+    arithmetic active +5.44%/yr, TE 15.23%, IR(arith) 0.36 | CAPM beta 1.315, alpha +2.82%/yr, residual vol 14.09%, alpha/omega 0.20
     rel DD 55.4%: peak 192705, trough 193112, regained 193306
     rel DD 52.7%: peak 200603, trough 202009, regained not regained
     rel DD 46.3%: peak 193703, trough 193908, regained 194303
-mix_70_30_full: 192607-202609 TE 4.24% active +1.24%/yr IR 0.29 | worst rel DD 20.6% (192705 to 193112) | longest below peak 20.5y (200604 to 202609) | end vs Mar 2006 -12.3%, vs Sep 2020 +7.7% | 10y windows trailing 15.5% of 1084 | zero-drift E[max rel DD] 41.2%
+mix_70_30_full: 192607-202609 TE 4.24% active +1.24%/yr IR(log) 0.29 | worst rel DD 20.6% (192705 to 193112) | longest below peak 20.5y (200604 to 202609) | end vs Mar 2006 -12.3%, vs Sep 2020 +7.7% | 10y windows trailing 15.5% of 1084 | zero-drift E[max rel DD] 39.9% (1 - exp(-E[log DD]) 41.2%) | VR(120) 0.95
+    arithmetic active +1.63%/yr, TE 4.57%, IR(arith) 0.36 | CAPM beta 1.095, alpha +0.85%/yr, residual vol 4.23%, alpha/omega 0.20
     rel DD 20.6%: peak 192705, trough 193112, regained 193305
     rel DD 18.6%: peak 200603, trough 202009, regained not regained
     rel DD 16.2%: peak 193703, trough 193908, regained 194302
-small_value_1990: 199001-202609 TE 11.80% active +1.35%/yr IR 0.11 | worst rel DD 52.7% (200603 to 202009) | longest below peak 20.5y (200604 to 202609) | end vs Mar 2006 -42.2%, vs Sep 2020 +22.3% | 10y windows trailing 42.9% of 322 | zero-drift E[max rel DD] 59.2%
+small_value_1990: 199001-202609 TE 11.80% active +1.35%/yr IR(log) 0.11 | worst rel DD 52.7% (200603 to 202009) | longest below peak 20.5y (200604 to 202609) | end vs Mar 2006 -42.2%, vs Sep 2020 +22.3% | 10y windows trailing 42.9% of 322 | zero-drift E[max rel DD] 56.7% (1 - exp(-E[log DD]) 59.2%) | VR(120) 1.58
+    arithmetic active +2.22%/yr, TE 11.75%, IR(arith) 0.19 | CAPM beta 1.064, alpha +1.65%/yr, residual vol 11.73%, alpha/omega 0.14
     rel DD 52.7%: peak 200603, trough 202009, regained not regained
     rel DD 34.4%: peak 199710, trough 199903, regained 200102
     rel DD 19.3%: peak start, trough 199012, regained 199203
-mix_70_30_1990: 199001-202609 TE 3.54% active +0.55%/yr IR 0.16 | worst rel DD 18.6% (200603 to 202009) | longest below peak 20.5y (200604 to 202609) | end vs Mar 2006 -12.3%, vs Sep 2020 +7.7% | 10y windows trailing 41.0% of 322 | zero-drift E[max rel DD] 23.6%
+mix_70_30_1990: 199001-202609 TE 3.54% active +0.55%/yr IR(log) 0.16 | worst rel DD 18.6% (200603 to 202009) | longest below peak 20.5y (200604 to 202609) | end vs Mar 2006 -12.3%, vs Sep 2020 +7.7% | 10y windows trailing 41.0% of 322 | zero-drift E[max rel DD] 23.1% (1 - exp(-E[log DD]) 23.6%) | VR(120) 1.60
+    arithmetic active +0.67%/yr, TE 3.53%, IR(arith) 0.19 | CAPM beta 1.019, alpha +0.49%/yr, residual vol 3.52%, alpha/omega 0.14
     rel DD 18.6%: peak 200603, trough 202009, regained not regained
     rel DD 11.7%: peak 199710, trough 199903, regained 200102
     rel DD 6.2%: peak start, trough 199012, regained 199203

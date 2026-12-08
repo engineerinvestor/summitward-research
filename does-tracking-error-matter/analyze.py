@@ -4,25 +4,36 @@ Prints every Summitward-calculated figure quoted in
 https://summitward.com/learn/does-tracking-error-matter and writes
 output/results.json. Standard library only.
 
-Part A, model. A stock portfolio with beta 1 whose difference from the market
-is independent, zero-mean noise with annual standard deviation TE (its
-tracking error). An investor holds a share w of wealth in it and the rest in
-cash, and is assumed to have chosen w optimally for the market alone, which
-implies a mean-variance risk aversion of
+Part A, model. A stock portfolio R_p = beta*R_m + eps whose residual eps is
+independent of the market, so its tracking error satisfies
+TE^2 = (beta - 1)^2 sigma^2 + Var(eps). An investor holds a share w of wealth in
+it and the rest in cash, and is assumed to have chosen w optimally for the
+market alone, which implies a mean-variance risk aversion of
 
     gamma = ERP / (w * sigma^2)
 
-where ERP is the equity premium and sigma the market's volatility. Then
+where ERP is the equity premium and sigma the market's volatility. With
+extra = TE^2 + 2(beta - 1) sigma^2, the added variance of the stock holdings,
 
-    certainty-equivalent change = w*a - (gamma/2) * (w*TE)^2   per year
-    break-even return over market = (gamma/2) * w * TE^2 = (ERP/2) * (TE/sigma)^2
+    certainty-equivalent change = w*a - (gamma/2) * w^2 * extra   per year
+    break-even return over market = (beta - 1)*ERP + (ERP/2) * (TE/sigma)^2
 
-for an expected return a over the market. Relative wealth against holding the
-market in the same share: log edge e = w*a - (w*TE)^2/2 per year, log spread
+for an expected return a over the market. Writing a = (beta - 1)*ERP + alpha,
+the change is w * (alpha - (ERP/2)(TE/sigma)^2): the hurdle beyond what the
+beta earns is the same at every beta. Relative wealth against holding the
+market in the same share: log edge e = w*a - w^2*extra/2 per year, log spread
 w*TE*sqrt(T); percentiles exp(e*T + z*w*TE*sqrt(T)); chance of trailing
-Phi(-e*sqrt(T)/(w*TE)); expected maximum relative drawdown with zero drift
-sqrt(pi/2)*w*TE*sqrt(T) (Magdon-Ismail et al. 2004), in log terms, also shown
-as a simple percentage.
+Phi(-e*sqrt(T)/(w*TE)).
+
+Expected maximum relative drawdown with zero drift. Magdon-Ismail et al. (2004)
+give E[D] = sqrt(pi/2) * s for a driftless Brownian motion with s = w*TE*sqrt(T),
+in log terms. 1 - exp(-E[D]) overstates the expected simple drawdown, since
+1 - exp(-x) is concave. By Levy's theorem the drawdown of a driftless Brownian
+motion has the law of |W|, so the maximum drawdown is s*M with M = sup |W_t| on
+[0, 1], whose distribution function is
+    P(M < x) = (4/pi) * sum_k (-1)^k/(2k+1) * exp(-(2k+1)^2 pi^2 / (8 x^2)).
+expected_simple_mdd(s) integrates E[1 - exp(-s M)] from it; the same series
+gives E[M] = sqrt(pi/2) as a check.
 
 Tracking errors for the largest 20, 100 and 300 stocks are read from Blitz,
 Hanauer and Lohre (2026), Exhibit 1: about 4% at 100 and 2% at 300 are stated
@@ -34,7 +45,14 @@ Part B, history. Ken French's value-weighted US small-value portfolio
 (Mkt-RF + RF), monthly, July 1926 to the latest month in the files, plus a
 70% market / 30% small-value mix rebalanced monthly. Research portfolios carry
 no fees, trading costs or taxes. Active returns are monthly log differences;
-tracking error is their standard deviation (n - 1) times sqrt(12).
+tracking error is their standard deviation (n - 1) times sqrt(12). Also
+reported: the information ratio from arithmetic monthly active returns (the
+usual convention) and from log returns; Treynor and Black's appraisal ratio,
+CAPM alpha over residual volatility, from an OLS regression of monthly excess
+returns on the market's; and the 120-month variance ratio of cumulative log
+active returns (overlapping windows; 1 under independence).
+
+The 70% VTI / 30% AVUV preset's beta of 1.07 comes from mix_beta.py.
 
     python3 analyze.py > output/output.txt
 """
@@ -54,13 +72,48 @@ ERP = 0.05
 SIGMA = 0.1529
 HORIZON = 20
 BLITZ_TE = {20: 0.08, 100: 0.04, 300: 0.02}
+# 70% VTI / 30% AVUV against VTI, Oct 2019 to Sep 2026 (mix_beta.py): tracking
+# error 4.57% (quant-investing-factor-risk-models), beta 1.068 rounded.
+MIX_TE = 0.046
+MIX_BETA = 1.07
 
 
-def model(w: float, te: float, a: float, years: float, erp=ERP, sigma=SIGMA) -> dict:
+def sup_abs_bm_cdf(x: float) -> float:
+    """P(sup_{0<=t<=1} |W_t| < x) for a standard Brownian motion."""
+    if x < 0.1:
+        return 0.0
+    total = 0.0
+    for k in range(60):
+        j = 2 * k + 1
+        total += (-1) ** k / j * math.exp(-j * j * math.pi**2 / (8 * x * x))
+    return 4 / math.pi * total
+
+
+def simpson(f, a: float, b: float, n: int = 2000) -> float:
+    h = (b - a) / n
+    acc = f(a) + f(b)
+    for i in range(1, n):
+        acc += (4 if i % 2 else 2) * f(a + i * h)
+    return acc * h / 3
+
+
+def expected_simple_mdd(s: float) -> float:
+    """E[1 - exp(-s M)], M = sup|W| on [0, 1]: expected maximum drawdown in wealth
+    terms of a driftless Brownian motion whose log spread over the horizon is s."""
+    if s <= 0:
+        return 0.0
+    return simpson(lambda x: s * math.exp(-s * x) * (1 - sup_abs_bm_cdf(x)), 0.0, 12.0)
+
+
+def model(
+    w: float, te: float, a: float, years: float, erp=ERP, sigma=SIGMA, beta=1.0
+) -> dict:
+    te = max(te, abs(beta - 1) * sigma)  # TE cannot be below the beta part
     gamma = erp / (w * sigma * sigma)
-    dce = w * a - 0.5 * gamma * (w * te) ** 2
-    breakeven = 0.5 * gamma * w * te * te
-    edge = w * a - 0.5 * (w * te) ** 2
+    extra = te * te + 2 * (beta - 1) * sigma * sigma
+    dce = w * a - 0.5 * gamma * w * w * extra
+    breakeven = (beta - 1) * erp + 0.5 * erp * (te / sigma) ** 2
+    edge = w * a - 0.5 * w * w * extra
     spread = w * te * math.sqrt(years)
     if te > 0:
         p_trail = PHI(-edge * math.sqrt(years) / (w * te))
@@ -72,7 +125,10 @@ def model(w: float, te: float, a: float, years: float, erp=ERP, sigma=SIGMA) -> 
         "te": te,
         "a": a,
         "years": years,
+        "beta": beta,
         "gamma": gamma,
+        "beta_part": (beta - 1) * erp,
+        "stock_vol": math.sqrt(sigma * sigma + extra),
         "ce_change": dce,
         "breakeven": breakeven,
         "median_growth_drag": -edge,
@@ -82,7 +138,8 @@ def model(w: float, te: float, a: float, years: float, erp=ERP, sigma=SIGMA) -> 
         "p84": math.exp(edge * years + spread) - 1,
         "p_trail": p_trail,
         "mdd_zero_edge_log": mdd_log,
-        "mdd_zero_edge_simple": 1 - math.exp(-mdd_log),
+        "mdd_zero_edge_log_in_wealth": 1 - math.exp(-mdd_log),
+        "mdd_zero_edge_simple": expected_simple_mdd(spread),
     }
 
 
@@ -102,6 +159,43 @@ def read_block(path: Path, first_col: str) -> dict[str, list[float]]:
             else:
                 break
     return out
+
+
+def capm(port: list[float], bench: list[float], rf: list[float]) -> dict:
+    """OLS of monthly portfolio excess returns on the benchmark's; annualized."""
+    y = [p - r for p, r in zip(port, rf)]
+    x = [b - r for b, r in zip(bench, rf)]
+    n = len(y)
+    mx, my = sum(x) / n, sum(y) / n
+    sxx = sum((v - mx) ** 2 for v in x)
+    sxy = sum((u - mx) * (v - my) for u, v in zip(x, y))
+    beta = sxy / sxx
+    alpha_m = my - beta * mx
+    resid = [v - alpha_m - beta * u for u, v in zip(x, y)]
+    omega = math.sqrt(sum(e * e for e in resid) / (n - 2)) * math.sqrt(12)
+    arith = [p - b for p, b in zip(port, bench)]
+    arith_mean = sum(arith) / n * 12
+    arith_te = stdev(arith) * math.sqrt(12)
+    return {
+        "beta": beta,
+        "alpha": alpha_m * 12,
+        "omega": omega,
+        "appraisal_ratio": alpha_m * 12 / omega,
+        "active_arith_per_year": arith_mean,
+        "te_arith": arith_te,
+        "information_ratio_arith": arith_mean / arith_te,
+    }
+
+
+def variance_ratio(active: list[float], q: int = 120) -> float:
+    """Variance of overlapping q-month sums over q times the monthly variance."""
+    cum = [0.0]
+    for v in active:
+        cum.append(cum[-1] + v)
+    sums = [cum[i + q] - cum[i] for i in range(len(active) - q + 1)]
+    m = sum(sums) / len(sums)
+    var_q = sum((v - m) ** 2 for v in sums) / (len(sums) - 1)
+    return var_q / (q * stdev(active) ** 2)
 
 
 def relative_stats(port: list[float], bench: list[float], months: list[str]) -> dict:
@@ -137,7 +231,8 @@ def relative_stats(port: list[float], bench: list[float], months: list[str]) -> 
         "months": n,
         "te": te,
         "active_log_per_year": mean,
-        "information_ratio": mean / te,
+        "information_ratio_log": mean / te,
+        "variance_ratio_120": variance_ratio(active),
         "worst_rel_drawdown_simple": 1 - math.exp(-worst),
         "worst_rel_drawdown_log": worst,
         "worst_peak": months[worst_peak_i] if worst_peak_i >= 0 else "start",
@@ -150,7 +245,9 @@ def relative_stats(port: list[float], bench: list[float], months: list[str]) -> 
         "peak_month": months[peak_i] if peak_i >= 0 else "start",
         "share_10y_windows_trailing": sum(1 for x in windows if x < 0) / len(windows),
         "n_10y_windows": len(windows),
-        "expected_mdd_zero_drift_simple": 1 - math.exp(-math.sqrt(math.pi / 2) * te * math.sqrt(years)),
+        "expected_mdd_zero_drift_simple": expected_simple_mdd(te * math.sqrt(years)),
+        "expected_mdd_zero_drift_log_in_wealth": 1
+        - math.exp(-math.sqrt(math.pi / 2) * te * math.sqrt(years)),
         "rel_log_path": rel,
     }
 
@@ -212,14 +309,21 @@ def main() -> None:
     mdd = math.sqrt(math.pi / 2) * s
     print(f"fn3: 15% market + 6% TE -> {fn3:.2%} total volatility")
     print(f"fn4: 6% TE x sqrt(20) = {s:.4f} log; wealth {math.exp(-s) - 1:+.1%} / {math.exp(s) - 1:+.1%}")
-    print(f"fn4: E[max rel DD] = sqrt(pi/2) x 6% x sqrt(20) = {mdd:.3f} log = {1 - math.exp(-mdd):.1%} simple")
+    mdd_simple = expected_simple_mdd(s)
+    print(
+        f"fn4: E[max rel DD] = sqrt(pi/2) x 6% x sqrt(20) = {mdd:.3f} log "
+        f"(1 - exp(-E) = {1 - math.exp(-mdd):.1%}); expected simple {mdd_simple:.1%}"
+    )
+    em = simpson(lambda x: 1 - sup_abs_bm_cdf(x), 0.0, 12.0)
+    print(f"check: E[sup|W|] on [0,1] by series {em:.10f} vs sqrt(pi/2) {math.sqrt(math.pi / 2):.10f}")
     results["footnotes"] = {
         "fn3_total_vol": fn3,
         "fn4_log_sd": s,
         "fn4_wealth_low": math.exp(-s) - 1,
         "fn4_wealth_high": math.exp(s) - 1,
         "fn4_mdd_log": mdd,
-        "fn4_mdd_simple": 1 - math.exp(-mdd),
+        "fn4_mdd_log_in_wealth": 1 - math.exp(-mdd),
+        "fn4_mdd_simple": mdd_simple,
     }
 
     print("\n== Calculator test vectors ==")
@@ -227,12 +331,32 @@ def main() -> None:
     for v in vectors:
         print({k: round(x, 6) for k, x in v.items() if isinstance(x, float)})
     results["vectors"] = vectors
+    print("Beta at 4.6% tracking error, 100% stocks, no expected return over the market:")
+    beta_vectors = [model(1.0, MIX_TE, 0.0, 20, beta=b) for b in (0.9, 1.0, 1.1, 1.2)]
+    for v in beta_vectors:
+        print(
+            f"  beta {v['beta']:.2f}: break-even {v['breakeven']:+.3%}/yr (beta part {v['beta_part']:+.3%}) "
+            f"CE {v['ce_change']:+.3%}/yr"
+        )
+    mixv = model(1.0, MIX_TE, 0.0, 20, beta=MIX_BETA)
+    print(
+        f"70/30 VTI/AVUV preset (TE {MIX_TE:.1%}, beta {MIX_BETA}): break-even {mixv['breakeven']:.3%}/yr, "
+        f"of which beta {mixv['beta_part']:.3%} and tracking error {mixv['breakeven'] - mixv['beta_part']:.3%}; "
+        f"CE at 0.5% expected {model(1.0, MIX_TE, 0.005, 20, beta=MIX_BETA)['ce_change']:+.3%}/yr"
+    )
+    clamp = model(1.0, 0.01, 0.0, 20, beta=1.2)
+    print(f"Clamp: beta 1.2 with 1% TE uses TE {clamp['te']:.4f} (|beta-1| x sigma)")
+    results["beta_vectors"] = beta_vectors + [mixv, clamp]
+    ir = 0.01 / 0.08
+    print(f"Edge detection: a 1% edge at 8% TE is IR {ir:.3f}; (1.96/IR)^2 = {(1.96 / ir) ** 2:.0f} years")
+    results["edge_detection_years"] = (1.96 / ir) ** 2
 
     print("\n== B. US small value vs. the market (Ken French, before costs) ==")
     ff = read_block(DATA / "F-F_Research_Data_Factors.csv", "Mkt-RF")
     six = read_block(DATA / "6_Portfolios_2x3.csv", "SMALL LoBM")
     months = sorted(set(ff) & set(six))
     mkt = [(ff[t][0] + ff[t][3]) / 100 for t in months]
+    rf = [ff[t][3] / 100 for t in months]
     sv = [six[t][2] / 100 for t in months]
     mix = [0.7 * m + 0.3 * v for m, v in zip(mkt, sv)]
     k90 = months.index("199001")
@@ -244,17 +368,26 @@ def main() -> None:
         ("mix_70_30_1990", mix, k90),
     ]:
         st = relative_stats(port[start:], mkt[start:], months[start:])
+        st["capm"] = capm(port[start:], mkt[start:], rf[start:])
         ms = months[start:]
         st["end_vs_2006_03"] = math.exp(st["rel_log_path"][-1] - level_at(st, ms, "200603")) - 1
         st["end_vs_2020_09"] = math.exp(st["rel_log_path"][-1] - level_at(st, ms, "202009")) - 1
         print(
             f"{label}: {st['first']}-{st['last']} TE {st['te']:.2%} active {st['active_log_per_year']:+.2%}/yr "
-            f"IR {st['information_ratio']:.2f} | worst rel DD {st['worst_rel_drawdown_simple']:.1%} "
+            f"IR(log) {st['information_ratio_log']:.2f} | worst rel DD {st['worst_rel_drawdown_simple']:.1%} "
             f"({st['worst_peak']} to {st['worst_trough']}) | longest below peak "
             f"{st['longest_below_peak_years']:.1f}y ({st['longest_below_peak_from']} to {st['longest_below_peak_to']}) | "
             f"end vs Mar 2006 {st['end_vs_2006_03']:+.1%}, vs Sep 2020 {st['end_vs_2020_09']:+.1%} | "
             f"10y windows trailing {st['share_10y_windows_trailing']:.1%} of {st['n_10y_windows']} | "
-            f"zero-drift E[max rel DD] {st['expected_mdd_zero_drift_simple']:.1%}"
+            f"zero-drift E[max rel DD] {st['expected_mdd_zero_drift_simple']:.1%} "
+            f"(1 - exp(-E[log DD]) {st['expected_mdd_zero_drift_log_in_wealth']:.1%}) | "
+            f"VR(120) {st['variance_ratio_120']:.2f}"
+        )
+        c = st["capm"]
+        print(
+            f"    arithmetic active {c['active_arith_per_year']:+.2%}/yr, TE {c['te_arith']:.2%}, "
+            f"IR(arith) {c['information_ratio_arith']:.2f} | CAPM beta {c['beta']:.3f}, "
+            f"alpha {c['alpha']:+.2%}/yr, residual vol {c['omega']:.2%}, alpha/omega {c['appraisal_ratio']:.2f}"
         )
         st["deepest_episodes"] = drawdown_episodes(st["rel_log_path"], ms)
         for e in st["deepest_episodes"]:
