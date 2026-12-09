@@ -1,0 +1,157 @@
+== A1. 4% annual-coupon bonds priced at par (yield 4%), +/-100 bp
+maturity  modDur   convex   yields -1pt   yields +1pt   2nd-order term
+    2y     1.89      5.4       +1.91%        -1.86%    0.027 pt
+    5y     4.45     25.0       +4.58%        -4.33%    0.125 pt
+   10y     8.11     80.8       +8.53%        -7.72%    0.404 pt
+   20y    13.59    240.7      +14.88%       -12.46%    1.203 pt
+   30y    17.29    419.9      +19.60%       -15.37%    2.100 pt
+30y zero   28.85    859.8      +33.62%       -24.96%    4.299 pt
+
+== A2. 30-year 4% bond: exact change vs approximations
+shock    duration only   dur + convexity   exact
+ -300        +51.88%          +70.77%    +77.42%
+ -200        +34.58%          +42.98%    +44.79%
+ -100        +17.29%          +19.39%    +19.60%
+  -50         +8.65%           +9.17%     +9.20%
+  +50         -8.65%           -8.12%     -8.14%
+ +100        -17.29%          -15.19%    -15.37%
+ +200        -34.58%          -26.19%    -27.53%
+ +300        -51.88%          -32.98%    -37.23%
+
+== A3. 20-year 4% bond, semiannual coupons, +100 bp (the calculator default)
+Macaulay 13.95  modified 13.68  convexity 239.88  exact -12.55%  duration -13.68%  dur+conv -12.48%
+
+== A4. Materiality: yield move at which the convexity term reaches 0.5 pt
+convexity    5:   447 bp
+convexity   25:   200 bp
+convexity   80:   112 bp
+convexity  240:    65 bp
+convexity  420:    49 bp
+convexity  860:    34 bp
+
+== A5. Bullet (10y zero) vs barbell (50% 2y zero + 50% 18y zero), flat 4% curve,
+   continuously compounded, so a zero's duration is its maturity and its convexity the square
+duration both 10; convexity bullet 100, barbell 164 (+64%)
+ -200 bp  bullet  +22.14%  barbell  +23.71%  barbell ahead by +1.57 pt
+ -100 bp  bullet  +10.52%  barbell  +10.87%  barbell ahead by +0.35 pt
+  -50 bp  bullet   +5.13%  barbell   +5.21%  barbell ahead by +0.08 pt
+  +50 bp  bullet   -4.88%  barbell   -4.80%  barbell ahead by +0.08 pt
+ +100 bp  bullet   -9.52%  barbell   -9.23%  barbell ahead by +0.29 pt
+ +200 bp  bullet  -18.13%  barbell  -17.08%  barbell ahead by +1.05 pt
+Only the 18y yield rises 100 bp: barbell -8.24%, bullet +0.00%
+Only the 2y yield rises 100 bp: barbell -0.99%, bullet +0.00%
+
+== A6. iShares figures and the equal-duration TLT vs GOVZ + T-bills mix
+zero with modified duration 26.5 at 5%: textbook convexity 727; iShares GOVZ reports 7.17 (x100 = 717)
+GOVZ weight for TLT's duration: 56.2% (rest in T-bills, duration ~0)
+convexity: TLT 313, mix 403 (+29%)
+-100 bp parallel, 2nd-order estimate: TLT +16.45%, mix +16.89%
++100 bp parallel, 2nd-order estimate: TLT -13.32%, mix -12.87%
+
+GSW rows 17083: 1961-06-14 to 2026-12-04
+SVENY10 first published 1971-08-16
+SVENY18 first published 1981-07-02
+SVENY30 first published 1985-11-25
+parameter check: max |NSS yield - published SVENY| over the last 2,000 days = 0.0000 pt
+
+== B1. Latest fitted curve, 2026-12-04
+zero yields (cc, %): 1y 4.63, 2y 4.75, 5y 4.79, 10y 5.00, 18y 5.42, 20y 5.47, 25y 5.51, 30y 5.43
+instantaneous forwards (%): 10y 5.62, 20y 5.88, 25y 5.38, 30y 4.72
+days since 2007 with the 25y forward below the 20y forward: 2737 of 4985 (54.9%)
+
+== B2. 10y zero bullet vs 50/50 2y + 18y zero barbell, rebalanced each year end
+(holding year = the year the position is held; 2026 runs to 2026-12-04; the 18y point is published from 1981-07)
+year   bullet   barbell    gap    roll   first   conv    dy2  dy10  dy18
+1982   +50.32%  +51.61%  +1.28  +0.04  -1.44  +1.90   -402  -302  -268
+1983    +0.34%   +2.68%  +2.34  +0.72  +1.38  +0.16   +113  +115   +88
+1984   +14.47%  +13.79%  -0.68  -0.39  -0.21  -0.00    -60   -17   -11
+1985   +39.14%  +34.28%  -4.86  -0.55  -4.27  +0.38   -202  -230  -185
+1986   +28.02%  +29.02%  +1.00  -0.55  +0.26  +0.94   -158  -162  -168
+1987    -4.18%   -1.25%  +2.93  -0.81  +3.58  -0.07   +132  +138   +96
+1988    +8.67%   +9.72%  +1.05  -1.14  +2.06  +0.03   +129    +6   -20
+1989   +20.86%  +19.17%  -1.68  -0.18  -1.48  +0.14   -120  -110   -92
+1990    +5.97%   +4.26%  -1.71  -0.17  -1.56  +0.15    -62   +31   +49
+1991   +21.28%  +18.06%  -3.22  -1.04  -1.86  -0.00   -233  -109   -82
+1992    +8.81%   +7.63%  -1.19  -1.63  +0.52  +0.00    -31    -3    -4
+1993   +19.05%  +15.95%  -3.10  -1.43  -1.62  +0.15    -30  -102   -89
+1994    -9.05%   -5.63%  +3.43  -1.10  +4.54  -0.29   +336  +174  +118
+1995   +31.66%  +29.20%  -2.46  +0.00  -2.95  +0.52   -242  -213  -180
+1996    -0.62%   -0.35%  +0.28  -0.31  +0.45  +0.15    +68   +75   +72
+1997   +13.47%  +14.23%  +0.76  -0.26  +0.69  +0.25    -21   -66   -76
+1998   +14.38%  +12.24%  -2.14  -0.06  -1.94  -0.02   -103   -78   -57
+1999    -9.36%   -6.50%  +2.86  -0.35  +2.92  +0.21   +160  +170  +135
+2000   +21.47%  +19.12%  -2.34  -0.71  -1.74  +0.30   -104  -136  -118
+2001    +5.09%   +4.38%  -0.71  -0.50  -0.26  +0.10   -208   +17   +34
+2002   +20.71%  +13.44%  -7.26  -1.50  -4.98  -0.28   -147  -126   -76
+2003    +3.31%   +2.25%  -1.06  -2.14  +1.11  -0.01    +23   +31   +21
+2004    +7.38%   +6.88%  -0.50  -1.95  +1.33  +0.09   +124   -15   -36
+2005    +4.57%   +7.34%  +2.77  -1.11  +3.59  +0.10   +132    +4   -42
+2006    +2.09%   +1.91%  -0.18  -0.29  +0.10  +0.02    +39   +30   +28
+2007   +10.48%   +8.50%  -1.98  -0.33  -1.49  -0.05   -174   -46   -29
+2008   +20.46%  +18.70%  -1.77  -1.61  -0.46  +0.44   -246  -141  -137
+2009    -6.77%  -10.14%  -3.37  -2.79  -1.62  +1.05    +57  +130  +159
+2010   +12.61%   +7.80%  -4.81  -2.56  -1.95  -0.03    -55   -64   -41
+2011   +21.27%  +19.66%  -1.61  -2.37  -0.19  +0.88    -35  -156  -159
+2012    +5.42%   +2.44%  -2.98  -1.61  -1.28  -0.01     +1   -17    -2
+2013    -8.64%   -6.88%  +1.75  -1.39  +2.99  +0.13    +15  +140  +111
+2014   +13.29%  +16.10%  +2.80  -2.26  +3.79  +1.02    +31   -97  -136
+2015    +1.73%   +0.27%  -1.46  -0.70  -0.75  +0.02    +37   +13   +20
+2016    +1.48%   +1.31%  -0.17  -0.65  +0.48  -0.00    +13   +17   +12
+2017    +3.93%   +4.49%  +0.56  -0.67  +1.14  +0.05    +68   -11   -28
+2018    +0.34%   -0.43%  -0.76  -0.24  -0.54  +0.04    +60   +27   +30
+2019   +10.25%   +9.27%  -0.98  -0.19  -0.85  +0.07    -89   -74   -63
+2020   +12.81%  +11.07%  -1.74  -0.20  -1.61  +0.07   -148  -103   -85
+2021    -4.47%   -2.82%  +1.65  -0.65  +2.33  -0.05    +64   +66   +44
+2022   -17.16%  -16.55%  +0.60  -0.31  -0.27  +1.47   +368  +228  +223
+2023    +3.87%   +4.12%  +0.25  +0.33  -0.08  +0.00    -22    +4    +3
+2024    -1.81%   -1.83%  -0.02  -0.10  -0.11  +0.23     +1   +68   +75
+2025    +8.89%   +5.75%  -3.15  -0.28  -2.66  -0.06    -76   -34    -3
+2026    -1.88%   -1.07%  +0.81  -0.60  +1.36  +0.02   +128   +74   +59
+
+window      n  gap bp/yr  roll  first  conv  barbell won   t   sd
+1982-2026   45     -68      -81    -8   +23   17 of 45  -2.00  229
+1982-1989    8     +17      -36    -1   +43    5 of 8   +0.19  252
+1990-2026   37     -87      -91    -9   +18   12 of 37  -2.36  224
+2008-2026   19     -76      -99    -1   +28    7 of 19  -1.68  197
+
+== B3. Robustness: other barbell pairs around the same 10y bullet
+1/19  1982-2026: gap   -87 bp/yr, convexity  +29, roll  -104, barbell won 16 of 45
+1/19  1982-1989: gap   -14 bp/yr, convexity  +51, roll   -74, barbell won 4 of 8
+1/19  1990-2026: gap  -103 bp/yr, convexity  +24, roll  -110, barbell won 12 of 37
+1/19  2008-2026: gap   -78 bp/yr, convexity  +36, roll  -110, barbell won 7 of 19
+2/18  1982-2026: gap   -68 bp/yr, convexity  +23, roll   -81, barbell won 17 of 45
+2/18  1982-1989: gap   +17 bp/yr, convexity  +43, roll   -36, barbell won 5 of 8
+2/18  1990-2026: gap   -87 bp/yr, convexity  +18, roll   -91, barbell won 12 of 37
+2/18  2008-2026: gap   -76 bp/yr, convexity  +28, roll   -99, barbell won 7 of 19
+3/17  1982-2026: gap   -51 bp/yr, convexity  +18, roll   -61, barbell won 18 of 45
+3/17  1982-1989: gap   +27 bp/yr, convexity  +36, roll   -20, barbell won 5 of 8
+3/17  1990-2026: gap   -68 bp/yr, convexity  +14, roll   -70, barbell won 13 of 37
+3/17  2008-2026: gap   -63 bp/yr, convexity  +21, roll   -78, barbell won 8 of 19
+5/15  1982-2026: gap   -24 bp/yr, convexity   +9, roll   -29, barbell won 17 of 45
+5/15  1982-1989: gap   +25 bp/yr, convexity  +21, roll    -4, barbell won 6 of 8
+5/15  1990-2026: gap   -35 bp/yr, convexity   +7, roll   -35, barbell won 11 of 37
+5/15  2008-2026: gap   -35 bp/yr, convexity  +11, roll   -39, barbell won 6 of 19
+
+monthly rebalancing, 2/18 (annualized):
+1982-2026: gap   -57 bp/yr, roll   -74, convexity  +25, months won 251 of 540
+1982-1989: gap   +47 bp/yr, roll   -21, convexity  +65, months won 52 of 96
+1990-2026: gap   -80 bp/yr, roll   -86, convexity  +16, months won 199 of 444
+2008-2026: gap   -81 bp/yr, roll   -92, convexity  +20, months won 101 of 228
+
+== B4. Realized volatility of zero yields (monthly changes, annualized, bp)
+1982-2026: 2y 106, 10y 103, 18y 97, 30y 109
+1990-2026: 2y 88, 10y 90, 18y 83, 30y 78
+2016-2026: 2y 84, 10y 85, 18y 80, 30y 73
+
+== B5. Latest curve (2026-12-04): one-year roll-down vs convexity value, 2/18 vs 10
+one-year roll-down: bullet 5.54%, barbell 5.44%, give-up 10 bp
+convexity gap (cc units) 64; break-even yield volatility 57 bp/yr
+  at 60 bp/yr, barbell's convexity value 0.5*dC*sigma^2 = 12 bp
+  at 80 bp/yr, barbell's convexity value 0.5*dC*sigma^2 = 20 bp
+  at 100 bp/yr, barbell's convexity value 0.5*dC*sigma^2 = 32 bp
+
+== B6. Did the starting roll-down give-up predict the year's gap? (2/18 vs 10, year ends)
+median starting give-up 60 bp; years at or below it: mean gap -56 bp (won 9 of 23); above it: -81 bp (won 8 of 22); correlation -0.24
+starting give-up by year (bp): 2019 19, 2020 20, 2021 65, 2022 31, 2023 -33, 2024 10, 2025 28, 2026 60
+
+wrote bond-convexity.json

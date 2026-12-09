@@ -1,0 +1,1172 @@
+{
+ "source": "Federal Reserve GSW nominal yield curve (feds200628.csv); iShares product pages",
+ "parBonds": [
+  {
+   "years": 2,
+   "modDur": 1.89,
+   "convexity": 5.4,
+   "down100": 1.91,
+   "up100": -1.86,
+   "correctionPts": 0.027
+  },
+  {
+   "years": 5,
+   "modDur": 4.45,
+   "convexity": 25.0,
+   "down100": 4.58,
+   "up100": -4.33,
+   "correctionPts": 0.125
+  },
+  {
+   "years": 10,
+   "modDur": 8.11,
+   "convexity": 80.8,
+   "down100": 8.53,
+   "up100": -7.72,
+   "correctionPts": 0.404
+  },
+  {
+   "years": 20,
+   "modDur": 13.59,
+   "convexity": 240.7,
+   "down100": 14.88,
+   "up100": -12.46,
+   "correctionPts": 1.203
+  },
+  {
+   "years": 30,
+   "modDur": 17.29,
+   "convexity": 419.9,
+   "down100": 19.6,
+   "up100": -15.37,
+   "correctionPts": 2.1
+  }
+ ],
+ "zero30": {
+  "modDur": 28.85,
+  "convexity": 859.8,
+  "down100": 33.62,
+  "up100": -24.96
+ },
+ "errors30": [
+  {
+   "bp": -300,
+   "duration": 51.88,
+   "durConv": 70.77,
+   "exact": 77.42
+  },
+  {
+   "bp": -200,
+   "duration": 34.58,
+   "durConv": 42.98,
+   "exact": 44.79
+  },
+  {
+   "bp": -100,
+   "duration": 17.29,
+   "durConv": 19.39,
+   "exact": 19.6
+  },
+  {
+   "bp": -50,
+   "duration": 8.65,
+   "durConv": 9.17,
+   "exact": 9.2
+  },
+  {
+   "bp": 50,
+   "duration": -8.65,
+   "durConv": -8.12,
+   "exact": -8.14
+  },
+  {
+   "bp": 100,
+   "duration": -17.29,
+   "durConv": -15.19,
+   "exact": -15.37
+  },
+  {
+   "bp": 200,
+   "duration": -34.58,
+   "durConv": -26.19,
+   "exact": -27.53
+  },
+  {
+   "bp": 300,
+   "duration": -51.88,
+   "durConv": -32.98,
+   "exact": -37.23
+  }
+ ],
+ "semi20": {
+  "macaulay": 13.95,
+  "modDur": 13.68,
+  "convexity": 239.88,
+  "exact": -12.55
+ },
+ "materiality": [
+  {
+   "convexity": 5,
+   "thresholdBp": 447
+  },
+  {
+   "convexity": 25,
+   "thresholdBp": 200
+  },
+  {
+   "convexity": 80,
+   "thresholdBp": 112
+  },
+  {
+   "convexity": 240,
+   "thresholdBp": 65
+  },
+  {
+   "convexity": 420,
+   "thresholdBp": 49
+  },
+  {
+   "convexity": 860,
+   "thresholdBp": 34
+  }
+ ],
+ "barbellFlat": {
+  "duration": 10,
+  "convBullet": 100.0,
+  "convBarbell": 164.0,
+  "shocks": [
+   {
+    "bp": -200,
+    "bullet": 22.14,
+    "barbell": 23.71,
+    "gap": 1.57
+   },
+   {
+    "bp": -100,
+    "bullet": 10.52,
+    "barbell": 10.87,
+    "gap": 0.35
+   },
+   {
+    "bp": -50,
+    "bullet": 5.13,
+    "barbell": 5.21,
+    "gap": 0.08
+   },
+   {
+    "bp": 50,
+    "bullet": -4.88,
+    "barbell": -4.8,
+    "gap": 0.08
+   },
+   {
+    "bp": 100,
+    "bullet": -9.52,
+    "barbell": -9.23,
+    "gap": 0.29
+   },
+   {
+    "bp": 200,
+    "bullet": -18.13,
+    "barbell": -17.08,
+    "gap": 1.05
+   }
+  ],
+  "only18Up100": -8.24,
+  "only2Up100": -0.99
+ },
+ "ishares": {
+  "asOf": "2026-12-08",
+  "funds": [
+   {
+    "ticker": "SHY",
+    "name": "iShares 1-3 Year Treasury Bond ETF",
+    "duration": 1.82,
+    "convexity": 0.05
+   },
+   {
+    "ticker": "IEF",
+    "name": "iShares 7-10 Year Treasury Bond ETF",
+    "duration": 6.92,
+    "convexity": 0.58
+   },
+   {
+    "ticker": "AGG",
+    "name": "iShares Core U.S. Aggregate Bond ETF",
+    "duration": 5.7,
+    "convexity": 0.48
+   },
+   {
+    "ticker": "MBB",
+    "name": "iShares MBS ETF",
+    "duration": 5.73,
+    "convexity": -0.14
+   },
+   {
+    "ticker": "TLT",
+    "name": "iShares 20+ Year Treasury Bond ETF",
+    "duration": 14.88,
+    "convexity": 3.13
+   },
+   {
+    "ticker": "GOVZ",
+    "name": "iShares 25+ Year Treasury STRIPS Bond ETF",
+    "duration": 26.5,
+    "convexity": 7.17
+   }
+  ]
+ },
+ "equalDuration": {
+  "govzWeight": 56.2,
+  "convTLT": 313,
+  "convMix": 403,
+  "zeroCheck": 727
+ },
+ "curve": {
+  "date": "2026-12-04",
+  "zeroYields": {
+   "1": 4.63447,
+   "2": 4.74949,
+   "3": 4.77756,
+   "4": 4.7808,
+   "5": 4.78692,
+   "6": 4.80601,
+   "7": 4.83964,
+   "8": 4.88566,
+   "9": 4.94065,
+   "10": 5.00108,
+   "11": 5.06384,
+   "12": 5.12639,
+   "13": 5.18676,
+   "14": 5.2435,
+   "15": 5.29561,
+   "16": 5.34241,
+   "17": 5.3835,
+   "18": 5.41868,
+   "19": 5.4479,
+   "20": 5.47123,
+   "21": 5.48884,
+   "22": 5.50092,
+   "23": 5.50772,
+   "24": 5.50952,
+   "25": 5.5066,
+   "26": 5.49926,
+   "27": 5.4878,
+   "28": 5.4725,
+   "29": 5.45365,
+   "30": 5.43153
+  },
+  "forwards": {
+   "10": 5.6218,
+   "20": 5.88,
+   "25": 5.3772,
+   "30": 4.7215
+  },
+  "f25BelowF20Share2007": 54.9
+ },
+ "signal": {
+  "medianGiveUpBp": 60,
+  "lowGapBp": -56,
+  "highGapBp": -81,
+  "lowWins": 9,
+  "lowN": 23,
+  "highWins": 8,
+  "highN": 22,
+  "corr": -0.24
+ },
+ "backtest": {
+  "pair": "2/18 vs 10",
+  "rebalance": "year end",
+  "sampleEnd": "2026-12-04",
+  "years": [
+   {
+    "year": "1982",
+    "bullet": 50.32,
+    "barbell": 51.61,
+    "gap": 1.28,
+    "roll": 0.04,
+    "first": -1.44,
+    "conv": 1.9,
+    "dy2": -402,
+    "dy10": -302,
+    "dy18": -268
+   },
+   {
+    "year": "1983",
+    "bullet": 0.34,
+    "barbell": 2.68,
+    "gap": 2.34,
+    "roll": 0.72,
+    "first": 1.38,
+    "conv": 0.16,
+    "dy2": 113,
+    "dy10": 115,
+    "dy18": 88
+   },
+   {
+    "year": "1984",
+    "bullet": 14.47,
+    "barbell": 13.79,
+    "gap": -0.68,
+    "roll": -0.39,
+    "first": -0.21,
+    "conv": -0.0,
+    "dy2": -60,
+    "dy10": -17,
+    "dy18": -11
+   },
+   {
+    "year": "1985",
+    "bullet": 39.14,
+    "barbell": 34.28,
+    "gap": -4.86,
+    "roll": -0.55,
+    "first": -4.27,
+    "conv": 0.38,
+    "dy2": -202,
+    "dy10": -230,
+    "dy18": -185
+   },
+   {
+    "year": "1986",
+    "bullet": 28.02,
+    "barbell": 29.02,
+    "gap": 1.0,
+    "roll": -0.55,
+    "first": 0.26,
+    "conv": 0.94,
+    "dy2": -158,
+    "dy10": -162,
+    "dy18": -168
+   },
+   {
+    "year": "1987",
+    "bullet": -4.18,
+    "barbell": -1.25,
+    "gap": 2.93,
+    "roll": -0.81,
+    "first": 3.58,
+    "conv": -0.07,
+    "dy2": 132,
+    "dy10": 138,
+    "dy18": 96
+   },
+   {
+    "year": "1988",
+    "bullet": 8.67,
+    "barbell": 9.72,
+    "gap": 1.05,
+    "roll": -1.14,
+    "first": 2.06,
+    "conv": 0.03,
+    "dy2": 129,
+    "dy10": 6,
+    "dy18": -20
+   },
+   {
+    "year": "1989",
+    "bullet": 20.86,
+    "barbell": 19.17,
+    "gap": -1.68,
+    "roll": -0.18,
+    "first": -1.48,
+    "conv": 0.14,
+    "dy2": -120,
+    "dy10": -110,
+    "dy18": -92
+   },
+   {
+    "year": "1990",
+    "bullet": 5.97,
+    "barbell": 4.26,
+    "gap": -1.71,
+    "roll": -0.17,
+    "first": -1.56,
+    "conv": 0.15,
+    "dy2": -62,
+    "dy10": 31,
+    "dy18": 49
+   },
+   {
+    "year": "1991",
+    "bullet": 21.28,
+    "barbell": 18.06,
+    "gap": -3.22,
+    "roll": -1.04,
+    "first": -1.86,
+    "conv": -0.0,
+    "dy2": -233,
+    "dy10": -109,
+    "dy18": -82
+   },
+   {
+    "year": "1992",
+    "bullet": 8.81,
+    "barbell": 7.63,
+    "gap": -1.19,
+    "roll": -1.63,
+    "first": 0.52,
+    "conv": 0.0,
+    "dy2": -31,
+    "dy10": -3,
+    "dy18": -4
+   },
+   {
+    "year": "1993",
+    "bullet": 19.05,
+    "barbell": 15.95,
+    "gap": -3.1,
+    "roll": -1.43,
+    "first": -1.62,
+    "conv": 0.15,
+    "dy2": -30,
+    "dy10": -102,
+    "dy18": -89
+   },
+   {
+    "year": "1994",
+    "bullet": -9.05,
+    "barbell": -5.63,
+    "gap": 3.43,
+    "roll": -1.1,
+    "first": 4.54,
+    "conv": -0.29,
+    "dy2": 336,
+    "dy10": 174,
+    "dy18": 118
+   },
+   {
+    "year": "1995",
+    "bullet": 31.66,
+    "barbell": 29.2,
+    "gap": -2.46,
+    "roll": 0.0,
+    "first": -2.95,
+    "conv": 0.52,
+    "dy2": -242,
+    "dy10": -213,
+    "dy18": -180
+   },
+   {
+    "year": "1996",
+    "bullet": -0.62,
+    "barbell": -0.35,
+    "gap": 0.28,
+    "roll": -0.31,
+    "first": 0.45,
+    "conv": 0.15,
+    "dy2": 68,
+    "dy10": 75,
+    "dy18": 72
+   },
+   {
+    "year": "1997",
+    "bullet": 13.47,
+    "barbell": 14.23,
+    "gap": 0.76,
+    "roll": -0.26,
+    "first": 0.69,
+    "conv": 0.25,
+    "dy2": -21,
+    "dy10": -66,
+    "dy18": -76
+   },
+   {
+    "year": "1998",
+    "bullet": 14.38,
+    "barbell": 12.24,
+    "gap": -2.14,
+    "roll": -0.06,
+    "first": -1.94,
+    "conv": -0.02,
+    "dy2": -103,
+    "dy10": -78,
+    "dy18": -57
+   },
+   {
+    "year": "1999",
+    "bullet": -9.36,
+    "barbell": -6.5,
+    "gap": 2.86,
+    "roll": -0.35,
+    "first": 2.92,
+    "conv": 0.21,
+    "dy2": 160,
+    "dy10": 170,
+    "dy18": 135
+   },
+   {
+    "year": "2000",
+    "bullet": 21.47,
+    "barbell": 19.12,
+    "gap": -2.34,
+    "roll": -0.71,
+    "first": -1.74,
+    "conv": 0.3,
+    "dy2": -104,
+    "dy10": -136,
+    "dy18": -118
+   },
+   {
+    "year": "2001",
+    "bullet": 5.09,
+    "barbell": 4.38,
+    "gap": -0.71,
+    "roll": -0.5,
+    "first": -0.26,
+    "conv": 0.1,
+    "dy2": -208,
+    "dy10": 17,
+    "dy18": 34
+   },
+   {
+    "year": "2002",
+    "bullet": 20.71,
+    "barbell": 13.44,
+    "gap": -7.26,
+    "roll": -1.5,
+    "first": -4.98,
+    "conv": -0.28,
+    "dy2": -147,
+    "dy10": -126,
+    "dy18": -76
+   },
+   {
+    "year": "2003",
+    "bullet": 3.31,
+    "barbell": 2.25,
+    "gap": -1.06,
+    "roll": -2.14,
+    "first": 1.11,
+    "conv": -0.01,
+    "dy2": 23,
+    "dy10": 31,
+    "dy18": 21
+   },
+   {
+    "year": "2004",
+    "bullet": 7.38,
+    "barbell": 6.88,
+    "gap": -0.5,
+    "roll": -1.95,
+    "first": 1.33,
+    "conv": 0.09,
+    "dy2": 124,
+    "dy10": -15,
+    "dy18": -36
+   },
+   {
+    "year": "2005",
+    "bullet": 4.57,
+    "barbell": 7.34,
+    "gap": 2.77,
+    "roll": -1.11,
+    "first": 3.59,
+    "conv": 0.1,
+    "dy2": 132,
+    "dy10": 4,
+    "dy18": -42
+   },
+   {
+    "year": "2006",
+    "bullet": 2.09,
+    "barbell": 1.91,
+    "gap": -0.18,
+    "roll": -0.29,
+    "first": 0.1,
+    "conv": 0.02,
+    "dy2": 39,
+    "dy10": 30,
+    "dy18": 28
+   },
+   {
+    "year": "2007",
+    "bullet": 10.48,
+    "barbell": 8.5,
+    "gap": -1.98,
+    "roll": -0.33,
+    "first": -1.49,
+    "conv": -0.05,
+    "dy2": -174,
+    "dy10": -46,
+    "dy18": -29
+   },
+   {
+    "year": "2008",
+    "bullet": 20.46,
+    "barbell": 18.7,
+    "gap": -1.77,
+    "roll": -1.61,
+    "first": -0.46,
+    "conv": 0.44,
+    "dy2": -246,
+    "dy10": -141,
+    "dy18": -137
+   },
+   {
+    "year": "2009",
+    "bullet": -6.77,
+    "barbell": -10.14,
+    "gap": -3.37,
+    "roll": -2.79,
+    "first": -1.62,
+    "conv": 1.05,
+    "dy2": 57,
+    "dy10": 130,
+    "dy18": 159
+   },
+   {
+    "year": "2010",
+    "bullet": 12.61,
+    "barbell": 7.8,
+    "gap": -4.81,
+    "roll": -2.56,
+    "first": -1.95,
+    "conv": -0.03,
+    "dy2": -55,
+    "dy10": -64,
+    "dy18": -41
+   },
+   {
+    "year": "2011",
+    "bullet": 21.27,
+    "barbell": 19.66,
+    "gap": -1.61,
+    "roll": -2.37,
+    "first": -0.19,
+    "conv": 0.88,
+    "dy2": -35,
+    "dy10": -156,
+    "dy18": -159
+   },
+   {
+    "year": "2012",
+    "bullet": 5.42,
+    "barbell": 2.44,
+    "gap": -2.98,
+    "roll": -1.61,
+    "first": -1.28,
+    "conv": -0.01,
+    "dy2": 1,
+    "dy10": -17,
+    "dy18": -2
+   },
+   {
+    "year": "2013",
+    "bullet": -8.64,
+    "barbell": -6.88,
+    "gap": 1.75,
+    "roll": -1.39,
+    "first": 2.99,
+    "conv": 0.13,
+    "dy2": 15,
+    "dy10": 140,
+    "dy18": 111
+   },
+   {
+    "year": "2014",
+    "bullet": 13.29,
+    "barbell": 16.1,
+    "gap": 2.8,
+    "roll": -2.26,
+    "first": 3.79,
+    "conv": 1.02,
+    "dy2": 31,
+    "dy10": -97,
+    "dy18": -136
+   },
+   {
+    "year": "2015",
+    "bullet": 1.73,
+    "barbell": 0.27,
+    "gap": -1.46,
+    "roll": -0.7,
+    "first": -0.75,
+    "conv": 0.02,
+    "dy2": 37,
+    "dy10": 13,
+    "dy18": 20
+   },
+   {
+    "year": "2016",
+    "bullet": 1.48,
+    "barbell": 1.31,
+    "gap": -0.17,
+    "roll": -0.65,
+    "first": 0.48,
+    "conv": -0.0,
+    "dy2": 13,
+    "dy10": 17,
+    "dy18": 12
+   },
+   {
+    "year": "2017",
+    "bullet": 3.93,
+    "barbell": 4.49,
+    "gap": 0.56,
+    "roll": -0.67,
+    "first": 1.14,
+    "conv": 0.05,
+    "dy2": 68,
+    "dy10": -11,
+    "dy18": -28
+   },
+   {
+    "year": "2018",
+    "bullet": 0.34,
+    "barbell": -0.43,
+    "gap": -0.76,
+    "roll": -0.24,
+    "first": -0.54,
+    "conv": 0.04,
+    "dy2": 60,
+    "dy10": 27,
+    "dy18": 30
+   },
+   {
+    "year": "2019",
+    "bullet": 10.25,
+    "barbell": 9.27,
+    "gap": -0.98,
+    "roll": -0.19,
+    "first": -0.85,
+    "conv": 0.07,
+    "dy2": -89,
+    "dy10": -74,
+    "dy18": -63
+   },
+   {
+    "year": "2020",
+    "bullet": 12.81,
+    "barbell": 11.07,
+    "gap": -1.74,
+    "roll": -0.2,
+    "first": -1.61,
+    "conv": 0.07,
+    "dy2": -148,
+    "dy10": -103,
+    "dy18": -85
+   },
+   {
+    "year": "2021",
+    "bullet": -4.47,
+    "barbell": -2.82,
+    "gap": 1.65,
+    "roll": -0.65,
+    "first": 2.33,
+    "conv": -0.05,
+    "dy2": 64,
+    "dy10": 66,
+    "dy18": 44
+   },
+   {
+    "year": "2022",
+    "bullet": -17.16,
+    "barbell": -16.55,
+    "gap": 0.6,
+    "roll": -0.31,
+    "first": -0.27,
+    "conv": 1.47,
+    "dy2": 368,
+    "dy10": 228,
+    "dy18": 223
+   },
+   {
+    "year": "2023",
+    "bullet": 3.87,
+    "barbell": 4.12,
+    "gap": 0.25,
+    "roll": 0.33,
+    "first": -0.08,
+    "conv": 0.0,
+    "dy2": -22,
+    "dy10": 4,
+    "dy18": 3
+   },
+   {
+    "year": "2024",
+    "bullet": -1.81,
+    "barbell": -1.83,
+    "gap": -0.02,
+    "roll": -0.1,
+    "first": -0.11,
+    "conv": 0.23,
+    "dy2": 1,
+    "dy10": 68,
+    "dy18": 75
+   },
+   {
+    "year": "2025",
+    "bullet": 8.89,
+    "barbell": 5.75,
+    "gap": -3.15,
+    "roll": -0.28,
+    "first": -2.66,
+    "conv": -0.06,
+    "dy2": -76,
+    "dy10": -34,
+    "dy18": -3
+   },
+   {
+    "year": "2026",
+    "bullet": -1.88,
+    "barbell": -1.07,
+    "gap": 0.81,
+    "roll": -0.6,
+    "first": 1.36,
+    "conv": 0.02,
+    "dy2": 128,
+    "dy10": 74,
+    "dy18": 59
+   }
+  ],
+  "summary": [
+   {
+    "from": "1982",
+    "to": "2026",
+    "n": 45,
+    "gapBp": -68,
+    "rollBp": -81,
+    "firstBp": -8,
+    "convBp": 23,
+    "wins": 17,
+    "t": -2.0,
+    "sdBp": 229
+   },
+   {
+    "from": "1982",
+    "to": "1989",
+    "n": 8,
+    "gapBp": 17,
+    "rollBp": -36,
+    "firstBp": -1,
+    "convBp": 43,
+    "wins": 5,
+    "t": 0.19,
+    "sdBp": 252
+   },
+   {
+    "from": "1990",
+    "to": "2026",
+    "n": 37,
+    "gapBp": -87,
+    "rollBp": -91,
+    "firstBp": -9,
+    "convBp": 18,
+    "wins": 12,
+    "t": -2.36,
+    "sdBp": 224
+   },
+   {
+    "from": "2008",
+    "to": "2026",
+    "n": 19,
+    "gapBp": -76,
+    "rollBp": -99,
+    "firstBp": -1,
+    "convBp": 28,
+    "wins": 7,
+    "t": -1.68,
+    "sdBp": 197
+   }
+  ],
+  "robustness": [
+   {
+    "pair": "1/19",
+    "from": "1982",
+    "to": "2026",
+    "n": 45,
+    "gapBp": -87,
+    "rollBp": -104,
+    "firstBp": -9,
+    "convBp": 29,
+    "wins": 16,
+    "t": -2.06,
+    "sdBp": 283
+   },
+   {
+    "pair": "1/19",
+    "from": "1982",
+    "to": "1989",
+    "n": 8,
+    "gapBp": -14,
+    "rollBp": -74,
+    "firstBp": 0,
+    "convBp": 51,
+    "wins": 4,
+    "t": -0.13,
+    "sdBp": 303
+   },
+   {
+    "pair": "1/19",
+    "from": "1990",
+    "to": "2026",
+    "n": 37,
+    "gapBp": -103,
+    "rollBp": -110,
+    "firstBp": -11,
+    "convBp": 24,
+    "wins": 12,
+    "t": -2.23,
+    "sdBp": 280
+   },
+   {
+    "pair": "1/19",
+    "from": "2008",
+    "to": "2026",
+    "n": 19,
+    "gapBp": -78,
+    "rollBp": -110,
+    "firstBp": -1,
+    "convBp": 36,
+    "wins": 7,
+    "t": -1.42,
+    "sdBp": 240
+   },
+   {
+    "pair": "2/18",
+    "from": "1982",
+    "to": "2026",
+    "n": 45,
+    "gapBp": -68,
+    "rollBp": -81,
+    "firstBp": -8,
+    "convBp": 23,
+    "wins": 17,
+    "t": -2.0,
+    "sdBp": 229
+   },
+   {
+    "pair": "2/18",
+    "from": "1982",
+    "to": "1989",
+    "n": 8,
+    "gapBp": 17,
+    "rollBp": -36,
+    "firstBp": -1,
+    "convBp": 43,
+    "wins": 5,
+    "t": 0.19,
+    "sdBp": 252
+   },
+   {
+    "pair": "2/18",
+    "from": "1990",
+    "to": "2026",
+    "n": 37,
+    "gapBp": -87,
+    "rollBp": -91,
+    "firstBp": -9,
+    "convBp": 18,
+    "wins": 12,
+    "t": -2.36,
+    "sdBp": 224
+   },
+   {
+    "pair": "2/18",
+    "from": "2008",
+    "to": "2026",
+    "n": 19,
+    "gapBp": -76,
+    "rollBp": -99,
+    "firstBp": -1,
+    "convBp": 28,
+    "wins": 7,
+    "t": -1.68,
+    "sdBp": 197
+   },
+   {
+    "pair": "3/17",
+    "from": "1982",
+    "to": "2026",
+    "n": 45,
+    "gapBp": -51,
+    "rollBp": -61,
+    "firstBp": -7,
+    "convBp": 18,
+    "wins": 18,
+    "t": -1.92,
+    "sdBp": 179
+   },
+   {
+    "pair": "3/17",
+    "from": "1982",
+    "to": "1989",
+    "n": 8,
+    "gapBp": 27,
+    "rollBp": -20,
+    "firstBp": 0,
+    "convBp": 36,
+    "wins": 5,
+    "t": 0.38,
+    "sdBp": 205
+   },
+   {
+    "pair": "3/17",
+    "from": "1990",
+    "to": "2026",
+    "n": 37,
+    "gapBp": -68,
+    "rollBp": -70,
+    "firstBp": -8,
+    "convBp": 14,
+    "wins": 13,
+    "t": -2.42,
+    "sdBp": 171
+   },
+   {
+    "pair": "3/17",
+    "from": "2008",
+    "to": "2026",
+    "n": 19,
+    "gapBp": -63,
+    "rollBp": -78,
+    "firstBp": -3,
+    "convBp": 21,
+    "wins": 8,
+    "t": -1.76,
+    "sdBp": 157
+   },
+   {
+    "pair": "5/15",
+    "from": "1982",
+    "to": "2026",
+    "n": 45,
+    "gapBp": -24,
+    "rollBp": -29,
+    "firstBp": -4,
+    "convBp": 9,
+    "wins": 17,
+    "t": -1.69,
+    "sdBp": 97
+   },
+   {
+    "pair": "5/15",
+    "from": "1982",
+    "to": "1989",
+    "n": 8,
+    "gapBp": 25,
+    "rollBp": -4,
+    "firstBp": 1,
+    "convBp": 21,
+    "wins": 6,
+    "t": 0.6,
+    "sdBp": 118
+   },
+   {
+    "pair": "5/15",
+    "from": "1990",
+    "to": "2026",
+    "n": 37,
+    "gapBp": -35,
+    "rollBp": -35,
+    "firstBp": -5,
+    "convBp": 7,
+    "wins": 11,
+    "t": -2.38,
+    "sdBp": 90
+   },
+   {
+    "pair": "5/15",
+    "from": "2008",
+    "to": "2026",
+    "n": 19,
+    "gapBp": -35,
+    "rollBp": -39,
+    "firstBp": -5,
+    "convBp": 11,
+    "wins": 6,
+    "t": -1.74,
+    "sdBp": 88
+   }
+  ],
+  "monthly": [
+   {
+    "from": "1982",
+    "to": "2026",
+    "n": 540,
+    "gapBp": -57,
+    "rollBp": -74,
+    "firstBp": -8,
+    "convBp": 25,
+    "wins": 251,
+    "t": -1.34,
+    "sdBp": 286
+   },
+   {
+    "from": "1982",
+    "to": "1989",
+    "n": 96,
+    "gapBp": 47,
+    "rollBp": -21,
+    "firstBp": 1,
+    "convBp": 65,
+    "wins": 52,
+    "t": 0.3,
+    "sdBp": 445
+   },
+   {
+    "from": "1990",
+    "to": "2026",
+    "n": 444,
+    "gapBp": -80,
+    "rollBp": -86,
+    "firstBp": -9,
+    "convBp": 16,
+    "wins": 199,
+    "t": -2.04,
+    "sdBp": 239
+   },
+   {
+    "from": "2008",
+    "to": "2026",
+    "n": 228,
+    "gapBp": -81,
+    "rollBp": -92,
+    "firstBp": -9,
+    "convBp": 20,
+    "wins": 101,
+    "t": -1.44,
+    "sdBp": 244
+   }
+  ]
+ },
+ "vols": {
+  "1982-2026": {
+   "2": 106,
+   "10": 103,
+   "18": 97,
+   "30": 109
+  },
+  "1990-2026": {
+   "2": 88,
+   "10": 90,
+   "18": 83,
+   "30": 78
+  },
+  "2016-2026": {
+   "2": 84,
+   "10": 85,
+   "18": 80,
+   "30": 73
+  }
+ },
+ "rollVsConvexity": {
+  "date": "2026-12-04",
+  "giveUpBp": 10,
+  "dC": 64.0,
+  "breakEvenVolBp": 57
+ },
+ "presets": {
+  "2022": {
+   "dy2": 368,
+   "dy10": 228,
+   "dy18": 223
+  },
+  "2025": {
+   "dy2": -76,
+   "dy10": -34,
+   "dy18": -3
+  }
+ }
+}
