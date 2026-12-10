@@ -1,0 +1,1086 @@
+[
+ {
+  "quarter": "1959-Q1",
+  "velocity": 1.773
+ },
+ {
+  "quarter": "1959-Q2",
+  "velocity": 1.789
+ },
+ {
+  "quarter": "1959-Q3",
+  "velocity": 1.773
+ },
+ {
+  "quarter": "1959-Q4",
+  "velocity": 1.779
+ },
+ {
+  "quarter": "1960-Q1",
+  "velocity": 1.817
+ },
+ {
+  "quarter": "1960-Q2",
+  "velocity": 1.797
+ },
+ {
+  "quarter": "1960-Q3",
+  "velocity": 1.78
+ },
+ {
+  "quarter": "1960-Q4",
+  "velocity": 1.737
+ },
+ {
+  "quarter": "1961-Q1",
+  "velocity": 1.723
+ },
+ {
+  "quarter": "1961-Q2",
+  "velocity": 1.725
+ },
+ {
+  "quarter": "1961-Q3",
+  "velocity": 1.733
+ },
+ {
+  "quarter": "1961-Q4",
+  "velocity": 1.742
+ },
+ {
+  "quarter": "1962-Q1",
+  "velocity": 1.746
+ },
+ {
+  "quarter": "1962-Q2",
+  "velocity": 1.728
+ },
+ {
+  "quarter": "1962-Q3",
+  "velocity": 1.726
+ },
+ {
+  "quarter": "1962-Q4",
+  "velocity": 1.701
+ },
+ {
+  "quarter": "1963-Q1",
+  "velocity": 1.69
+ },
+ {
+  "quarter": "1963-Q2",
+  "velocity": 1.675
+ },
+ {
+  "quarter": "1963-Q3",
+  "velocity": 1.68
+ },
+ {
+  "quarter": "1963-Q4",
+  "velocity": 1.672
+ },
+ {
+  "quarter": "1964-Q1",
+  "velocity": 1.685
+ },
+ {
+  "quarter": "1964-Q2",
+  "velocity": 1.679
+ },
+ {
+  "quarter": "1964-Q3",
+  "velocity": 1.674
+ },
+ {
+  "quarter": "1964-Q4",
+  "velocity": 1.652
+ },
+ {
+  "quarter": "1965-Q1",
+  "velocity": 1.668
+ },
+ {
+  "quarter": "1965-Q2",
+  "velocity": 1.669
+ },
+ {
+  "quarter": "1965-Q3",
+  "velocity": 1.68
+ },
+ {
+  "quarter": "1965-Q4",
+  "velocity": 1.693
+ },
+ {
+  "quarter": "1966-Q1",
+  "velocity": 1.713
+ },
+ {
+  "quarter": "1966-Q2",
+  "velocity": 1.712
+ },
+ {
+  "quarter": "1966-Q3",
+  "velocity": 1.733
+ },
+ {
+  "quarter": "1966-Q4",
+  "velocity": 1.744
+ },
+ {
+  "quarter": "1967-Q1",
+  "velocity": 1.739
+ },
+ {
+  "quarter": "1967-Q2",
+  "velocity": 1.708
+ },
+ {
+  "quarter": "1967-Q3",
+  "velocity": 1.695
+ },
+ {
+  "quarter": "1967-Q4",
+  "velocity": 1.691
+ },
+ {
+  "quarter": "1968-Q1",
+  "velocity": 1.715
+ },
+ {
+  "quarter": "1968-Q2",
+  "velocity": 1.733
+ },
+ {
+  "quarter": "1968-Q3",
+  "velocity": 1.73
+ },
+ {
+  "quarter": "1968-Q4",
+  "velocity": 1.722
+ },
+ {
+  "quarter": "1969-Q1",
+  "velocity": 1.737
+ },
+ {
+  "quarter": "1969-Q2",
+  "velocity": 1.749
+ },
+ {
+  "quarter": "1969-Q3",
+  "velocity": 1.774
+ },
+ {
+  "quarter": "1969-Q4",
+  "velocity": 1.773
+ },
+ {
+  "quarter": "1970-Q1",
+  "velocity": 1.789
+ },
+ {
+  "quarter": "1970-Q2",
+  "velocity": 1.804
+ },
+ {
+  "quarter": "1970-Q3",
+  "velocity": 1.795
+ },
+ {
+  "quarter": "1970-Q4",
+  "velocity": 1.752
+ },
+ {
+  "quarter": "1971-Q1",
+  "velocity": 1.77
+ },
+ {
+  "quarter": "1971-Q2",
+  "velocity": 1.736
+ },
+ {
+  "quarter": "1971-Q3",
+  "velocity": 1.717
+ },
+ {
+  "quarter": "1971-Q4",
+  "velocity": 1.69
+ },
+ {
+  "quarter": "1972-Q1",
+  "velocity": 1.696
+ },
+ {
+  "quarter": "1972-Q2",
+  "velocity": 1.703
+ },
+ {
+  "quarter": "1972-Q3",
+  "velocity": 1.679
+ },
+ {
+  "quarter": "1972-Q4",
+  "velocity": 1.673
+ },
+ {
+  "quarter": "1973-Q1",
+  "velocity": 1.694
+ },
+ {
+  "quarter": "1973-Q2",
+  "velocity": 1.711
+ },
+ {
+  "quarter": "1973-Q3",
+  "velocity": 1.711
+ },
+ {
+  "quarter": "1973-Q4",
+  "velocity": 1.739
+ },
+ {
+  "quarter": "1974-Q1",
+  "velocity": 1.725
+ },
+ {
+  "quarter": "1974-Q2",
+  "velocity": 1.748
+ },
+ {
+  "quarter": "1974-Q3",
+  "velocity": 1.764
+ },
+ {
+  "quarter": "1974-Q4",
+  "velocity": 1.781
+ },
+ {
+  "quarter": "1975-Q1",
+  "velocity": 1.766
+ },
+ {
+  "quarter": "1975-Q2",
+  "velocity": 1.741
+ },
+ {
+  "quarter": "1975-Q3",
+  "velocity": 1.739
+ },
+ {
+  "quarter": "1975-Q4",
+  "velocity": 1.75
+ },
+ {
+  "quarter": "1976-Q1",
+  "velocity": 1.752
+ },
+ {
+  "quarter": "1976-Q2",
+  "velocity": 1.731
+ },
+ {
+  "quarter": "1976-Q3",
+  "velocity": 1.717
+ },
+ {
+  "quarter": "1976-Q4",
+  "velocity": 1.699
+ },
+ {
+  "quarter": "1977-Q1",
+  "velocity": 1.69
+ },
+ {
+  "quarter": "1977-Q2",
+  "velocity": 1.701
+ },
+ {
+  "quarter": "1977-Q3",
+  "velocity": 1.713
+ },
+ {
+  "quarter": "1977-Q4",
+  "velocity": 1.715
+ },
+ {
+  "quarter": "1978-Q1",
+  "velocity": 1.713
+ },
+ {
+  "quarter": "1978-Q2",
+  "velocity": 1.78
+ },
+ {
+  "quarter": "1978-Q3",
+  "velocity": 1.795
+ },
+ {
+  "quarter": "1978-Q4",
+  "velocity": 1.822
+ },
+ {
+  "quarter": "1979-Q1",
+  "velocity": 1.832
+ },
+ {
+  "quarter": "1979-Q2",
+  "velocity": 1.835
+ },
+ {
+  "quarter": "1979-Q3",
+  "velocity": 1.846
+ },
+ {
+  "quarter": "1979-Q4",
+  "velocity": 1.857
+ },
+ {
+  "quarter": "1980-Q1",
+  "velocity": 1.87
+ },
+ {
+  "quarter": "1980-Q2",
+  "velocity": 1.847
+ },
+ {
+  "quarter": "1980-Q3",
+  "velocity": 1.831
+ },
+ {
+  "quarter": "1980-Q4",
+  "velocity": 1.874
+ },
+ {
+  "quarter": "1981-Q1",
+  "velocity": 1.928
+ },
+ {
+  "quarter": "1981-Q2",
+  "velocity": 1.9
+ },
+ {
+  "quarter": "1981-Q3",
+  "velocity": 1.925
+ },
+ {
+  "quarter": "1981-Q4",
+  "velocity": 1.888
+ },
+ {
+  "quarter": "1982-Q1",
+  "velocity": 1.843
+ },
+ {
+  "quarter": "1982-Q2",
+  "velocity": 1.835
+ },
+ {
+  "quarter": "1982-Q3",
+  "velocity": 1.825
+ },
+ {
+  "quarter": "1982-Q4",
+  "velocity": 1.804
+ },
+ {
+  "quarter": "1983-Q1",
+  "velocity": 1.745
+ },
+ {
+  "quarter": "1983-Q2",
+  "velocity": 1.753
+ },
+ {
+  "quarter": "1983-Q3",
+  "velocity": 1.779
+ },
+ {
+  "quarter": "1983-Q4",
+  "velocity": 1.797
+ },
+ {
+  "quarter": "1984-Q1",
+  "velocity": 1.812
+ },
+ {
+  "quarter": "1984-Q2",
+  "velocity": 1.819
+ },
+ {
+  "quarter": "1984-Q3",
+  "velocity": 1.829
+ },
+ {
+  "quarter": "1984-Q4",
+  "velocity": 1.818
+ },
+ {
+  "quarter": "1985-Q1",
+  "velocity": 1.799
+ },
+ {
+  "quarter": "1985-Q2",
+  "velocity": 1.795
+ },
+ {
+  "quarter": "1985-Q3",
+  "velocity": 1.795
+ },
+ {
+  "quarter": "1985-Q4",
+  "velocity": 1.793
+ },
+ {
+  "quarter": "1986-Q1",
+  "velocity": 1.792
+ },
+ {
+  "quarter": "1986-Q2",
+  "velocity": 1.76
+ },
+ {
+  "quarter": "1986-Q3",
+  "velocity": 1.741
+ },
+ {
+  "quarter": "1986-Q4",
+  "velocity": 1.722
+ },
+ {
+  "quarter": "1987-Q1",
+  "velocity": 1.718
+ },
+ {
+  "quarter": "1987-Q2",
+  "velocity": 1.734
+ },
+ {
+  "quarter": "1987-Q3",
+  "velocity": 1.751
+ },
+ {
+  "quarter": "1987-Q4",
+  "velocity": 1.776
+ },
+ {
+  "quarter": "1988-Q1",
+  "velocity": 1.768
+ },
+ {
+  "quarter": "1988-Q2",
+  "velocity": 1.774
+ },
+ {
+  "quarter": "1988-Q3",
+  "velocity": 1.789
+ },
+ {
+  "quarter": "1988-Q4",
+  "velocity": 1.813
+ },
+ {
+  "quarter": "1989-Q1",
+  "velocity": 1.841
+ },
+ {
+  "quarter": "1989-Q2",
+  "velocity": 1.861
+ },
+ {
+  "quarter": "1989-Q3",
+  "velocity": 1.853
+ },
+ {
+  "quarter": "1989-Q4",
+  "velocity": 1.834
+ },
+ {
+  "quarter": "1990-Q1",
+  "velocity": 1.848
+ },
+ {
+  "quarter": "1990-Q2",
+  "velocity": 1.859
+ },
+ {
+  "quarter": "1990-Q3",
+  "velocity": 1.856
+ },
+ {
+  "quarter": "1990-Q4",
+  "velocity": 1.839
+ },
+ {
+  "quarter": "1991-Q1",
+  "velocity": 1.827
+ },
+ {
+  "quarter": "1991-Q2",
+  "velocity": 1.833
+ },
+ {
+  "quarter": "1991-Q3",
+  "velocity": 1.85
+ },
+ {
+  "quarter": "1991-Q4",
+  "velocity": 1.861
+ },
+ {
+  "quarter": "1992-Q1",
+  "velocity": 1.875
+ },
+ {
+  "quarter": "1992-Q2",
+  "velocity": 1.905
+ },
+ {
+  "quarter": "1992-Q3",
+  "velocity": 1.931
+ },
+ {
+  "quarter": "1992-Q4",
+  "velocity": 1.95
+ },
+ {
+  "quarter": "1993-Q1",
+  "velocity": 1.971
+ },
+ {
+  "quarter": "1993-Q2",
+  "velocity": 1.985
+ },
+ {
+  "quarter": "1993-Q3",
+  "velocity": 1.997
+ },
+ {
+  "quarter": "1993-Q4",
+  "velocity": 2.023
+ },
+ {
+  "quarter": "1994-Q1",
+  "velocity": 2.047
+ },
+ {
+  "quarter": "1994-Q2",
+  "velocity": 2.08
+ },
+ {
+  "quarter": "1994-Q3",
+  "velocity": 2.103
+ },
+ {
+  "quarter": "1994-Q4",
+  "velocity": 2.138
+ },
+ {
+  "quarter": "1995-Q1",
+  "velocity": 2.155
+ },
+ {
+  "quarter": "1995-Q2",
+  "velocity": 2.151
+ },
+ {
+  "quarter": "1995-Q3",
+  "velocity": 2.142
+ },
+ {
+  "quarter": "1995-Q4",
+  "velocity": 2.146
+ },
+ {
+  "quarter": "1996-Q1",
+  "velocity": 2.147
+ },
+ {
+  "quarter": "1996-Q2",
+  "velocity": 2.165
+ },
+ {
+  "quarter": "1996-Q3",
+  "velocity": 2.171
+ },
+ {
+  "quarter": "1996-Q4",
+  "velocity": 2.176
+ },
+ {
+  "quarter": "1997-Q1",
+  "velocity": 2.174
+ },
+ {
+  "quarter": "1997-Q2",
+  "velocity": 2.189
+ },
+ {
+  "quarter": "1997-Q3",
+  "velocity": 2.192
+ },
+ {
+  "quarter": "1997-Q4",
+  "velocity": 2.184
+ },
+ {
+  "quarter": "1998-Q1",
+  "velocity": 2.171
+ },
+ {
+  "quarter": "1998-Q2",
+  "velocity": 2.154
+ },
+ {
+  "quarter": "1998-Q3",
+  "velocity": 2.154
+ },
+ {
+  "quarter": "1998-Q4",
+  "velocity": 2.14
+ },
+ {
+  "quarter": "1999-Q1",
+  "velocity": 2.13
+ },
+ {
+  "quarter": "1999-Q2",
+  "velocity": 2.124
+ },
+ {
+  "quarter": "1999-Q3",
+  "velocity": 2.127
+ },
+ {
+  "quarter": "1999-Q4",
+  "velocity": 2.145
+ },
+ {
+  "quarter": "2000-Q1",
+  "velocity": 2.135
+ },
+ {
+  "quarter": "2000-Q2",
+  "velocity": 2.15
+ },
+ {
+  "quarter": "2000-Q3",
+  "velocity": 2.139
+ },
+ {
+  "quarter": "2000-Q4",
+  "velocity": 2.132
+ },
+ {
+  "quarter": "2001-Q1",
+  "velocity": 2.085
+ },
+ {
+  "quarter": "2001-Q2",
+  "velocity": 2.057
+ },
+ {
+  "quarter": "2001-Q3",
+  "velocity": 2.011
+ },
+ {
+  "quarter": "2001-Q4",
+  "velocity": 1.978
+ },
+ {
+  "quarter": "2002-Q1",
+  "velocity": 1.967
+ },
+ {
+  "quarter": "2002-Q2",
+  "velocity": 1.969
+ },
+ {
+  "quarter": "2002-Q3",
+  "velocity": 1.95
+ },
+ {
+  "quarter": "2002-Q4",
+  "velocity": 1.924
+ },
+ {
+  "quarter": "2003-Q1",
+  "velocity": 1.913
+ },
+ {
+  "quarter": "2003-Q2",
+  "velocity": 1.899
+ },
+ {
+  "quarter": "2003-Q3",
+  "velocity": 1.903
+ },
+ {
+  "quarter": "2003-Q4",
+  "velocity": 1.938
+ },
+ {
+  "quarter": "2004-Q1",
+  "velocity": 1.948
+ },
+ {
+  "quarter": "2004-Q2",
+  "velocity": 1.938
+ },
+ {
+  "quarter": "2004-Q3",
+  "velocity": 1.947
+ },
+ {
+  "quarter": "2004-Q4",
+  "velocity": 1.956
+ },
+ {
+  "quarter": "2005-Q1",
+  "velocity": 1.983
+ },
+ {
+  "quarter": "2005-Q2",
+  "velocity": 1.993
+ },
+ {
+  "quarter": "2005-Q3",
+  "velocity": 1.998
+ },
+ {
+  "quarter": "2005-Q4",
+  "velocity": 1.999
+ },
+ {
+  "quarter": "2006-Q1",
+  "velocity": 2.015
+ },
+ {
+  "quarter": "2006-Q2",
+  "velocity": 2.015
+ },
+ {
+  "quarter": "2006-Q3",
+  "velocity": 2.003
+ },
+ {
+  "quarter": "2006-Q4",
+  "velocity": 1.994
+ },
+ {
+  "quarter": "2007-Q1",
+  "velocity": 1.992
+ },
+ {
+  "quarter": "2007-Q2",
+  "velocity": 1.983
+ },
+ {
+  "quarter": "2007-Q3",
+  "velocity": 1.974
+ },
+ {
+  "quarter": "2007-Q4",
+  "velocity": 1.974
+ },
+ {
+  "quarter": "2008-Q1",
+  "velocity": 1.937
+ },
+ {
+  "quarter": "2008-Q2",
+  "velocity": 1.923
+ },
+ {
+  "quarter": "2008-Q3",
+  "velocity": 1.904
+ },
+ {
+  "quarter": "2008-Q4",
+  "velocity": 1.81
+ },
+ {
+  "quarter": "2009-Q1",
+  "velocity": 1.733
+ },
+ {
+  "quarter": "2009-Q2",
+  "velocity": 1.705
+ },
+ {
+  "quarter": "2009-Q3",
+  "velocity": 1.707
+ },
+ {
+  "quarter": "2009-Q4",
+  "velocity": 1.722
+ },
+ {
+  "quarter": "2010-Q1",
+  "velocity": 1.736
+ },
+ {
+  "quarter": "2010-Q2",
+  "velocity": 1.742
+ },
+ {
+  "quarter": "2010-Q3",
+  "velocity": 1.744
+ },
+ {
+  "quarter": "2010-Q4",
+  "velocity": 1.741
+ },
+ {
+  "quarter": "2011-Q1",
+  "velocity": 1.723
+ },
+ {
+  "quarter": "2011-Q2",
+  "velocity": 1.708
+ },
+ {
+  "quarter": "2011-Q3",
+  "velocity": 1.651
+ },
+ {
+  "quarter": "2011-Q4",
+  "velocity": 1.644
+ },
+ {
+  "quarter": "2012-Q1",
+  "velocity": 1.639
+ },
+ {
+  "quarter": "2012-Q2",
+  "velocity": 1.627
+ },
+ {
+  "quarter": "2012-Q3",
+  "velocity": 1.608
+ },
+ {
+  "quarter": "2012-Q4",
+  "velocity": 1.582
+ },
+ {
+  "quarter": "2013-Q1",
+  "velocity": 1.58
+ },
+ {
+  "quarter": "2013-Q2",
+  "velocity": 1.57
+ },
+ {
+  "quarter": "2013-Q3",
+  "velocity": 1.569
+ },
+ {
+  "quarter": "2013-Q4",
+  "velocity": 1.56
+ },
+ {
+  "quarter": "2014-Q1",
+  "velocity": 1.538
+ },
+ {
+  "quarter": "2014-Q2",
+  "velocity": 1.545
+ },
+ {
+  "quarter": "2014-Q3",
+  "velocity": 1.55
+ },
+ {
+  "quarter": "2014-Q4",
+  "velocity": 1.537
+ },
+ {
+  "quarter": "2015-Q1",
+  "velocity": 1.52
+ },
+ {
+  "quarter": "2015-Q2",
+  "velocity": 1.525
+ },
+ {
+  "quarter": "2015-Q3",
+  "velocity": 1.519
+ },
+ {
+  "quarter": "2015-Q4",
+  "velocity": 1.497
+ },
+ {
+  "quarter": "2016-Q1",
+  "velocity": 1.471
+ },
+ {
+  "quarter": "2016-Q2",
+  "velocity": 1.462
+ },
+ {
+  "quarter": "2016-Q3",
+  "velocity": 1.455
+ },
+ {
+  "quarter": "2016-Q4",
+  "velocity": 1.447
+ },
+ {
+  "quarter": "2017-Q1",
+  "velocity": 1.44
+ },
+ {
+  "quarter": "2017-Q2",
+  "velocity": 1.434
+ },
+ {
+  "quarter": "2017-Q3",
+  "velocity": 1.438
+ },
+ {
+  "quarter": "2017-Q4",
+  "velocity": 1.447
+ },
+ {
+  "quarter": "2018-Q1",
+  "velocity": 1.457
+ },
+ {
+  "quarter": "2018-Q2",
+  "velocity": 1.461
+ },
+ {
+  "quarter": "2018-Q3",
+  "velocity": 1.463
+ },
+ {
+  "quarter": "2018-Q4",
+  "velocity": 1.461
+ },
+ {
+  "quarter": "2019-Q1",
+  "velocity": 1.455
+ },
+ {
+  "quarter": "2019-Q2",
+  "velocity": 1.456
+ },
+ {
+  "quarter": "2019-Q3",
+  "velocity": 1.451
+ },
+ {
+  "quarter": "2019-Q4",
+  "velocity": 1.435
+ },
+ {
+  "quarter": "2020-Q1",
+  "velocity": 1.39
+ },
+ {
+  "quarter": "2020-Q2",
+  "velocity": 1.126
+ },
+ {
+  "quarter": "2020-Q3",
+  "velocity": 1.176
+ },
+ {
+  "quarter": "2020-Q4",
+  "velocity": 1.165
+ },
+ {
+  "quarter": "2021-Q1",
+  "velocity": 1.157
+ },
+ {
+  "quarter": "2021-Q2",
+  "velocity": 1.152
+ },
+ {
+  "quarter": "2021-Q3",
+  "velocity": 1.15
+ },
+ {
+  "quarter": "2021-Q4",
+  "velocity": 1.164
+ },
+ {
+  "quarter": "2022-Q1",
+  "velocity": 1.164
+ },
+ {
+  "quarter": "2022-Q2",
+  "velocity": 1.192
+ },
+ {
+  "quarter": "2022-Q3",
+  "velocity": 1.22
+ },
+ {
+  "quarter": "2022-Q4",
+  "velocity": 1.253
+ },
+ {
+  "quarter": "2023-Q1",
+  "velocity": 1.288
+ },
+ {
+  "quarter": "2023-Q2",
+  "velocity": 1.325
+ },
+ {
+  "quarter": "2023-Q3",
+  "velocity": 1.352
+ },
+ {
+  "quarter": "2023-Q4",
+  "velocity": 1.373
+ },
+ {
+  "quarter": "2024-Q1",
+  "velocity": 1.379
+ },
+ {
+  "quarter": "2024-Q2",
+  "velocity": 1.393
+ },
+ {
+  "quarter": "2024-Q3",
+  "velocity": 1.397
+ },
+ {
+  "quarter": "2024-Q4",
+  "velocity": 1.399
+ },
+ {
+  "quarter": "2025-Q1",
+  "velocity": 1.398
+ },
+ {
+  "quarter": "2025-Q2",
+  "velocity": 1.404
+ },
+ {
+  "quarter": "2025-Q3",
+  "velocity": 1.413
+ },
+ {
+  "quarter": "2025-Q4",
+  "velocity": 1.413
+ },
+ {
+  "quarter": "2026-Q1",
+  "velocity": 1.417
+ },
+ {
+  "quarter": "2026-Q2",
+  "velocity": 1.42
+ },
+ {
+  "quarter": "2026-Q3",
+  "velocity": 1.419
+ }
+]

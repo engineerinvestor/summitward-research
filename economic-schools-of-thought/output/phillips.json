@@ -1,0 +1,398 @@
+[
+ {
+  "year": 1960,
+  "unemployment": 5.5,
+  "inflation": 1.7,
+  "era": "1960-69"
+ },
+ {
+  "year": 1961,
+  "unemployment": 6.7,
+  "inflation": 1.0,
+  "era": "1960-69"
+ },
+ {
+  "year": 1962,
+  "unemployment": 5.6,
+  "inflation": 1.0,
+  "era": "1960-69"
+ },
+ {
+  "year": 1963,
+  "unemployment": 5.6,
+  "inflation": 1.3,
+  "era": "1960-69"
+ },
+ {
+  "year": 1964,
+  "unemployment": 5.2,
+  "inflation": 1.3,
+  "era": "1960-69"
+ },
+ {
+  "year": 1965,
+  "unemployment": 4.5,
+  "inflation": 1.6,
+  "era": "1960-69"
+ },
+ {
+  "year": 1966,
+  "unemployment": 3.8,
+  "inflation": 2.9,
+  "era": "1960-69"
+ },
+ {
+  "year": 1967,
+  "unemployment": 3.8,
+  "inflation": 3.1,
+  "era": "1960-69"
+ },
+ {
+  "year": 1968,
+  "unemployment": 3.6,
+  "inflation": 4.2,
+  "era": "1960-69"
+ },
+ {
+  "year": 1969,
+  "unemployment": 3.5,
+  "inflation": 5.5,
+  "era": "1960-69"
+ },
+ {
+  "year": 1970,
+  "unemployment": 5.0,
+  "inflation": 5.7,
+  "era": "1970-82"
+ },
+ {
+  "year": 1971,
+  "unemployment": 6.0,
+  "inflation": 4.4,
+  "era": "1970-82"
+ },
+ {
+  "year": 1972,
+  "unemployment": 5.6,
+  "inflation": 3.2,
+  "era": "1970-82"
+ },
+ {
+  "year": 1973,
+  "unemployment": 4.9,
+  "inflation": 6.2,
+  "era": "1970-82"
+ },
+ {
+  "year": 1974,
+  "unemployment": 5.6,
+  "inflation": 11.0,
+  "era": "1970-82"
+ },
+ {
+  "year": 1975,
+  "unemployment": 8.5,
+  "inflation": 9.1,
+  "era": "1970-82"
+ },
+ {
+  "year": 1976,
+  "unemployment": 7.7,
+  "inflation": 5.8,
+  "era": "1970-82"
+ },
+ {
+  "year": 1977,
+  "unemployment": 7.0,
+  "inflation": 6.5,
+  "era": "1970-82"
+ },
+ {
+  "year": 1978,
+  "unemployment": 6.1,
+  "inflation": 7.6,
+  "era": "1970-82"
+ },
+ {
+  "year": 1979,
+  "unemployment": 5.9,
+  "inflation": 11.3,
+  "era": "1970-82"
+ },
+ {
+  "year": 1980,
+  "unemployment": 7.2,
+  "inflation": 13.5,
+  "era": "1970-82"
+ },
+ {
+  "year": 1981,
+  "unemployment": 7.6,
+  "inflation": 10.3,
+  "era": "1970-82"
+ },
+ {
+  "year": 1982,
+  "unemployment": 9.7,
+  "inflation": 6.2,
+  "era": "1970-82"
+ },
+ {
+  "year": 1983,
+  "unemployment": 9.6,
+  "inflation": 3.2,
+  "era": "1983-2007"
+ },
+ {
+  "year": 1984,
+  "unemployment": 7.5,
+  "inflation": 4.3,
+  "era": "1983-2007"
+ },
+ {
+  "year": 1985,
+  "unemployment": 7.2,
+  "inflation": 3.6,
+  "era": "1983-2007"
+ },
+ {
+  "year": 1986,
+  "unemployment": 7.0,
+  "inflation": 1.9,
+  "era": "1983-2007"
+ },
+ {
+  "year": 1987,
+  "unemployment": 6.2,
+  "inflation": 3.6,
+  "era": "1983-2007"
+ },
+ {
+  "year": 1988,
+  "unemployment": 5.5,
+  "inflation": 4.1,
+  "era": "1983-2007"
+ },
+ {
+  "year": 1989,
+  "unemployment": 5.3,
+  "inflation": 4.8,
+  "era": "1983-2007"
+ },
+ {
+  "year": 1990,
+  "unemployment": 5.6,
+  "inflation": 5.4,
+  "era": "1983-2007"
+ },
+ {
+  "year": 1991,
+  "unemployment": 6.9,
+  "inflation": 4.2,
+  "era": "1983-2007"
+ },
+ {
+  "year": 1992,
+  "unemployment": 7.5,
+  "inflation": 3.0,
+  "era": "1983-2007"
+ },
+ {
+  "year": 1993,
+  "unemployment": 6.9,
+  "inflation": 3.0,
+  "era": "1983-2007"
+ },
+ {
+  "year": 1994,
+  "unemployment": 6.1,
+  "inflation": 2.6,
+  "era": "1983-2007"
+ },
+ {
+  "year": 1995,
+  "unemployment": 5.6,
+  "inflation": 2.8,
+  "era": "1983-2007"
+ },
+ {
+  "year": 1996,
+  "unemployment": 5.4,
+  "inflation": 3.0,
+  "era": "1983-2007"
+ },
+ {
+  "year": 1997,
+  "unemployment": 4.9,
+  "inflation": 2.3,
+  "era": "1983-2007"
+ },
+ {
+  "year": 1998,
+  "unemployment": 4.5,
+  "inflation": 1.6,
+  "era": "1983-2007"
+ },
+ {
+  "year": 1999,
+  "unemployment": 4.2,
+  "inflation": 2.2,
+  "era": "1983-2007"
+ },
+ {
+  "year": 2000,
+  "unemployment": 4.0,
+  "inflation": 3.4,
+  "era": "1983-2007"
+ },
+ {
+  "year": 2001,
+  "unemployment": 4.7,
+  "inflation": 2.8,
+  "era": "1983-2007"
+ },
+ {
+  "year": 2002,
+  "unemployment": 5.8,
+  "inflation": 1.6,
+  "era": "1983-2007"
+ },
+ {
+  "year": 2003,
+  "unemployment": 6.0,
+  "inflation": 2.3,
+  "era": "1983-2007"
+ },
+ {
+  "year": 2004,
+  "unemployment": 5.5,
+  "inflation": 2.7,
+  "era": "1983-2007"
+ },
+ {
+  "year": 2005,
+  "unemployment": 5.1,
+  "inflation": 3.4,
+  "era": "1983-2007"
+ },
+ {
+  "year": 2006,
+  "unemployment": 4.6,
+  "inflation": 3.2,
+  "era": "1983-2007"
+ },
+ {
+  "year": 2007,
+  "unemployment": 4.6,
+  "inflation": 2.8,
+  "era": "1983-2007"
+ },
+ {
+  "year": 2008,
+  "unemployment": 5.8,
+  "inflation": 3.8,
+  "era": "2008-19"
+ },
+ {
+  "year": 2009,
+  "unemployment": 9.3,
+  "inflation": -0.4,
+  "era": "2008-19"
+ },
+ {
+  "year": 2010,
+  "unemployment": 9.6,
+  "inflation": 1.6,
+  "era": "2008-19"
+ },
+ {
+  "year": 2011,
+  "unemployment": 8.9,
+  "inflation": 3.2,
+  "era": "2008-19"
+ },
+ {
+  "year": 2012,
+  "unemployment": 8.1,
+  "inflation": 2.1,
+  "era": "2008-19"
+ },
+ {
+  "year": 2013,
+  "unemployment": 7.4,
+  "inflation": 1.5,
+  "era": "2008-19"
+ },
+ {
+  "year": 2014,
+  "unemployment": 6.2,
+  "inflation": 1.6,
+  "era": "2008-19"
+ },
+ {
+  "year": 2015,
+  "unemployment": 5.3,
+  "inflation": 0.1,
+  "era": "2008-19"
+ },
+ {
+  "year": 2016,
+  "unemployment": 4.9,
+  "inflation": 1.3,
+  "era": "2008-19"
+ },
+ {
+  "year": 2017,
+  "unemployment": 4.4,
+  "inflation": 2.1,
+  "era": "2008-19"
+ },
+ {
+  "year": 2018,
+  "unemployment": 3.9,
+  "inflation": 2.4,
+  "era": "2008-19"
+ },
+ {
+  "year": 2019,
+  "unemployment": 3.7,
+  "inflation": 1.8,
+  "era": "2008-19"
+ },
+ {
+  "year": 2020,
+  "unemployment": 8.1,
+  "inflation": 1.2,
+  "era": "2020-25"
+ },
+ {
+  "year": 2021,
+  "unemployment": 5.4,
+  "inflation": 4.7,
+  "era": "2020-25"
+ },
+ {
+  "year": 2022,
+  "unemployment": 3.6,
+  "inflation": 8.0,
+  "era": "2020-25"
+ },
+ {
+  "year": 2023,
+  "unemployment": 3.6,
+  "inflation": 4.1,
+  "era": "2020-25"
+ },
+ {
+  "year": 2024,
+  "unemployment": 4.0,
+  "inflation": 2.9,
+  "era": "2020-25"
+ },
+ {
+  "year": 2025,
+  "unemployment": 4.3,
+  "inflation": 2.6,
+  "era": "2020-25"
+ }
+]

@@ -1,0 +1,863 @@
+[
+ {
+  "iso3": "JPN",
+  "name": "Japan",
+  "money": 1.7,
+  "inflation": 0.33,
+  "years": 29
+ },
+ {
+  "iso3": "SGP",
+  "name": "Singapore",
+  "money": 8.12,
+  "inflation": 1.38,
+  "years": 26
+ },
+ {
+  "iso3": "DMA",
+  "name": "Dominica",
+  "money": 4.68,
+  "inflation": 1.62,
+  "years": 29
+ },
+ {
+  "iso3": "SWE",
+  "name": "Sweden",
+  "money": 6.84,
+  "inflation": 1.68,
+  "years": 29
+ },
+ {
+  "iso3": "BLZ",
+  "name": "Belize",
+  "money": 8.13,
+  "inflation": 1.85,
+  "years": 29
+ },
+ {
+  "iso3": "GRD",
+  "name": "Grenada",
+  "money": 6.18,
+  "inflation": 1.86,
+  "years": 29
+ },
+ {
+  "iso3": "HKG",
+  "name": "Hong Kong SAR, China",
+  "money": 7.43,
+  "inflation": 1.92,
+  "years": 29
+ },
+ {
+  "iso3": "BHS",
+  "name": "Bahamas, The",
+  "money": 6.27,
+  "inflation": 1.94,
+  "years": 28
+ },
+ {
+  "iso3": "DNK",
+  "name": "Denmark",
+  "money": 4.24,
+  "inflation": 1.97,
+  "years": 29
+ },
+ {
+  "iso3": "MAR",
+  "name": "Morocco",
+  "money": 8.28,
+  "inflation": 2.02,
+  "years": 29
+ },
+ {
+  "iso3": "ATG",
+  "name": "Antigua and Barbuda",
+  "money": 4.84,
+  "inflation": 2.11,
+  "years": 25
+ },
+ {
+  "iso3": "VCT",
+  "name": "St. Vincent and the Grenadines",
+  "money": 4.75,
+  "inflation": 2.12,
+  "years": 29
+ },
+ {
+  "iso3": "GAB",
+  "name": "Gabon",
+  "money": 8.07,
+  "inflation": 2.21,
+  "years": 25
+ },
+ {
+  "iso3": "SEN",
+  "name": "Senegal",
+  "money": 11.08,
+  "inflation": 2.25,
+  "years": 29
+ },
+ {
+  "iso3": "LCA",
+  "name": "St. Lucia",
+  "money": 5.17,
+  "inflation": 2.27,
+  "years": 29
+ },
+ {
+  "iso3": "KNA",
+  "name": "St. Kitts and Nevis",
+  "money": 6.13,
+  "inflation": 2.28,
+  "years": 29
+ },
+ {
+  "iso3": "MYS",
+  "name": "Malaysia",
+  "money": 8.41,
+  "inflation": 2.34,
+  "years": 29
+ },
+ {
+  "iso3": "NOR",
+  "name": "Norway",
+  "money": 6.45,
+  "inflation": 2.37,
+  "years": 29
+ },
+ {
+  "iso3": "GBR",
+  "name": "United Kingdom",
+  "money": 8.01,
+  "inflation": 2.39,
+  "years": 29
+ },
+ {
+  "iso3": "ABW",
+  "name": "Aruba",
+  "money": 5.5,
+  "inflation": 2.41,
+  "years": 25
+ },
+ {
+  "iso3": "NZL",
+  "name": "New Zealand",
+  "money": 6.8,
+  "inflation": 2.42,
+  "years": 26
+ },
+ {
+  "iso3": "NER",
+  "name": "Niger",
+  "money": 9.61,
+  "inflation": 2.49,
+  "years": 29
+ },
+ {
+  "iso3": "MLI",
+  "name": "Mali",
+  "money": 10.87,
+  "inflation": 2.5,
+  "years": 29
+ },
+ {
+  "iso3": "THA",
+  "name": "Thailand",
+  "money": 7.63,
+  "inflation": 2.51,
+  "years": 29
+ },
+ {
+  "iso3": "MAC",
+  "name": "Macao SAR, China",
+  "money": 8.9,
+  "inflation": 2.52,
+  "years": 29
+ },
+ {
+  "iso3": "USA",
+  "name": "United States",
+  "money": 6.56,
+  "inflation": 2.52,
+  "years": 29
+ },
+ {
+  "iso3": "CHN",
+  "name": "China",
+  "money": 15.24,
+  "inflation": 2.57,
+  "years": 29
+ },
+ {
+  "iso3": "BFA",
+  "name": "Burkina Faso",
+  "money": 11.56,
+  "inflation": 2.64,
+  "years": 29
+ },
+ {
+  "iso3": "CPV",
+  "name": "Cabo Verde",
+  "money": 8.57,
+  "inflation": 2.65,
+  "years": 29
+ },
+ {
+  "iso3": "AUS",
+  "name": "Australia",
+  "money": 8.88,
+  "inflation": 2.7,
+  "years": 29
+ },
+ {
+  "iso3": "ISR",
+  "name": "Israel",
+  "money": 8.73,
+  "inflation": 2.75,
+  "years": 29
+ },
+ {
+  "iso3": "BEN",
+  "name": "Benin",
+  "money": 9.61,
+  "inflation": 2.81,
+  "years": 29
+ },
+ {
+  "iso3": "PSE",
+  "name": "West Bank and Gaza",
+  "money": 8.3,
+  "inflation": 2.81,
+  "years": 25
+ },
+ {
+  "iso3": "KOR",
+  "name": "Korea, Rep.",
+  "money": 12.35,
+  "inflation": 2.82,
+  "years": 29
+ },
+ {
+  "iso3": "TCD",
+  "name": "Chad",
+  "money": 12.47,
+  "inflation": 2.89,
+  "years": 27
+ },
+ {
+  "iso3": "VUT",
+  "name": "Vanuatu",
+  "money": 5.45,
+  "inflation": 2.89,
+  "years": 29
+ },
+ {
+  "iso3": "KWT",
+  "name": "Kuwait",
+  "money": 6.24,
+  "inflation": 2.94,
+  "years": 29
+ },
+ {
+  "iso3": "CIV",
+  "name": "Cote d'Ivoire",
+  "money": 9.63,
+  "inflation": 2.96,
+  "years": 29
+ },
+ {
+  "iso3": "JOR",
+  "name": "Jordan",
+  "money": 7.88,
+  "inflation": 3.02,
+  "years": 29
+ },
+ {
+  "iso3": "MKD",
+  "name": "North Macedonia",
+  "money": 12.04,
+  "inflation": 3.02,
+  "years": 29
+ },
+ {
+  "iso3": "SLV",
+  "name": "El Salvador",
+  "money": 6.15,
+  "inflation": 3.04,
+  "years": 29
+ },
+ {
+  "iso3": "COG",
+  "name": "Congo, Rep.",
+  "money": 11.15,
+  "inflation": 3.09,
+  "years": 27
+ },
+ {
+  "iso3": "MDV",
+  "name": "Maldives",
+  "money": 14.17,
+  "inflation": 3.1,
+  "years": 29
+ },
+ {
+  "iso3": "FJI",
+  "name": "Fiji",
+  "money": 7.41,
+  "inflation": 3.12,
+  "years": 29
+ },
+ {
+  "iso3": "QAT",
+  "name": "Qatar",
+  "money": 13.49,
+  "inflation": 3.17,
+  "years": 29
+ },
+ {
+  "iso3": "TGO",
+  "name": "Togo",
+  "money": 10.27,
+  "inflation": 3.2,
+  "years": 29
+ },
+ {
+  "iso3": "WSM",
+  "name": "Samoa",
+  "money": 8.87,
+  "inflation": 3.63,
+  "years": 29
+ },
+ {
+  "iso3": "CAF",
+  "name": "Central African Republic",
+  "money": 5.3,
+  "inflation": 3.92,
+  "years": 28
+ },
+ {
+  "iso3": "PER",
+  "name": "Peru",
+  "money": 12.93,
+  "inflation": 3.92,
+  "years": 28
+ },
+ {
+  "iso3": "CZE",
+  "name": "Czechia",
+  "money": 7.33,
+  "inflation": 3.96,
+  "years": 29
+ },
+ {
+  "iso3": "CHL",
+  "name": "Chile",
+  "money": 12.24,
+  "inflation": 4.12,
+  "years": 29
+ },
+ {
+  "iso3": "KHM",
+  "name": "Cambodia",
+  "money": 23.24,
+  "inflation": 4.21,
+  "years": 29
+ },
+ {
+  "iso3": "LBY",
+  "name": "Libya",
+  "money": 10.03,
+  "inflation": 4.33,
+  "years": 27
+ },
+ {
+  "iso3": "TUN",
+  "name": "Tunisia",
+  "money": 10.14,
+  "inflation": 4.37,
+  "years": 29
+ },
+ {
+  "iso3": "ISL",
+  "name": "Iceland",
+  "money": 10.15,
+  "inflation": 4.4,
+  "years": 29
+ },
+ {
+  "iso3": "PHL",
+  "name": "Philippines",
+  "money": 11.97,
+  "inflation": 4.41,
+  "years": 28
+ },
+ {
+  "iso3": "GUY",
+  "name": "Guyana",
+  "money": 11.33,
+  "inflation": 4.46,
+  "years": 29
+ },
+ {
+  "iso3": "SYC",
+  "name": "Seychelles",
+  "money": 10.25,
+  "inflation": 4.5,
+  "years": 29
+ },
+ {
+  "iso3": "ALB",
+  "name": "Albania",
+  "money": 11.58,
+  "inflation": 4.57,
+  "years": 29
+ },
+ {
+  "iso3": "GNQ",
+  "name": "Equatorial Guinea",
+  "money": 18.39,
+  "inflation": 4.59,
+  "years": 29
+ },
+ {
+  "iso3": "BOL",
+  "name": "Bolivia",
+  "money": 10.02,
+  "inflation": 4.66,
+  "years": 29
+ },
+ {
+  "iso3": "TTO",
+  "name": "Trinidad and Tobago",
+  "money": 8.27,
+  "inflation": 4.95,
+  "years": 29
+ },
+ {
+  "iso3": "TON",
+  "name": "Tonga",
+  "money": 9.15,
+  "inflation": 4.99,
+  "years": 29
+ },
+ {
+  "iso3": "MUS",
+  "name": "Mauritius",
+  "money": 10.64,
+  "inflation": 5.03,
+  "years": 29
+ },
+ {
+  "iso3": "POL",
+  "name": "Poland",
+  "money": 12.28,
+  "inflation": 5.57,
+  "years": 29
+ },
+ {
+  "iso3": "ZAF",
+  "name": "South Africa",
+  "money": 11.17,
+  "inflation": 5.61,
+  "years": 29
+ },
+ {
+  "iso3": "VNM",
+  "name": "Viet Nam",
+  "money": 23.41,
+  "inflation": 5.65,
+  "years": 27
+ },
+ {
+  "iso3": "DZA",
+  "name": "Algeria",
+  "money": 13.15,
+  "inflation": 5.68,
+  "years": 29
+ },
+ {
+  "iso3": "BTN",
+  "name": "Bhutan",
+  "money": 16.67,
+  "inflation": 5.89,
+  "years": 29
+ },
+ {
+  "iso3": "GTM",
+  "name": "Guatemala",
+  "money": 12.7,
+  "inflation": 5.89,
+  "years": 29
+ },
+ {
+  "iso3": "UGA",
+  "name": "Uganda",
+  "money": 15.8,
+  "inflation": 5.91,
+  "years": 29
+ },
+ {
+  "iso3": "GMB",
+  "name": "Gambia, The",
+  "money": 17.36,
+  "inflation": 6.2,
+  "years": 26
+ },
+ {
+  "iso3": "SLB",
+  "name": "Solomon Islands",
+  "money": 10.83,
+  "inflation": 6.34,
+  "years": 29
+ },
+ {
+  "iso3": "BGD",
+  "name": "Bangladesh",
+  "money": 15.07,
+  "inflation": 6.46,
+  "years": 29
+ },
+ {
+  "iso3": "NPL",
+  "name": "Nepal",
+  "money": 16.77,
+  "inflation": 6.59,
+  "years": 29
+ },
+ {
+  "iso3": "IND",
+  "name": "India",
+  "money": 14.74,
+  "inflation": 6.6,
+  "years": 27
+ },
+ {
+  "iso3": "PRY",
+  "name": "Paraguay",
+  "money": 12.87,
+  "inflation": 6.63,
+  "years": 29
+ },
+ {
+  "iso3": "GNB",
+  "name": "Guinea-Bissau",
+  "money": 15.22,
+  "inflation": 6.69,
+  "years": 29
+ },
+ {
+  "iso3": "GEO",
+  "name": "Georgia",
+  "money": 21.44,
+  "inflation": 6.71,
+  "years": 28
+ },
+ {
+  "iso3": "RWA",
+  "name": "Rwanda",
+  "money": 16.35,
+  "inflation": 6.89,
+  "years": 28
+ },
+ {
+  "iso3": "SWZ",
+  "name": "Eswatini",
+  "money": 11.6,
+  "inflation": 7.03,
+  "years": 25
+ },
+ {
+  "iso3": "BWA",
+  "name": "Botswana",
+  "money": 14.11,
+  "inflation": 7.04,
+  "years": 29
+ },
+ {
+  "iso3": "COL",
+  "name": "Colombia",
+  "money": 12.38,
+  "inflation": 7.37,
+  "years": 29
+ },
+ {
+  "iso3": "HUN",
+  "name": "Hungary",
+  "money": 10.86,
+  "inflation": 7.39,
+  "years": 29
+ },
+ {
+  "iso3": "PNG",
+  "name": "Papua New Guinea",
+  "money": 10.94,
+  "inflation": 7.47,
+  "years": 25
+ },
+ {
+  "iso3": "DOM",
+  "name": "Dominican Republic",
+  "money": 15.49,
+  "inflation": 7.53,
+  "years": 29
+ },
+ {
+  "iso3": "CRI",
+  "name": "Costa Rica",
+  "money": 13.83,
+  "inflation": 7.7,
+  "years": 29
+ },
+ {
+  "iso3": "MEX",
+  "name": "Mexico",
+  "money": 12.68,
+  "inflation": 7.87,
+  "years": 29
+ },
+ {
+  "iso3": "IDN",
+  "name": "Indonesia",
+  "money": 14.52,
+  "inflation": 8.09,
+  "years": 29
+ },
+ {
+  "iso3": "ARM",
+  "name": "Armenia",
+  "money": 20.28,
+  "inflation": 8.14,
+  "years": 29
+ },
+ {
+  "iso3": "BRA",
+  "name": "Brazil",
+  "money": 16.1,
+  "inflation": 8.15,
+  "years": 29
+ },
+ {
+  "iso3": "LKA",
+  "name": "Sri Lanka",
+  "money": 16.9,
+  "inflation": 8.15,
+  "years": 25
+ },
+ {
+  "iso3": "TZA",
+  "name": "Tanzania",
+  "money": 16.17,
+  "inflation": 8.15,
+  "years": 29
+ },
+ {
+  "iso3": "KEN",
+  "name": "Kenya",
+  "money": 13.53,
+  "inflation": 8.22,
+  "years": 29
+ },
+ {
+  "iso3": "HND",
+  "name": "Honduras",
+  "money": 15.77,
+  "inflation": 8.51,
+  "years": 29
+ },
+ {
+  "iso3": "PAK",
+  "name": "Pakistan",
+  "money": 14.44,
+  "inflation": 9.13,
+  "years": 29
+ },
+ {
+  "iso3": "JAM",
+  "name": "Jamaica",
+  "money": 11.75,
+  "inflation": 9.23,
+  "years": 29
+ },
+ {
+  "iso3": "KGZ",
+  "name": "Kyrgyz Republic",
+  "money": 20.67,
+  "inflation": 9.84,
+  "years": 27
+ },
+ {
+  "iso3": "EGY",
+  "name": "Egypt, Arab Rep.",
+  "money": 15.16,
+  "inflation": 9.89,
+  "years": 29
+ },
+ {
+  "iso3": "MDG",
+  "name": "Madagascar",
+  "money": 13.77,
+  "inflation": 9.93,
+  "years": 29
+ },
+ {
+  "iso3": "URY",
+  "name": "Uruguay",
+  "money": 14.28,
+  "inflation": 10.29,
+  "years": 29
+ },
+ {
+  "iso3": "MNG",
+  "name": "Mongolia",
+  "money": 23.8,
+  "inflation": 10.38,
+  "years": 29
+ },
+ {
+  "iso3": "BDI",
+  "name": "Burundi",
+  "money": 17.15,
+  "inflation": 11.21,
+  "years": 29
+ },
+ {
+  "iso3": "ECU",
+  "name": "Ecuador",
+  "money": 9.31,
+  "inflation": 11.46,
+  "years": 29
+ },
+ {
+  "iso3": "MDA",
+  "name": "Moldova",
+  "money": 20.01,
+  "inflation": 11.47,
+  "years": 29
+ },
+ {
+  "iso3": "AZE",
+  "name": "Azerbaijan",
+  "money": 20.35,
+  "inflation": 11.83,
+  "years": 29
+ },
+ {
+  "iso3": "HTI",
+  "name": "Haiti",
+  "money": 14.81,
+  "inflation": 13.38,
+  "years": 29
+ },
+ {
+  "iso3": "KAZ",
+  "name": "Kazakhstan",
+  "money": 25.29,
+  "inflation": 13.46,
+  "years": 29
+ },
+ {
+  "iso3": "SRB",
+  "name": "Serbia",
+  "money": 24.61,
+  "inflation": 14.09,
+  "years": 26
+ },
+ {
+  "iso3": "STP",
+  "name": "Sao Tome and Principe",
+  "money": 18.64,
+  "inflation": 14.55,
+  "years": 27
+ },
+ {
+  "iso3": "NGA",
+  "name": "Nigeria",
+  "money": 21.67,
+  "inflation": 14.74,
+  "years": 29
+ },
+ {
+  "iso3": "MMR",
+  "name": "Myanmar",
+  "money": 28.01,
+  "inflation": 15.66,
+  "years": 25
+ },
+ {
+  "iso3": "ZMB",
+  "name": "Zambia",
+  "money": 23.92,
+  "inflation": 16.0,
+  "years": 29
+ },
+ {
+  "iso3": "ROU",
+  "name": "Romania",
+  "money": 24.0,
+  "inflation": 16.45,
+  "years": 29
+ },
+ {
+  "iso3": "BGR",
+  "name": "Bulgaria",
+  "money": 22.61,
+  "inflation": 18.89,
+  "years": 29
+ },
+ {
+  "iso3": "GHA",
+  "name": "Ghana",
+  "money": 30.53,
+  "inflation": 19.13,
+  "years": 29
+ },
+ {
+  "iso3": "MWI",
+  "name": "Malawi",
+  "money": 28.33,
+  "inflation": 19.13,
+  "years": 29
+ },
+ {
+  "iso3": "UKR",
+  "name": "Ukraine",
+  "money": 26.7,
+  "inflation": 20.32,
+  "years": 29
+ },
+ {
+  "iso3": "SUR",
+  "name": "Suriname",
+  "money": 33.75,
+  "inflation": 26.8,
+  "years": 27
+ },
+ {
+  "iso3": "TUR",
+  "name": "Turkiye",
+  "money": 38.08,
+  "inflation": 27.74,
+  "years": 29
+ },
+ {
+  "iso3": "SDN",
+  "name": "Sudan",
+  "money": 36.47,
+  "inflation": 29.85,
+  "years": 26
+ },
+ {
+  "iso3": "BLR",
+  "name": "Belarus",
+  "money": 51.79,
+  "inflation": 42.25,
+  "years": 27
+ },
+ {
+  "iso3": "AGO",
+  "name": "Angola",
+  "money": 70.04,
+  "inflation": 64.61,
+  "years": 28
+ }
+]
