@@ -606,6 +606,71 @@
    "missed": 0
   }
  ],
+ "lowYield2021": {
+  "date": "12/03/2021",
+  "par30": -0.0059,
+  "cost30": 1.2015513558,
+  "daysBelowZero": 193,
+  "days": 251
+ },
+ "halfFunded": [
+  {
+   "years": 1,
+   "part": 0.5,
+   "savings": 0.4871395168,
+   "stocksPayAll": 9.78416e-05,
+   "stocksPayLessThanMatch": 0.4497502407
+  },
+  {
+   "years": 2,
+   "part": 0.5,
+   "savings": 0.4746098176,
+   "stocksPayAll": 0.0054743031,
+   "stocksPayLessThanMatch": 0.4291241665
+  },
+  {
+   "years": 5,
+   "part": 0.5,
+   "savings": 0.4389214321,
+   "stocksPayAll": 0.0749705354,
+   "stocksPayLessThanMatch": 0.3888190344
+  },
+  {
+   "years": 10,
+   "part": 0.5,
+   "savings": 0.3792603792,
+   "stocksPayAll": 0.1987376574,
+   "stocksPayLessThanMatch": 0.3550965869
+  },
+  {
+   "years": 20,
+   "part": 0.5,
+   "savings": 0.2721917706,
+   "stocksPayAll": 0.3430006678,
+   "stocksPayLessThanMatch": 0.3239140399
+  },
+  {
+   "years": 30,
+   "part": 0.5,
+   "savings": 0.1901729302,
+   "stocksPayAll": 0.4211621906,
+   "stocksPayLessThanMatch": 0.3070819584
+  }
+ ],
+ "bootstrapBelowBill": {
+  "domestic stocks": 0.359880119,
+  "international stocks": 0.2531355794
+ },
+ "reversal": {
+  "simulated": {
+   "ratio": 0.79,
+   "miss": 0.2852890364
+  },
+  "history": {
+   "ratio": 0.47,
+   "miss": 0.2310595702
+  }
+ },
  "shares": [
   {
    "years": 1,

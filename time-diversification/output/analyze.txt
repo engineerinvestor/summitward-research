@@ -29,6 +29,17 @@
    US history: 10-year bill missed in 21 of 89 windows (growth needed 1.32x)
    US history: 20-year bill missed in 13 of 79 windows (growth needed 1.84x)
    US history: 30-year bill missed in 0 of 69 windows (growth needed 2.63x)
+   2021: 30-year TIPS par yield below zero on 193 of 251 days; lowest -0.59% on 12/03/2021, when the 30-year bill cost $120,155 to match
+   half-funded 1-year bill ($48,714 saved): matching pays 50%; all stocks pay it in full 0.0%, pay less than half 45.0%
+   half-funded 2-year bill ($47,461 saved): matching pays 50%; all stocks pay it in full 0.5%, pay less than half 42.9%
+   half-funded 5-year bill ($43,892 saved): matching pays 50%; all stocks pay it in full 7.5%, pay less than half 38.9%
+   half-funded 10-year bill ($37,926 saved): matching pays 50%; all stocks pay it in full 19.9%, pay less than half 35.5%
+   half-funded 20-year bill ($27,219 saved): matching pays 50%; all stocks pay it in full 34.3%, pay less than half 32.4%
+   half-funded 30-year bill ($19,017 saved): matching pays 50%; all stocks pay it in full 42.1%, pay less than half 30.7%
+   38-country bootstrap, domestic stocks: 36% of 30-year outcomes below the 2.63x the bill needs (interpolated from published percentiles)
+   38-country bootstrap, international stocks: 25% of 30-year outcomes below the 2.63x the bill needs (interpolated from published percentiles)
+   30-year variance ratio 0.79 (simulated): all stocks miss the 30-year bill 28.5%
+   30-year variance ratio 0.47 (history): all stocks miss the 30-year bill 23.1%
 
 4. Stock share of the whole portfolio; 50.6% with no bills (risk aversion 2, stocks 5% real, safe 3.27%); one bill = 40% of the portfolio, or 4% every year
     1y: one bill 31% (reserve 39%); yearly 49% (reserve 4%)
@@ -51,6 +62,7 @@
    doubt 2%, 10y: 47.6%
    doubt 2%, 20y: 45.0%
    doubt 2%, 30y: 42.7%, simulated 42.7%
+   no doubt, rebalanced once a year instead of continuously: 50.6%
 
 6. Base case by horizon, all stocks against the matched safe asset
     1y: behind 46.3%, spread of annual average 18.0%, wealth 0.76/1.02/1.37x, insurance 7.2%
