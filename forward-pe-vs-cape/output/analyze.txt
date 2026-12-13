@@ -1,0 +1,104 @@
+
+## meta
+   ('factset', {'asOf': '2026-12-10', 'price': 7046.57, 'forwardPE': 16.6, 'forwardPE10yAvg': 19.1, 'trailingPE': 22.6})
+   ('jpm', {'asOf': '2026-09-30', 'forwardPE': 19.0, 'cape': 40.9, 'forwardPE30yAvg': 17.2, 'cape30yAvg': 28.9, 'forwardPEMar2000': 25.2, 'forwardPEOct2007': 15.1})
+   ('tips10y', 2.79)
+   ('ratioStart', '1881-01')
+   ('ratioEnd', '2026-09')
+   ('ratioNow', 1.5543)
+   ('ratioMedian', 1.1146)
+   ('ratioPercentile', 0.9748)
+   ('ratioMonths', 1749)
+
+## gap
+   ('forwardEPS', 424.4922)
+   ('avg10RealEPS', 193.2092)
+   ('reportedEPS', 295.518)
+   ('reportedMonth', '2026-09')
+   ('adjustedEPS', 348.98)
+   ('forecastVsReported', 0.4364)
+   ('forecastVsAdjusted', 0.2164)
+   ('capeShillerDec', 38.3314)
+   ('capeAtClose', 36.4712)
+   ('gap', 2.1971)
+   ('gapWeekEarlier', 2.1904)
+   ('normalRatio', 1.1146)
+   ('shareNormalLag', 0.1378)
+   ('shareTrailing', 0.402)
+   ('shareAccounting', 0.2113)
+   ('shareForecast', 0.2489)
+   ('normalRatio30y', 1.313)
+   ('shareNormalLag30y', 0.3459)
+   ('shareTrailing30y', 0.1939)
+   ('trailingPEMedian', 15.5055)
+   ('trailingPEMedian30y', 23.2932)
+   ('jpmGap', 2.1526)
+   ('jpmGap30y', 1.6802)
+   ('gapMar2000', 1.7151)
+   ('gapOct2007', 1.8093)
+   ('capeMean', 17.828)
+   ('capeMedian', 16.6237)
+
+## landmarks
+   {'id': 'forecast', 'eps': 424.4922, 'vsForecast': 0.0, 'pe': 16.6}
+   {'id': 'adjusted', 'eps': 348.98, 'vsForecast': -0.1779, 'pe': 20.1919}
+   {'id': 'expensed', 'eps': 331.1039, 'vsForecast': -0.22, 'pe': 21.2821}
+   {'id': 'normalGap', 'eps': 324.6364, 'vsForecast': -0.2352, 'pe': 21.706}
+   {'id': 'reported', 'eps': 295.518, 'vsForecast': -0.3038, 'pe': 23.8448}
+   {'id': 'average', 'eps': 193.2092, 'vsForecast': -0.5448, 'pe': 36.4712}
+
+## episodes
+   {'month': '1902-08', 'ratio': 1.5394, 'cape': 23.1687, 'eps3': 0.0043, 'eps5': 0.0355, 'ret10': 0.0398}
+   {'month': '1916-06', 'ratio': 1.5444, 'cape': 11.996, 'eps3': -0.4909, 'eps5': -0.7225, 'ret10': 0.0412}
+   {'month': '1928-12', 'ratio': 1.5083, 'cape': 25.3016, 'eps3': -0.4823, 'eps5': -0.587, 'ret10': 0.0141}
+   {'month': '1948-12', 'ratio': 1.5316, 'cape': 10.1597, 'eps3': -0.031, 'eps5': -0.018, 'ret10': 0.1736}
+   {'month': '2000-01', 'ratio': 1.5075, 'cape': 43.7726, 'eps3': -0.4607, 'eps5': 0.0656, 'ret10': -0.0303}
+   {'month': '2006-08', 'ratio': 1.5027, 'cape': 25.0514, 'eps3': -0.8671, 'eps5': 0.0018, 'ret10': 0.0582}
+   {'month': '2021-10', 'ratio': 1.5275, 'cape': 37.253, 'eps3': -0.0248, 'eps5': None, 'ret10': None}
+
+## episodes14
+   {'month': '1881-01', 'ratio': 1.4499, 'cape': 18.474, 'eps3': -0.1754, 'eps5': -0.3328, 'ret10': 0.0454}
+   {'month': '1899-04', 'ratio': 1.4052, 'cape': 23.1524, 'eps3': 0.2169, 'eps5': 0.1174, 'ret10': 0.0542}
+   {'month': '1916-04', 'ratio': 1.4401, 'cape': 11.9065, 'eps3': -0.4388, 'eps5': -0.6637, 'ret10': 0.0358}
+   {'month': '1928-08', 'ratio': 1.4193, 'cape': 21.7621, 'eps3': -0.3592, 'eps5': -0.5682, 'ret10': 0.026}
+   {'month': '1937-07', 'ratio': 1.407, 'cape': 19.6467, 'eps3': -0.0807, 'eps5': -0.2798, 'ret10': 0.0077}
+   {'month': '1948-10', 'ratio': 1.4331, 'cape': 10.8254, 'eps3': 0.0805, 'eps5': 0.0695, 'ret10': 0.1625}
+   {'month': '1995-04', 'ratio': 1.4137, 'cape': 21.6427, 'eps3': 0.1087, 'eps5': 0.3704, 'ret10': 0.0773}
+   {'month': '2018-06', 'ratio': 1.4065, 'cape': 31.6306, 'eps3': 0.2022, 'eps5': 0.2206, 'ret10': None}
+
+## since2021
+   ('month', '2021-10')
+   ('eps', 0.3263)
+   ('returnPerYear', 0.0752)
+   ('eps3After1955', -0.2597)
+   ('lastAbove1_5Before2026', '2022-04')
+
+## decembers
+   ('years', 5)
+   ('cut', 1.4)
+   ('topYears', [1899, 1900, 1902, 1916, 1928, 1929, 1948, 1949, 1950, 1955, 1996, 1999, 2000, 2005, 2006, 2011, 2018])
+   ('topMedianGrowth', -0.0011)
+   ('topLower', 9)
+   ('topN', 17)
+   ('restMedianGrowth', 0.0249)
+   ('restLower', 41)
+   ('restN', 123)
+   ('r2', 0.4103)
+   ('r2AboveMedian', 0.0522)
+   ('r2BelowMedian', 0.5041)
+
+## returns
+   ('years', 10)
+   ('first', '1881-12')
+   ('last', '2016-12')
+   ('n', 136)
+   ('r2Ratio', 0.0186)
+   ('r2Cape', 0.2274)
+
+## factors
+   {'factor': 'hml', 'years': 1, 'corr': -0.1502, 'n': 748}
+   {'factor': 'hml', 'years': 3, 'corr': -0.1337, 'n': 724}
+   {'factor': 'hml', 'years': 5, 'corr': -0.1289, 'n': 700}
+   {'factor': 'rmw', 'years': 1, 'corr': 0.0076, 'n': 748}
+   {'factor': 'rmw', 'years': 3, 'corr': -0.0092, 'n': 724}
+   {'factor': 'rmw', 'years': 5, 'corr': 0.0966, 'n': 700}
