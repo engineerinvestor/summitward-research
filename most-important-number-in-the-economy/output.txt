@@ -1,0 +1,111 @@
+SCORES (R2, out-of-sample R2 against the average so far; AUC for recessions)
+
+mortgage
+  10-year Treasury yield             {'r2': 0.8, 'n': 656, 'oos': None, 'since1990': 0.82}
+  10-year minus 3-month yield        {'r2': 0.02, 'n': 656, 'oos': None, 'since1990': 0.01}
+  Fed funds rate                     {'r2': 0.4, 'n': 656, 'oos': None, 'since1990': 0.34}
+  Excess bond premium                {'r2': 0.02, 'n': 635, 'oos': None, 'since1990': 0.01}
+  Inflation, past 12 months          {'r2': 0.12, 'n': 656, 'oos': None, 'since1990': 0.05}
+  CAPE earnings yield                {'r2': 0.21, 'n': 656, 'oos': None, 'since1990': 0.0}
+
+bond10
+  10-year Treasury yield             {'r2': 0.9, 'n': 764, 'oos': 0.91, 'oosFrom': 1985}
+  10-year yield, 12-month change     {'r2': 0.02, 'n': 752, 'oos': -0.27, 'oosFrom': 1985}
+  10-year minus 3-month yield        {'r2': 0.0, 'n': 764, 'oos': -0.17, 'oosFrom': 1985}
+  Fed funds rate                     {'r2': 0.68, 'n': 749, 'oos': 0.64, 'oosFrom': 1985}
+  Excess bond premium                {'r2': 0.0, 'n': 527, 'oos': -0.07, 'oosFrom': 1992}
+  Inflation, past 12 months          {'r2': 0.45, 'n': 764, 'oos': 0.27, 'oosFrom': 1985}
+  CAPE earnings yield                {'r2': 0.46, 'n': 764, 'oos': -0.25, 'oosFrom': 1985}
+
+cpi12
+  10-year Treasury yield             {'r2': 0.22, 'n': 872, 'oos': -0.03, 'oosFrom': 1985}
+  10-year yield, 12-month change     {'r2': 0.09, 'n': 860, 'oos': 0.05, 'oosFrom': 1985}
+  10-year minus 3-month yield        {'r2': 0.11, 'n': 872, 'oos': 0.01, 'oosFrom': 1985}
+  Fed funds rate                     {'r2': 0.32, 'n': 857, 'oos': 0.13, 'oosFrom': 1985}
+  Excess bond premium                {'r2': 0.02, 'n': 635, 'oos': -0.08, 'oosFrom': 1985}
+  Inflation, past 12 months          {'r2': 0.54, 'n': 872, 'oos': 0.26, 'oosFrom': 1985}
+  CAPE earnings yield                {'r2': 0.21, 'n': 872, 'oos': 0.18, 'oosFrom': 1985}
+
+stock12
+  10-year Treasury yield             {'r2': 0.0, 'n': 872, 'oos': -0.03, 'oosFrom': 1985}
+  10-year yield, 12-month change     {'r2': 0.02, 'n': 860, 'oos': 0.0, 'oosFrom': 1985}
+  10-year minus 3-month yield        {'r2': 0.02, 'n': 872, 'oos': -0.08, 'oosFrom': 1985}
+  Fed funds rate                     {'r2': 0.01, 'n': 857, 'oos': -0.01, 'oosFrom': 1985}
+  Excess bond premium                {'r2': 0.0, 'n': 635, 'oos': -0.16, 'oosFrom': 1985}
+  Inflation, past 12 months          {'r2': 0.04, 'n': 872, 'oos': 0.04, 'oosFrom': 1985}
+  CAPE earnings yield                {'r2': 0.02, 'n': 872, 'oos': -0.03, 'oosFrom': 1985}
+
+stock10
+  10-year Treasury yield             {'r2': 0.03, 'n': 764, 'oos': -0.88, 'oosFrom': 1985}
+  10-year yield, 12-month change     {'r2': 0.01, 'n': 752, 'oos': -0.0, 'oosFrom': 1985}
+  10-year minus 3-month yield        {'r2': 0.08, 'n': 764, 'oos': 0.17, 'oosFrom': 1985}
+  Fed funds rate                     {'r2': 0.01, 'n': 749, 'oos': -0.44, 'oosFrom': 1985}
+  Excess bond premium                {'r2': 0.0, 'n': 527, 'oos': -0.1, 'oosFrom': 1992}
+  Inflation, past 12 months          {'r2': 0.01, 'n': 764, 'oos': -0.04, 'oosFrom': 1985}
+  CAPE earnings yield                {'r2': 0.21, 'n': 764, 'oos': -0.1, 'oosFrom': 1985}
+
+gdp4
+  10-year Treasury yield             {'r2': 0.0, 'n': 290, 'oos': -0.08, 'oosFrom': 1985, 'r2ExCovid': 0.0, 'oosExCovid': -0.12}
+  10-year yield, 12-month change     {'r2': 0.07, 'n': 286, 'oos': -0.44, 'oosFrom': 1985, 'r2ExCovid': 0.08, 'oosExCovid': -0.69}
+  10-year minus 3-month yield        {'r2': 0.09, 'n': 290, 'oos': -0.44, 'oosFrom': 1985, 'r2ExCovid': 0.1, 'oosExCovid': -0.73}
+  Fed funds rate                     {'r2': 0.03, 'n': 285, 'oos': -0.27, 'oosFrom': 1985, 'r2ExCovid': 0.03, 'oosExCovid': -0.43}
+  Excess bond premium                {'r2': 0.04, 'n': 211, 'oos': 0.05, 'oosFrom': 1985, 'r2ExCovid': 0.07, 'oosExCovid': 0.11}
+  Inflation, past 12 months          {'r2': 0.06, 'n': 290, 'oos': -0.08, 'oosFrom': 1985, 'r2ExCovid': 0.07, 'oosExCovid': -0.14}
+  CAPE earnings yield                {'r2': 0.0, 'n': 290, 'oos': -0.05, 'oosFrom': 1985, 'r2ExCovid': 0.0, 'oosExCovid': -0.07}
+
+recession
+  10-year Treasury yield             {'auc': 0.61, 'n': 759, 'since1973': 0.65}
+  10-year yield, 12-month change     {'auc': 0.62, 'n': 755, 'since1973': 0.55}
+  10-year minus 3-month yield        {'auc': 0.87, 'n': 759, 'since1973': 0.91}
+  Fed funds rate                     {'auc': 0.74, 'n': 754, 'since1973': 0.79}
+  Excess bond premium                {'auc': 0.65, 'n': 561, 'since1973': 0.65}
+  Inflation, past 12 months          {'auc': 0.68, 'n': 759, 'since1973': 0.73}
+  CAPE earnings yield                {'auc': 0.39, 'n': 759, 'since1973': 0.42}
+
+RECESSION AUC, 90% range from resampling 12 expansions
+  y10    0.49 to 0.74
+  slope  0.78 to 0.95
+  gap    0.09 to 0.42
+
+TREASURY FUND: average miss 0.98 points, largest 3.86
+10-YEAR ON OTHER OUTCOMES (R2): {'bond10Real': 0.537, 'mortgageNextYear': 0.026, 'mortgageNextYearFromChange': 0.01}
+
+MONTHS NEAR 5%: in each calendar year, the month closest to 5.00% if within 0.1 point
+   {'month': '1966-10', 'y10': 5.01, 'bill': 5.5, 'slope': -0.49, 'inflation': 3.8, 'unemployment': 3.7, 'gdpNext': 2.7, 'stocksNext': 25.0, 'recession': 'no'}
+   {'month': '1967-06', 'y10': 5.02, 'bill': 3.62, 'slope': 1.4, 'inflation': 2.8, 'unemployment': 3.9, 'gdpNext': 5.5, 'stocksNext': 9.0, 'recession': 'no'}
+   {'month': '1999-02', 'y10': 5.0, 'bill': 4.55, 'slope': 0.45, 'inflation': 1.6, 'unemployment': 4.4, 'gdpNext': 4.2, 'stocksNext': 9.0, 'recession': 'no'}
+   {'month': '2001-08', 'y10': 4.97, 'bill': 3.44, 'slope': 1.53, 'inflation': 2.7, 'unemployment': 4.9, 'gdpNext': 2.1, 'stocksNext': -23.0, 'recession': 'now'}
+   {'month': '2002-01', 'y10': 5.04, 'bill': 1.68, 'slope': 3.36, 'inflation': 1.1, 'unemployment': 5.7, 'gdpNext': 1.7, 'stocksNext': -22.0, 'recession': 'no'}
+   {'month': '2006-04', 'y10': 4.99, 'bill': 4.72, 'slope': 0.27, 'inflation': 3.5, 'unemployment': 4.7, 'gdpNext': 1.9, 'stocksNext': 12.0, 'recession': 'no'}
+   {'month': '2007-07', 'y10': 5.0, 'bill': 4.95, 'slope': 0.05, 'inflation': 2.4, 'unemployment': 4.7, 'gdpNext': 0.3, 'stocksNext': -20.0, 'recession': 'yes'}
+   {'month': '2026-09', 'y10': 4.99, 'bill': 4.03, 'slope': 0.96, 'inflation': 3.7, 'unemployment': 4.2, 'gdpNext': None, 'stocksNext': None, 'recession': None}
+   4.5% to 5.5%, cpi12: 1.0 to 5.7, median 2.7, n 94
+   4.5% to 5.5%, stock12: -38.0 to 34.1, median 3.0, n 94
+   4.5% to 5.5%, stock10: -5.9 to 7.7, median 0.6, n 90
+   4.5% to 5.5%, gdp4: 0.3 to 5.5, median 2.4, n 27
+
+NOVEMBER 2026 (4.97%) is above this share of months: {'1953': 0.52, '1990': 0.67, '2010': 0.99}
+MORTGAGE minus 10-year: average 1.76 since 1971-04, now 2.23
+
+2026, TREASURY PAR YIELDS
+   2026-01-02 {'m3': 3.65, 'y2': 3.47, 'y5': 3.74, 'y10': 4.19, 'tips10': 1.94, 'tips20': 2.39, 'tips30': 2.63, 'breakeven': 2.25}
+   2026-02-27 {'m3': 3.67, 'y2': 3.38, 'y5': 3.51, 'y10': 3.97, 'tips10': 1.72, 'tips20': 2.19, 'tips30': 2.43, 'breakeven': 2.25}
+   2026-10-05 {'m3': 4.22, 'y2': 4.84, 'y5': 5.06, 'y10': 5.31, 'tips10': 2.95, 'tips20': 3.22, 'tips30': 3.37, 'breakeven': 2.36}
+   2026-12-10 {'m3': 4.36, 'y2': 4.78, 'y5': 4.78, 'y10': 4.93, 'tips10': 2.8, 'tips20': 3.04, 'tips30': 3.18, 'breakeven': 2.13}
+   2026-12-14 {'m3': 4.39, 'y2': 4.72, 'y5': 4.7, 'y10': 4.86, 'tips10': 2.78, 'tips20': 3.01, 'tips30': 3.15, 'breakeven': 2.08}
+   first day to peak: {'m3': 0.57, 'y2': 1.37, 'y5': 1.32, 'y10': 1.12, 'tips10': 1.01, 'tips20': 0.83, 'tips30': 0.74, 'breakeven': 0.11}
+   Dec 2025 to Nov 2026, monthly averages: 10-year +0.83, TIPS +0.87
+   ACM 10-year term premium: {'2025-12-31': 0.7462, '2026-10-05': 0.9624, '2026-12-11': 0.5581}
+   ACM, first day to peak: {'fitted_yield': 1.02, 'term_premium': 0.17, 'expected_short_rate': 0.84}
+
+FCI-G: average absolute contribution since 1990, points of GDP growth
+Stock Market     0.434
+Dollar           0.265
+House Prices     0.184
+BBB              0.119
+Mortgage Rate    0.104
+FFR              0.076
+10Yr Treasury    0.023
+   latest 2026-10-30 {'FCI-G Index (baseline)': -0.669, 'FFR': -0.022, '10Yr Treasury': -0.003, 'Mortgage Rate': 0.117, 'BBB': -0.016, 'Stock Market': -0.643, 'House Prices': -0.007, 'Dollar': -0.095}
+
+wrote most-important-number.json, 47 KB

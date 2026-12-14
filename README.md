@@ -18,6 +18,7 @@ numpy, pandas, openpyxl and yfinance, and downloads its AQR and Yahoo inputs;
 `mean-variance-optimization`, `are-stock-returns-normally-distributed` and
 `gaussian-copula-2008-financial-crisis` need numpy and scipy;
 `overnight-stock-returns` needs numpy and pandas and downloads Yahoo prices;
+`most-important-number-in-the-economy` needs numpy and pandas;
 `r-squared-trap`, `most-stocks-lose-to-tbills` and `dividends-are-not-free-money`
 need numpy and matplotlib, and `safe-withdrawal-rate` and `tals-leverage-simulator`
 also need pandas; these five render Shorts and need ffmpeg for the video, and
@@ -73,6 +74,7 @@ python3 <folder>/<script>.py
 | `economic-schools-of-thought` | [Economic Schools of Thought: A Crash Course for Investors](https://summitward.com/learn/economic-schools-of-thought) | U.S. unemployment and CPI-U inflation by era, 1960-2025 (BLS); broad money growth against CPI inflation across 123 economies, 1995-2023 (World Bank WDI), with correlations above and below 10% inflation; M2 velocity and growth from Fed H.6 and BEA GDP; 2021-22 PCE inflation against the March 2021 FOMC projection |
 | `time-diversification` | [Is Time Diversification a Fallacy? Samuelson on Cash, Stocks and Long Horizons](https://summitward.com/learn/time-diversification) | Samuelson's coin-flip bets, US stock returns and ending wealth over 1 to 30 years, the cost of matching a fixed real bill on the December 11, 2026 TIPS curve against the odds that stocks fall short of it, and the best stock share by horizon with no bills, one dated bill or a bill every year |
 | `forward-pe-vs-cape` | [Is the S&P 500 Cheap or Expensive? Forward P/E vs. CAPE](https://summitward.com/learn/forward-pe-vs-cape) | Where the gap between CAPE and forward P/E comes from on December 10, 2026; trailing real earnings against their 10-year average since 1881 from Shiller, what earnings and returns did after high readings, and the ratio against later French value and profitability premiums since 1963 |
+| `most-important-number-in-the-economy` | [Is the 10-Year Treasury Yield the Most Important Number in the Economy?](https://summitward.com/learn/most-important-number-in-the-economy) | The 10-year Treasury yield and six other numbers scored on mortgage rate moves, ten-year Treasury returns, recessions, inflation, growth and stock returns since 1953, in sample and out of sample; every year the 10-year came within 0.1 point of 5%; and what moved it in 2026 |
 
 ## Data sources
 
