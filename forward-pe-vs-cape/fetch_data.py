@@ -52,6 +52,7 @@ def shiller() -> None:
         "Earnings": "real_eps",
         "CAPE": "cape",
         "Yield": "excess_cape_yield",
+        "TR CAPE": "cape_total_return",
     }
     with open(DATA / "shiller_monthly.csv", "w", newline="") as f:
         w = csv.writer(f)

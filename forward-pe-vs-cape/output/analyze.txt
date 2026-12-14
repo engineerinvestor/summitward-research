@@ -1,7 +1,7 @@
 
 ## meta
    ('factset', {'asOf': '2026-12-10', 'price': 7046.57, 'forwardPE': 16.6, 'forwardPE10yAvg': 19.1, 'trailingPE': 22.6})
-   ('jpm', {'asOf': '2026-09-30', 'forwardPE': 19.0, 'cape': 40.9, 'forwardPE30yAvg': 17.2, 'cape30yAvg': 28.9, 'forwardPEMar2000': 25.2, 'forwardPEOct2007': 15.1})
+   ('jpm', {'asOf': '2026-09-30', 'forwardPE': 19.0, 'cape': 40.9, 'forwardPE30yAvg': 17.2, 'cape30yAvg': 28.9, 'dividendYield': 1.4, 'price': 7652})
    ('tips10y', 2.79)
    ('ratioStart', '1881-01')
    ('ratioEnd', '2026-09')
@@ -34,10 +34,25 @@
    ('trailingPEMedian30y', 23.2932)
    ('jpmGap', 2.1526)
    ('jpmGap30y', 1.6802)
-   ('gapMar2000', 1.7151)
-   ('gapOct2007', 1.8093)
+   ('usualReportedEPS30y', 253.6796)
+   ('usualReportedPE30y', 27.7774)
+   ('capeVs30yAvg', 0.262)
    ('capeMean', 17.828)
    ('capeMedian', 16.6237)
+   ('capeTrAtClose', 38.7962)
+   ('capeTrMean', 21.2336)
+   ('capeTrMean30y', 31.5029)
+
+## turns
+   {'month': '1997-01', 'cape': 27.4003, 'forwardPE': 15.9, 'gap': 1.7233}
+   {'month': '2000-03', 'cape': 45.7617, 'forwardPE': 25.2, 'gap': 1.8159}
+   {'month': '2002-10', 'cape': 19.9618, 'forwardPE': 14.1, 'gap': 1.4157}
+   {'month': '2007-10', 'cape': 27.7702, 'forwardPE': 15.1, 'gap': 1.8391}
+   {'month': '2009-03', 'cape': 11.9136, 'forwardPE': 10.4, 'gap': 1.1455}
+   {'month': '2020-02', 'cape': 31.7488, 'forwardPE': 19.2, 'gap': 1.6536}
+   {'month': '2020-03', 'cape': 20.9306, 'forwardPE': 13.3, 'gap': 1.5737}
+   {'month': '2022-01', 'cape': 38.7391, 'forwardPE': 21.4, 'gap': 1.8102}
+   {'month': '2022-10', 'cape': 25.9975, 'forwardPE': 15.7, 'gap': 1.6559}
 
 ## landmarks
    {'id': 'forecast', 'eps': 424.4922, 'vsForecast': 0.0, 'pe': 16.6}
@@ -87,6 +102,37 @@
    ('r2AboveMedian', 0.0522)
    ('r2BelowMedian', 0.5041)
 
+## grid
+   {'start': 1881, 'cut': 1.25, 'years': 5, 'topN': 42, 'topLower': 0.5, 'topGrowth': 0.0016, 'restN': 98, 'restLower': 0.2959, 'restGrowth': 0.0293}
+   {'start': 1881, 'cut': 1.25, 'years': 10, 'topN': 39, 'topLower': 0.2821, 'topGrowth': 0.0161, 'restN': 96, 'restLower': 0.2812, 'restGrowth': 0.0249}
+   {'start': 1881, 'cut': 1.3, 'years': 5, 'topN': 35, 'topLower': 0.5143, 'topGrowth': -0.0001, 'restN': 105, 'restLower': 0.3048, 'restGrowth': 0.0279}
+   {'start': 1881, 'cut': 1.3, 'years': 10, 'topN': 32, 'topLower': 0.2812, 'topGrowth': 0.0176, 'restN': 103, 'restLower': 0.2816, 'restGrowth': 0.0237}
+   {'start': 1881, 'cut': 1.4, 'years': 5, 'topN': 17, 'topLower': 0.5294, 'topGrowth': -0.0011, 'restN': 123, 'restLower': 0.3333, 'restGrowth': 0.0249}
+   {'start': 1881, 'cut': 1.4, 'years': 10, 'topN': 16, 'topLower': 0.4375, 'topGrowth': 0.0041, 'restN': 119, 'restLower': 0.2605, 'restGrowth': 0.0237}
+   {'start': 1881, 'cut': 1.5, 'years': 5, 'topN': 8, 'topLower': 0.75, 'topGrowth': -0.0252, 'restN': 132, 'restLower': 0.3333, 'restGrowth': 0.0244}
+   {'start': 1881, 'cut': 1.5, 'years': 10, 'topN': 8, 'topLower': 0.75, 'topGrowth': -0.0033, 'restN': 127, 'restLower': 0.252, 'restGrowth': 0.0227}
+   {'start': 1926, 'cut': 1.25, 'years': 5, 'topN': 33, 'topLower': 0.4848, 'topGrowth': 0.0033, 'restN': 62, 'restLower': 0.2419, 'restGrowth': 0.0362}
+   {'start': 1926, 'cut': 1.25, 'years': 10, 'topN': 30, 'topLower': 0.2667, 'topGrowth': 0.0176, 'restN': 60, 'restLower': 0.1833, 'restGrowth': 0.029}
+   {'start': 1926, 'cut': 1.3, 'years': 5, 'topN': 27, 'topLower': 0.5185, 'topGrowth': -0.0011, 'restN': 68, 'restLower': 0.25, 'restGrowth': 0.0341}
+   {'start': 1926, 'cut': 1.3, 'years': 10, 'topN': 24, 'topLower': 0.2917, 'topGrowth': 0.0176, 'restN': 66, 'restLower': 0.1818, 'restGrowth': 0.029}
+   {'start': 1926, 'cut': 1.4, 'years': 5, 'topN': 13, 'topLower': 0.5385, 'topGrowth': -0.0011, 'restN': 82, 'restLower': 0.2927, 'restGrowth': 0.033}
+   {'start': 1926, 'cut': 1.4, 'years': 10, 'topN': 12, 'topLower': 0.4167, 'topGrowth': 0.0041, 'restN': 78, 'restLower': 0.1795, 'restGrowth': 0.029}
+   {'start': 1926, 'cut': 1.5, 'years': 5, 'topN': 6, 'topLower': 0.8333, 'topGrowth': -0.0252, 'restN': 89, 'restLower': 0.2921, 'restGrowth': 0.0303}
+   {'start': 1926, 'cut': 1.5, 'years': 10, 'topN': 6, 'topLower': 0.6667, 'topGrowth': -0.0033, 'restN': 84, 'restLower': 0.1786, 'restGrowth': 0.0287}
+   {'start': 1957, 'cut': 1.25, 'years': 5, 'topN': 20, 'topLower': 0.4, 'topGrowth': 0.0109, 'restN': 44, 'restLower': 0.25, 'restGrowth': 0.0312}
+   {'start': 1957, 'cut': 1.25, 'years': 10, 'topN': 17, 'topLower': 0.1765, 'topGrowth': 0.025, 'restN': 42, 'restLower': 0.2381, 'restGrowth': 0.0232}
+   {'start': 1957, 'cut': 1.3, 'years': 5, 'topN': 18, 'topLower': 0.3889, 'topGrowth': 0.0109, 'restN': 46, 'restLower': 0.2609, 'restGrowth': 0.0312}
+   {'start': 1957, 'cut': 1.3, 'years': 10, 'topN': 15, 'topLower': 0.2, 'topGrowth': 0.025, 'restN': 44, 'restLower': 0.2273, 'restGrowth': 0.0232}
+   {'start': 1957, 'cut': 1.4, 'years': 5, 'topN': 7, 'topLower': 0.4286, 'topGrowth': 0.0033, 'restN': 57, 'restLower': 0.2807, 'restGrowth': 0.0321}
+   {'start': 1957, 'cut': 1.4, 'years': 10, 'topN': 6, 'topLower': 0.3333, 'topGrowth': 0.0119, 'restN': 53, 'restLower': 0.2075, 'restGrowth': 0.025}
+   {'start': 1957, 'cut': 1.5, 'years': 5, 'topN': 1, 'topLower': 1.0, 'topGrowth': -0.0094, 'restN': 63, 'restLower': 0.2857, 'restGrowth': 0.0303}
+   {'start': 1957, 'cut': 1.5, 'years': 10, 'topN': 1, 'topLower': 1.0, 'topGrowth': -0.0031, 'restN': 58, 'restLower': 0.2069, 'restGrowth': 0.0243}
+
+## chance
+   {'blockMonths': 12, 'histories': 4999, 'realGap': 0.1961, 'meanGap': 0.0275, 'share': 0.1388}
+   {'blockMonths': 24, 'histories': 4997, 'realGap': 0.1961, 'meanGap': 0.0136, 'share': 0.1187}
+   {'blockMonths': 36, 'histories': 4991, 'realGap': 0.1961, 'meanGap': 0.034, 'share': 0.1445}
+
 ## returns
    ('years', 10)
    ('first', '1881-12')
@@ -102,3 +148,48 @@
    {'factor': 'rmw', 'years': 1, 'corr': 0.0076, 'n': 748}
    {'factor': 'rmw', 'years': 3, 'corr': -0.0092, 'n': 724}
    {'factor': 'rmw', 'years': 5, 'corr': 0.0966, 'n': 700}
+
+## growth
+   ('since1881', 0.0208)
+   ('since1957', 0.0289)
+   ('since1996', 0.0459)
+   ('dividendYield', 1.5203)
+   ('needed', {'2.5': 0.9797, '4': 2.4797, '5': 3.4797, '6': 4.4797})
+
+## grid, all horizons
+   {'start': 1881, 'cut': 1.25, 'years': 3, 'topN': 44, 'topLower': 0.5909, 'topGrowth': -0.0192, 'restN': 98, 'restLower': 0.398, 'restGrowth': 0.0412}
+   {'start': 1881, 'cut': 1.25, 'years': 5, 'topN': 42, 'topLower': 0.5, 'topGrowth': 0.0016, 'restN': 98, 'restLower': 0.2959, 'restGrowth': 0.0293}
+   {'start': 1881, 'cut': 1.25, 'years': 10, 'topN': 39, 'topLower': 0.2821, 'topGrowth': 0.0161, 'restN': 96, 'restLower': 0.2812, 'restGrowth': 0.0249}
+   {'start': 1881, 'cut': 1.3, 'years': 3, 'topN': 36, 'topLower': 0.6111, 'topGrowth': -0.0233, 'restN': 106, 'restLower': 0.4057, 'restGrowth': 0.0395}
+   {'start': 1881, 'cut': 1.3, 'years': 5, 'topN': 35, 'topLower': 0.5143, 'topGrowth': -0.0001, 'restN': 105, 'restLower': 0.3048, 'restGrowth': 0.0279}
+   {'start': 1881, 'cut': 1.3, 'years': 10, 'topN': 32, 'topLower': 0.2812, 'topGrowth': 0.0176, 'restN': 103, 'restLower': 0.2816, 'restGrowth': 0.0237}
+   {'start': 1881, 'cut': 1.4, 'years': 3, 'topN': 18, 'topLower': 0.6667, 'topGrowth': -0.0283, 'restN': 124, 'restLower': 0.4274, 'restGrowth': 0.0165}
+   {'start': 1881, 'cut': 1.4, 'years': 5, 'topN': 17, 'topLower': 0.5294, 'topGrowth': -0.0011, 'restN': 123, 'restLower': 0.3333, 'restGrowth': 0.0249}
+   {'start': 1881, 'cut': 1.4, 'years': 10, 'topN': 16, 'topLower': 0.4375, 'topGrowth': 0.0041, 'restN': 119, 'restLower': 0.2605, 'restGrowth': 0.0237}
+   {'start': 1881, 'cut': 1.5, 'years': 3, 'topN': 9, 'topLower': 0.8889, 'topGrowth': -0.0954, 'restN': 133, 'restLower': 0.4286, 'restGrowth': 0.0161}
+   {'start': 1881, 'cut': 1.5, 'years': 5, 'topN': 8, 'topLower': 0.75, 'topGrowth': -0.0252, 'restN': 132, 'restLower': 0.3333, 'restGrowth': 0.0244}
+   {'start': 1881, 'cut': 1.5, 'years': 10, 'topN': 8, 'topLower': 0.75, 'topGrowth': -0.0033, 'restN': 127, 'restLower': 0.252, 'restGrowth': 0.0227}
+   {'start': 1926, 'cut': 1.25, 'years': 3, 'topN': 35, 'topLower': 0.6286, 'topGrowth': -0.021, 'restN': 62, 'restLower': 0.371, 'restGrowth': 0.0512}
+   {'start': 1926, 'cut': 1.25, 'years': 5, 'topN': 33, 'topLower': 0.4848, 'topGrowth': 0.0033, 'restN': 62, 'restLower': 0.2419, 'restGrowth': 0.0362}
+   {'start': 1926, 'cut': 1.25, 'years': 10, 'topN': 30, 'topLower': 0.2667, 'topGrowth': 0.0176, 'restN': 60, 'restLower': 0.1833, 'restGrowth': 0.029}
+   {'start': 1926, 'cut': 1.3, 'years': 3, 'topN': 28, 'topLower': 0.6429, 'topGrowth': -0.0242, 'restN': 69, 'restLower': 0.3913, 'restGrowth': 0.0406}
+   {'start': 1926, 'cut': 1.3, 'years': 5, 'topN': 27, 'topLower': 0.5185, 'topGrowth': -0.0011, 'restN': 68, 'restLower': 0.25, 'restGrowth': 0.0341}
+   {'start': 1926, 'cut': 1.3, 'years': 10, 'topN': 24, 'topLower': 0.2917, 'topGrowth': 0.0176, 'restN': 66, 'restLower': 0.1818, 'restGrowth': 0.029}
+   {'start': 1926, 'cut': 1.4, 'years': 3, 'topN': 14, 'topLower': 0.7857, 'topGrowth': -0.0466, 'restN': 83, 'restLower': 0.4096, 'restGrowth': 0.0207}
+   {'start': 1926, 'cut': 1.4, 'years': 5, 'topN': 13, 'topLower': 0.5385, 'topGrowth': -0.0011, 'restN': 82, 'restLower': 0.2927, 'restGrowth': 0.033}
+   {'start': 1926, 'cut': 1.4, 'years': 10, 'topN': 12, 'topLower': 0.4167, 'topGrowth': 0.0041, 'restN': 78, 'restLower': 0.1795, 'restGrowth': 0.029}
+   {'start': 1926, 'cut': 1.5, 'years': 3, 'topN': 7, 'topLower': 1.0, 'topGrowth': -0.0954, 'restN': 90, 'restLower': 0.4222, 'restGrowth': 0.0188}
+   {'start': 1926, 'cut': 1.5, 'years': 5, 'topN': 6, 'topLower': 0.8333, 'topGrowth': -0.0252, 'restN': 89, 'restLower': 0.2921, 'restGrowth': 0.0303}
+   {'start': 1926, 'cut': 1.5, 'years': 10, 'topN': 6, 'topLower': 0.6667, 'topGrowth': -0.0033, 'restN': 84, 'restLower': 0.1786, 'restGrowth': 0.0287}
+   {'start': 1957, 'cut': 1.25, 'years': 3, 'topN': 22, 'topLower': 0.5, 'topGrowth': 0.0028, 'restN': 44, 'restLower': 0.3636, 'restGrowth': 0.0319}
+   {'start': 1957, 'cut': 1.25, 'years': 5, 'topN': 20, 'topLower': 0.4, 'topGrowth': 0.0109, 'restN': 44, 'restLower': 0.25, 'restGrowth': 0.0312}
+   {'start': 1957, 'cut': 1.25, 'years': 10, 'topN': 17, 'topLower': 0.1765, 'topGrowth': 0.025, 'restN': 42, 'restLower': 0.2381, 'restGrowth': 0.0232}
+   {'start': 1957, 'cut': 1.3, 'years': 3, 'topN': 19, 'topLower': 0.4737, 'topGrowth': 0.0076, 'restN': 47, 'restLower': 0.383, 'restGrowth': 0.0254}
+   {'start': 1957, 'cut': 1.3, 'years': 5, 'topN': 18, 'topLower': 0.3889, 'topGrowth': 0.0109, 'restN': 46, 'restLower': 0.2609, 'restGrowth': 0.0312}
+   {'start': 1957, 'cut': 1.3, 'years': 10, 'topN': 15, 'topLower': 0.2, 'topGrowth': 0.025, 'restN': 44, 'restLower': 0.2273, 'restGrowth': 0.0232}
+   {'start': 1957, 'cut': 1.4, 'years': 3, 'topN': 8, 'topLower': 0.625, 'topGrowth': -0.0242, 'restN': 58, 'restLower': 0.3793, 'restGrowth': 0.0188}
+   {'start': 1957, 'cut': 1.4, 'years': 5, 'topN': 7, 'topLower': 0.4286, 'topGrowth': 0.0033, 'restN': 57, 'restLower': 0.2807, 'restGrowth': 0.0321}
+   {'start': 1957, 'cut': 1.4, 'years': 10, 'topN': 6, 'topLower': 0.3333, 'topGrowth': 0.0119, 'restN': 53, 'restLower': 0.2075, 'restGrowth': 0.025}
+   {'start': 1957, 'cut': 1.5, 'years': 3, 'topN': 2, 'topLower': 1.0, 'topGrowth': -0.0953, 'restN': 64, 'restLower': 0.3906, 'restGrowth': 0.0188}
+   {'start': 1957, 'cut': 1.5, 'years': 5, 'topN': 1, 'topLower': 1.0, 'topGrowth': -0.0094, 'restN': 63, 'restLower': 0.2857, 'restGrowth': 0.0303}
+   {'start': 1957, 'cut': 1.5, 'years': 10, 'topN': 1, 'topLower': 1.0, 'topGrowth': -0.0031, 'restN': 58, 'restLower': 0.2069, 'restGrowth': 0.0243}
