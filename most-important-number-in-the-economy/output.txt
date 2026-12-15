@@ -107,5 +107,47 @@ Mortgage Rate    0.104
 FFR              0.076
 10Yr Treasury    0.023
    latest 2026-10-30 {'FCI-G Index (baseline)': -0.669, 'FFR': -0.022, '10Yr Treasury': -0.003, 'Mortgage Rate': 0.117, 'BBB': -0.016, 'Stock Market': -0.643, 'House Prices': -0.007, 'Dollar': -0.095}
+   Caution: these are direct contributions with the other six held fixed. Mortgage and
+   BBB rates move with the 10-year and sit in the same model, so the 10-year's small
+   direct share does not measure its total effect. Not used in the guide.
 
-wrote most-important-number.json, 47 KB
+ROBUSTNESS 1: one common sample from 1973 (all seven numbers present)
+  mortgage  winner full y10    common y10     10-year {'r2': 0.8} n 635
+  bond10    winner full y10    common y10     10-year {'r2': 0.92, 'oos': 0.93} n 527
+  cpi12     winner full infl   common infl    10-year {'r2': 0.17, 'oos': 0.08} n 635
+  stock12   winner full infl   common infl    10-year {'r2': 0.0, 'oos': -0.13} n 635
+  stock10   winner full ey     common ey      10-year {'r2': 0.06, 'oos': -0.51} n 527
+  gdp4      winner full slope  common slope   10-year {'r2': 0.01, 'oos': -0.04} n 211
+  recession winner full slope  common slope   10-year {'auc': 0.65} n 561
+
+ROBUSTNESS 2: stock returns over 3-month bills (R2, out-of-sample R2, slope sign)
+  xs12 10-year Treasury yield             r2 0.024 oos -0.007 slope -0.87 n 872
+  xs12 10-year yield, 12-month change     r2 0.026 oos +0.006 slope -2.36 n 860
+  xs12 10-year minus 3-month yield        r2 0.025 oos -0.050 slope +2.01 n 872
+  xs12 Fed funds rate                     r2 0.038 oos +0.020 slope -0.87 n 857
+  xs12 Excess bond premium                r2 0.000 oos -0.130 slope -0.58 n 635
+  xs12 Inflation, past 12 months          r2 0.056 oos +0.063 slope -1.37 n 872
+  xs12 CAPE earnings yield                r2 0.009 oos -0.038 slope +0.60 n 872
+  xs10 10-year Treasury yield             r2 0.005 oos -0.709 slope -0.13 n 764
+  xs10 10-year yield, 12-month change     r2 0.017 oos +0.021 slope -0.58 n 752
+  xs10 10-year minus 3-month yield        r2 0.136 oos +0.195 slope +1.47 n 764
+  xs10 Fed funds rate                     r2 0.029 oos -0.339 slope -0.23 n 749
+  xs10 Excess bond premium                r2 0.009 oos -0.026 slope +0.74 n 527
+  xs10 Inflation, past 12 months          r2 0.010 oos -0.035 slope -0.17 n 764
+  xs10 CAPE earnings yield                r2 0.053 oos -0.166 slope +0.44 n 764
+
+ROBUSTNESS 3: 10-year minus past-year inflation, against the best of the seven
+  bond10    {'r2': 0.12, 'oos': -0.27, 'oosFrom': 1985, 'beatsBest': False} best of seven: y10 0.90
+  cpi12     {'r2': 0.08, 'oos': -0.31, 'oosFrom': 1985, 'beatsBest': False} best of seven: infl 0.54
+  stock12   {'r2': 0.03, 'oos': 0.03, 'oosFrom': 1985, 'beatsBest': False} best of seven: infl 0.04
+  stock10   {'r2': 0.01, 'oos': -0.25, 'oosFrom': 1985, 'beatsBest': False} best of seven: ey 0.21
+  mortgage  {'r2': 0.02, 'beatsBest': False} best of seven: y10 0.80
+  gdp4      {'r2': 0.07, 'oos': 0.01, 'oosFrom': 1985, 'beatsBest': False} best of seven: slope 0.09
+  recession {'auc': 0.37, 'beatsBest': False} best of seven: slope 0.87
+
+ROBUSTNESS 4: 12-month changes against 12-month mortgage rate changes, since 1972
+  y5   r2 0.801 since 1990 0.817 n 656
+  y7   r2 0.806 since 1990 0.821 n 656
+  y10  r2 0.800 since 1990 0.816 n 656
+
+wrote most-important-number.json, 49 KB

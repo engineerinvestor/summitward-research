@@ -12,6 +12,9 @@ data/gdp.csv            real GDP, quarterly (BEA, via DBnomics)
 data/treasury_2026.csv  Treasury par yields, nominal and real, daily for 2026
 data/fci_g.csv          Federal Reserve staff FCI-G index and its components
 data/acm_10y.csv        New York Fed ACM 10-year term premium, daily since 2023
+data/h15_5y_7y.csv      Fed H.15 5- and 7-year yields (via DBnomics), for the
+                        robustness checks; `python3 fetch_data.py --maturities`
+                        refreshes only this file
 """
 
 from __future__ import annotations
@@ -20,6 +23,7 @@ import io
 import json
 import re
 import subprocess
+import sys
 from pathlib import Path
 
 import pandas as pd
@@ -89,7 +93,22 @@ def shiller() -> pd.DataFrame:
     return out
 
 
+def extra_maturities() -> None:
+    """The 5- and 7-year yields, kept apart so the main files stay as they were."""
+    cols = {}
+    for name, series in {"y5": "RIFLGFCY05_N.M", "y7": "RIFLGFCY07_N.M"}.items():
+        s = dbnomics(f"FED/H15/{series}")
+        s.index = [p[:7] for p in s.index]
+        cols[name] = s
+    out = pd.DataFrame(cols).loc["1952-01":"2026-11"]
+    out.index.name = "month"
+    out.round(4).to_csv(DATA / "h15_5y_7y.csv")
+
+
 def main() -> None:
+    if "--maturities" in sys.argv:
+        extra_maturities()
+        return
     cols = {}
     for name, series in H15.items():
         s = dbnomics(f"FED/H15/{series}")
@@ -135,6 +154,7 @@ def main() -> None:
     acm = acm.loc[acm["DATE"] >= "2023-01-01", ["DATE", "ACMY10", "ACMTP10", "ACMRNY10"]]
     acm.columns = ["date", "fitted_yield", "term_premium", "expected_short_rate"]
     acm.round(4).to_csv(DATA / "acm_10y.csv", index=False)
+    extra_maturities()
 
 
 if __name__ == "__main__":

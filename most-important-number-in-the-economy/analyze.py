@@ -18,6 +18,12 @@ Needs numpy and pandas. Rules fixed before the final run:
 * Recession question: months inside an NBER recession are dropped. The score is
   the share of (pre-recession, other) month pairs the number ranks correctly
   (AUC; 0.5 is a coin toss), in the direction theory expects.
+
+The ROBUSTNESS section was added after publication, in response to review. It
+reruns the scores on one common sample from 1973 (when the excess bond premium
+starts), scores stock returns over Treasury bills, tries the 10-year minus past
+inflation as an eighth number, and puts the 5- and 7-year yields on the mortgage
+question. It changes none of the earlier figures.
 """
 
 from __future__ import annotations
@@ -125,6 +131,113 @@ def auc(x: np.ndarray, y: np.ndarray) -> float:
     ranks = pd.Series(x).rank().to_numpy()
     n1 = y.sum()
     return float((ranks[y == 1].sum() - n1 * (n1 + 1) / 2) / (n1 * (len(y) - n1)))
+
+
+def robustness(d, q, gdp4, rec12, outcomes, horizon, scores) -> dict:
+    """Checks added after review. Prints them and returns them for the JSON."""
+    out: dict = {}
+    keys = list(NUMBERS)
+    sign = {k: s for k, (_, s) in NUMBERS.items()}
+
+    def best(row: dict) -> str:
+        return max(row, key=lambda k: row[k].get("auc", row[k].get("r2")))
+
+    # 1. One sample for everyone: months where all seven numbers exist, from 1973.
+    common: dict[str, dict] = {}
+    start = pd.Period(OOS_START, "M")
+    for name, y in outcomes.items():
+        z = pd.concat([d[keys], y.rename("_y")], axis=1).loc["1973-01":].dropna()
+        common[name] = {}
+        for k in keys:
+            v, n = r2(z[k], z["_y"])
+            o, first = oos(z[k], z["_y"], horizon[name], start, 120)
+            common[name][k] = {"r2": v, "n": n, "oos": o, "oosFrom": first}
+    ch = {k: d[k].diff(12) for k in keys if k != "dy10"}
+    z = pd.concat([pd.DataFrame(ch), d["mortgage"].diff(12).rename("_y")], axis=1)
+    z = z.loc["1973-01":].dropna()
+    common["mortgage"] = {k: {"r2": r2(z[k], z["_y"])[0], "n": len(z)} for k in ch}
+    z = pd.concat([q[keys], gdp4.rename("_y")], axis=1).loc["1973Q1":].dropna()
+    common["gdp4"] = {}
+    for k in keys:
+        o, first = oos(z[k], z["_y"], 4, pd.Period("1985Q1", "Q"), 40)
+        common["gdp4"][k] = {"r2": r2(z[k], z["_y"])[0], "n": len(z), "oos": o, "oosFrom": first}
+    z = pd.concat([d[keys] * pd.Series(sign), rec12.rename("_y")], axis=1).loc["1973-01":].dropna()
+    common["recession"] = {
+        k: {"auc": auc(z[k].to_numpy(), z["_y"].to_numpy()), "n": len(z)} for k in keys
+    }
+    print("\nROBUSTNESS 1: one common sample from 1973 (all seven numbers present)")
+    winners = {}
+    for name in scores:
+        full, same = best(scores[name]), best(common[name])
+        winners[name] = {"full": full, "common": same}
+        ten = common[name]["y10"]
+        print(
+            f"  {name:9s} winner full {full:6s} common {same:6s}  10-year",
+            {a: round(b, 2) for a, b in ten.items() if isinstance(b, float)},
+            f"n {ten['n']}",
+        )
+    out["common"] = {
+        "from": "1973-01",
+        "winners": winners,
+        "sameWinners": all(w["full"] == w["common"] for w in winners.values()),
+        "y10": {name: {a: round(b, 4) for a, b in common[name]["y10"].items() if isinstance(b, float)} for name in common},
+    }
+
+    # 2. Stocks over Treasury bills, the measure Goyal, Welch and Zafirov use.
+    nominal = d["real_total_return"] * d["cpi"]
+    bills = (1 + d["bill"].shift(1).fillna(0) / 1200).cumprod()
+    excess = nominal / bills
+    xs = {"xs12": (ahead(excess, 12), 12), "xs10": (ahead(excess, 120), 120)}
+    print("\nROBUSTNESS 2: stock returns over 3-month bills (R2, out-of-sample R2, slope sign)")
+    out["excess"] = {}
+    for name, (y, h) in xs.items():
+        out["excess"][name] = {}
+        for k in keys:
+            v, n = r2(d[k], y)
+            o, first = oos(d[k], y, h, start, 120)
+            zz = pd.concat([d[k], y], axis=1).dropna()
+            slope = float(np.polyfit(zz.iloc[:, 0], zz.iloc[:, 1], 1)[0])
+            out["excess"][name][k] = {"r2": round(v, 4), "n": n, "oos": round(o, 4), "oosFrom": first, "slope": round(slope, 3)}
+            print(f"  {name} {NUMBERS[k][0]:34s} r2 {v:.3f} oos {o:+.3f} slope {slope:+.2f} n {n}")
+
+    # 3. The 10-year minus past inflation, a rough real yield, as an eighth number.
+    ry = d["y10"] - d["infl"]
+    print("\nROBUSTNESS 3: 10-year minus past-year inflation, against the best of the seven")
+    real: dict[str, dict] = {}
+    for name, y in outcomes.items():
+        o, first = oos(ry, y, horizon[name], start, 120)
+        real[name] = {"r2": r2(ry, y)[0], "oos": o, "oosFrom": first}
+    real["mortgage"] = {"r2": r2(ry.diff(12), d["mortgage"].diff(12))[0]}
+    rq = q["y10"] - q["infl"]
+    o, first = oos(rq, gdp4, 4, pd.Period("1985Q1", "Q"), 40)
+    real["gdp4"] = {"r2": r2(rq, gdp4)[0], "oos": o, "oosFrom": first}
+    zr = pd.concat([ry, rec12], axis=1).dropna()
+    real["recession"] = {"auc": auc(zr.iloc[:, 0].to_numpy(), zr.iloc[:, 1].to_numpy())}
+    for name, v in real.items():
+        top = best(scores[name])
+        metric = "auc" if name == "recession" else "r2"
+        v["beatsBest"] = v[metric] > scores[name][top][metric]
+        print(
+            f"  {name:9s}", {a: round(b, 2) if isinstance(b, float) else b for a, b in v.items()},
+            f"best of seven: {top} {scores[name][top][metric]:.2f}",
+        )
+    out["realYield"] = {
+        name: {a: round(b, 4) if isinstance(b, float) else b for a, b in v.items()} for name, v in real.items()
+    }
+
+    # 4. Other long Treasury yields on the mortgage question.
+    m = pd.read_csv(DATA / "h15_5y_7y.csv", index_col="month")
+    m.index = pd.PeriodIndex(m.index, freq="M")
+    dm = d["mortgage"].diff(12)
+    print("\nROBUSTNESS 4: 12-month changes against 12-month mortgage rate changes, since 1972")
+    out["maturities"] = {}
+    for k, series in (("y5", m["y5"]), ("y7", m["y7"]), ("y10", d["y10"])):
+        x = series.reindex(d.index).diff(12)
+        v, n = r2(x, dm)
+        v90 = r2(x["1990":], dm["1990":])[0]
+        out["maturities"][k] = {"r2": round(v, 4), "n": n, "since1990": round(v90, 4)}
+        print(f"  {k:4s} r2 {v:.3f} since 1990 {v90:.3f} n {n}")
+    return out
 
 
 def main() -> None:
@@ -248,9 +361,11 @@ def main() -> None:
         )
         print("  ", rows[-1])
     band = d["y10"].between(4.5, 5.5)
+    band_stats = {}
     for k in ("cpi12", "stock12", "stock10"):
         s = outcomes[k][band].dropna()
         print(f"   4.5% to 5.5%, {k}: {s.min():.1f} to {s.max():.1f}, median {s.median():.1f}, n {len(s)}")
+        band_stats[k] = {"min": round(s.min(), 1), "max": round(s.max(), 1), "median": round(s.median(), 1), "n": len(s)}
     s = gdp4[q["y10"].between(4.5, 5.5).reindex(gdp4.index, fill_value=False)].dropna()
     print(f"   4.5% to 5.5%, gdp4: {s.min():.1f} to {s.max():.1f}, median {s.median():.1f}, n {len(s)}")
 
@@ -291,6 +406,13 @@ def main() -> None:
     print("\nFCI-G: average absolute contribution since 1990, points of GDP growth")
     print(size.round(3).to_string())
     print("   latest", f.index[-1], f.iloc[-1].round(3).to_dict())
+    print(
+        "   Caution: these are direct contributions with the other six held fixed. Mortgage and\n"
+        "   BBB rates move with the 10-year and sit in the same model, so the 10-year's small\n"
+        "   direct share does not measure its total effect. Not used in the guide."
+    )
+
+    robust = robustness(d, q, gdp4, rec12, outcomes, horizon, scores)
 
     if "--write" not in sys.argv:
         return
@@ -328,6 +450,9 @@ def main() -> None:
         "near5": rows,
         "recessionRange": {k: [round(float(x), 2) for x in v] for k, v in ci.items()},
         "bondMiss": round(float(miss.mean()), 2),
+        "bondMissMax": round(float(miss.max()), 2),
+        "band": band_stats,
+        "robust": robust,
         "rank": {k: round(v, 3) for k, v in rank.items()},
         "fciSize": {k: round(float(v), 3) for k, v in size.items()},
     }
