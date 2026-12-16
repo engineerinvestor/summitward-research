@@ -1,0 +1,1115 @@
+{
+ "note": "Summitward calculation, engineer-investor-factor-model in summitward-research. US value-weighted long-short returns, percent a year; se is the Newey-West (6 lag) standard error. Not a forecast.",
+ "candidates": [
+  {
+   "key": "innovative_efficiency",
+   "label": "Innovative efficiency",
+   "pillar": "Productivity",
+   "paper": "Hirshleifer, Hsu and Li (2013), Journal of Financial Economics",
+   "mechanism": "Mispricing: investors underreact to how efficiently R&D turns into patents and citations.",
+   "verdict": "fails",
+   "windows": {
+    "full": {
+     "start": "1977-07",
+     "end": "2025-12",
+     "n": 582,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 2.0133,
+       "se": 1.1955
+      },
+      {
+       "model": "CAPM",
+       "est": 2.2639,
+       "se": 1.2151
+      },
+      {
+       "model": "FF3",
+       "est": 1.7585,
+       "se": 1.1343
+      },
+      {
+       "model": "FF5",
+       "est": 0.2523,
+       "se": 1.1779
+      },
+      {
+       "model": "FF6",
+       "est": 0.6219,
+       "se": 1.164
+      },
+      {
+       "model": "q5",
+       "est": -1.2417,
+       "se": 1.0667
+      }
+     ]
+    },
+    "post_sample": {
+     "start": "2009-01",
+     "end": "2025-12",
+     "n": 204,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 2.1913,
+       "se": 2.4197
+      },
+      {
+       "model": "CAPM",
+       "est": 2.5289,
+       "se": 2.3108
+      },
+      {
+       "model": "FF3",
+       "est": 2.0341,
+       "se": 2.0936
+      },
+      {
+       "model": "FF5",
+       "est": 0.6193,
+       "se": 2.0289
+      },
+      {
+       "model": "FF6",
+       "est": 0.8207,
+       "se": 1.9697
+      },
+      {
+       "model": "q5",
+       "est": -0.8689,
+       "se": 1.8316
+      }
+     ]
+    },
+    "post_pub": {
+     "start": "2014-01",
+     "end": "2025-12",
+     "n": 144,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 1.7698,
+       "se": 3.0223
+      },
+      {
+       "model": "CAPM",
+       "est": 2.9687,
+       "se": 2.8853
+      },
+      {
+       "model": "FF3",
+       "est": 1.2419,
+       "se": 2.4229
+      },
+      {
+       "model": "FF5",
+       "est": 0.2159,
+       "se": 2.1852
+      },
+      {
+       "model": "FF6",
+       "est": 0.7266,
+       "se": 2.1399
+      },
+      {
+       "model": "q5",
+       "est": -1.3371,
+       "se": 2.2489
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "intangible_value",
+   "label": "Intangible value",
+   "pillar": "Valuation",
+   "paper": "Eisfeldt, Kim and Papanikolaou (2022), Critical Finance Review",
+   "mechanism": "Measurement: book equity that omits capitalized R&D and SG&A misclassifies value and growth.",
+   "verdict": "watch list",
+   "windows": {
+    "full": {
+     "start": "1975-01",
+     "end": "2023-03",
+     "n": 579,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 5.7989,
+       "se": 1.2342
+      },
+      {
+       "model": "CAPM",
+       "est": 6.0055,
+       "se": 1.3573
+      },
+      {
+       "model": "FF3",
+       "est": 3.4547,
+       "se": 0.5978
+      },
+      {
+       "model": "FF5",
+       "est": 2.3748,
+       "se": 0.5766
+      },
+      {
+       "model": "FF6",
+       "est": 2.5385,
+       "se": 0.595
+      },
+      {
+       "model": "q5",
+       "est": 2.3053,
+       "se": 0.8409
+      }
+     ]
+    },
+    "post_pub": {
+     "start": "2020-12",
+     "end": "2023-03",
+     "n": 28,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 13.1585,
+       "se": 5.9374
+      },
+      {
+       "model": "CAPM",
+       "est": 13.8114,
+       "se": 6.4412
+      },
+      {
+       "model": "FF3",
+       "est": 5.9523,
+       "se": 5.171
+      },
+      {
+       "model": "FF5",
+       "est": 0.9448,
+       "se": 4.6933
+      },
+      {
+       "model": "FF6",
+       "est": 0.611,
+       "se": 3.6278
+      },
+      {
+       "model": "q5",
+       "est": 2.557,
+       "se": 5.6368
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "expected_growth",
+   "label": "Expected growth",
+   "pillar": "Capital allocation",
+   "paper": "Hou, Mo, Xue and Zhang (2021), Review of Finance",
+   "mechanism": "Risk (investment CAPM): firms with high expected investment growth have high discount rates.",
+   "verdict": "watch list (US only)",
+   "windows": {
+    "full": {
+     "start": "1967-01",
+     "end": "2025-12",
+     "n": 708,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 9.0779,
+       "se": 1.0445
+      },
+      {
+       "model": "CAPM",
+       "est": 10.4978,
+       "se": 0.9284
+      },
+      {
+       "model": "FF3",
+       "est": 10.9257,
+       "se": 0.864
+      },
+      {
+       "model": "FF5",
+       "est": 9.4364,
+       "se": 0.8647
+      },
+      {
+       "model": "FF6",
+       "est": 8.4589,
+       "se": 0.828
+      },
+      {
+       "model": "q4",
+       "est": 8.1326,
+       "se": 0.8449
+      }
+     ]
+    },
+    "post_sample": {
+     "start": "2019-01",
+     "end": "2025-12",
+     "n": 84,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 1.8262,
+       "se": 4.3323
+      },
+      {
+       "model": "CAPM",
+       "est": 4.8857,
+       "se": 4.5772
+      },
+      {
+       "model": "FF3",
+       "est": 1.9201,
+       "se": 2.2474
+      },
+      {
+       "model": "FF5",
+       "est": 1.1122,
+       "se": 2.0601
+      },
+      {
+       "model": "FF6",
+       "est": 0.7758,
+       "se": 2.2584
+      },
+      {
+       "model": "q4",
+       "est": -0.6529,
+       "se": 2.3868
+      }
+     ]
+    },
+    "post_pub": {
+     "start": "2022-01",
+     "end": "2025-12",
+     "n": 48,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 1.9857,
+       "se": 3.8262
+      },
+      {
+       "model": "CAPM",
+       "est": 2.534,
+       "se": 4.421
+      },
+      {
+       "model": "FF3",
+       "est": 1.5101,
+       "se": 2.7564
+      },
+      {
+       "model": "FF5",
+       "est": 0.8725,
+       "se": 2.3906
+      },
+      {
+       "model": "FF6",
+       "est": 0.7734,
+       "se": 2.5455
+      },
+      {
+       "model": "q4",
+       "est": -2.4736,
+       "se": 2.6262
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "customer_momentum",
+   "label": "Customer momentum",
+   "pillar": "Information diffusion",
+   "paper": "Cohen and Frazzini (2008), Journal of Finance",
+   "mechanism": "Limited attention: news about a major customer reaches the supplier's price with a lag.",
+   "verdict": "watch list",
+   "windows": {
+    "full": {
+     "start": "1979-04",
+     "end": "2025-12",
+     "n": 561,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 9.2707,
+       "se": 3.2037
+      },
+      {
+       "model": "CAPM",
+       "est": 8.825,
+       "se": 3.2666
+      },
+      {
+       "model": "FF3",
+       "est": 8.8981,
+       "se": 3.3268
+      },
+      {
+       "model": "FF5",
+       "est": 9.9104,
+       "se": 3.5461
+      },
+      {
+       "model": "FF6",
+       "est": 8.5605,
+       "se": 3.42
+      },
+      {
+       "model": "q5",
+       "est": 7.0306,
+       "se": 3.5939
+      }
+     ]
+    },
+    "post_sample": {
+     "start": "2005-01",
+     "end": "2025-12",
+     "n": 252,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 6.7463,
+       "se": 3.5483
+      },
+      {
+       "model": "CAPM",
+       "est": 7.0763,
+       "se": 3.6632
+      },
+      {
+       "model": "FF3",
+       "est": 6.8265,
+       "se": 3.5835
+      },
+      {
+       "model": "FF5",
+       "est": 7.0894,
+       "se": 3.9144
+      },
+      {
+       "model": "FF6",
+       "est": 7.1789,
+       "se": 4.0044
+      },
+      {
+       "model": "q5",
+       "est": 5.9235,
+       "se": 4.0035
+      }
+     ]
+    },
+    "post_pub": {
+     "start": "2009-01",
+     "end": "2025-12",
+     "n": 204,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 9.2233,
+       "se": 4.1715
+      },
+      {
+       "model": "CAPM",
+       "est": 9.7099,
+       "se": 4.3933
+      },
+      {
+       "model": "FF3",
+       "est": 9.5613,
+       "se": 4.2989
+      },
+      {
+       "model": "FF5",
+       "est": 9.5865,
+       "se": 4.4325
+      },
+      {
+       "model": "FF6",
+       "est": 9.7745,
+       "se": 4.4646
+      },
+      {
+       "model": "q5",
+       "est": 8.2091,
+       "se": 4.5843
+      }
+     ]
+    }
+   },
+   "legs": {
+    "long": {
+     "est": 4.3828,
+     "se": 2.2996
+    },
+    "short": {
+     "est": 4.1777,
+     "se": 2.2151
+    }
+   }
+  },
+  {
+   "key": "residual_momentum",
+   "label": "Residual momentum",
+   "pillar": "Information diffusion",
+   "paper": "Blitz, Huij and Martens (2011), Journal of Empirical Finance",
+   "mechanism": "Underreaction to firm-specific news, measured after removing factor exposure.",
+   "verdict": "redundant",
+   "windows": {
+    "full": {
+     "start": "1967-01",
+     "end": "2025-12",
+     "n": 708,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 7.3824,
+       "se": 1.6841
+      },
+      {
+       "model": "CAPM",
+       "est": 8.0349,
+       "se": 1.6857
+      },
+      {
+       "model": "FF3",
+       "est": 7.9447,
+       "se": 1.7986
+      },
+      {
+       "model": "FF5",
+       "est": 6.9361,
+       "se": 2.0256
+      },
+      {
+       "model": "FF6",
+       "est": 2.0743,
+       "se": 1.4826
+      },
+      {
+       "model": "q5",
+       "est": 1.9263,
+       "se": 2.3495
+      }
+     ]
+    },
+    "post_sample": {
+     "start": "2010-01",
+     "end": "2025-12",
+     "n": 192,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 0.8406,
+       "se": 2.5019
+      },
+      {
+       "model": "CAPM",
+       "est": 1.8567,
+       "se": 2.3908
+      },
+      {
+       "model": "FF3",
+       "est": 2.0723,
+       "se": 2.3255
+      },
+      {
+       "model": "FF5",
+       "est": 2.0135,
+       "se": 2.398
+      },
+      {
+       "model": "FF6",
+       "est": -0.375,
+       "se": 2.2727
+      },
+      {
+       "model": "q5",
+       "est": 2.0413,
+       "se": 2.4514
+      }
+     ]
+    },
+    "post_pub": {
+     "start": "2012-01",
+     "end": "2025-12",
+     "n": 168,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 0.2191,
+       "se": 2.8166
+      },
+      {
+       "model": "CAPM",
+       "est": 0.3993,
+       "se": 2.5636
+      },
+      {
+       "model": "FF3",
+       "est": 0.648,
+       "se": 2.5294
+      },
+      {
+       "model": "FF5",
+       "est": 0.5886,
+       "se": 2.6105
+      },
+      {
+       "model": "FF6",
+       "est": -2.5405,
+       "se": 2.076
+      },
+      {
+       "model": "q5",
+       "est": 0.4288,
+       "se": 2.5731
+      }
+     ]
+    }
+   },
+   "legs": {
+    "long": {
+     "est": 1.712,
+     "se": 0.9078
+    },
+    "short": {
+     "est": 0.3623,
+     "se": 0.9797
+    }
+   }
+  },
+  {
+   "key": "net_share_issuance",
+   "label": "Net share issuance",
+   "pillar": "Capital allocation",
+   "paper": "Pontiff and Woodgate (2008), Journal of Finance",
+   "mechanism": "Managers issue shares when they are overpriced and buy back when underpriced.",
+   "verdict": "watch list",
+   "windows": {
+    "full": {
+     "start": "1967-01",
+     "end": "2025-12",
+     "n": 708,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 8.638,
+       "se": 1.5567
+      },
+      {
+       "model": "CAPM",
+       "est": 10.0838,
+       "se": 1.4988
+      },
+      {
+       "model": "FF3",
+       "est": 9.3258,
+       "se": 1.3868
+      },
+      {
+       "model": "FF5",
+       "est": 5.684,
+       "se": 1.3286
+      },
+      {
+       "model": "FF6",
+       "est": 5.1674,
+       "se": 1.2792
+      },
+      {
+       "model": "q5",
+       "est": 2.3193,
+       "se": 1.4265
+      }
+     ]
+    },
+    "post_sample": {
+     "start": "2004-01",
+     "end": "2025-12",
+     "n": 264,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 7.7984,
+       "se": 2.847
+      },
+      {
+       "model": "CAPM",
+       "est": 10.0675,
+       "se": 2.6824
+      },
+      {
+       "model": "FF3",
+       "est": 9.2743,
+       "se": 2.5263
+      },
+      {
+       "model": "FF5",
+       "est": 5.4831,
+       "se": 1.9894
+      },
+      {
+       "model": "FF6",
+       "est": 5.7503,
+       "se": 2.034
+      },
+      {
+       "model": "q5",
+       "est": 5.3708,
+       "se": 2.4657
+      }
+     ]
+    },
+    "post_pub": {
+     "start": "2009-01",
+     "end": "2025-12",
+     "n": 204,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 8.0465,
+       "se": 3.4044
+      },
+      {
+       "model": "CAPM",
+       "est": 11.5493,
+       "se": 3.305
+      },
+      {
+       "model": "FF3",
+       "est": 10.361,
+       "se": 2.9483
+      },
+      {
+       "model": "FF5",
+       "est": 7.2919,
+       "se": 2.1075
+      },
+      {
+       "model": "FF6",
+       "est": 7.3775,
+       "se": 2.1308
+      },
+      {
+       "model": "q5",
+       "est": 5.973,
+       "se": 2.8531
+      }
+     ]
+    }
+   },
+   "legs": {
+    "long": {
+     "est": 0.5482,
+     "se": 0.5885
+    },
+    "short": {
+     "est": 4.6192,
+     "se": 1.0983
+    }
+   }
+  },
+  {
+   "key": "equity_duration",
+   "label": "Equity duration",
+   "pillar": "Valuation",
+   "paper": "Dechow, Sloan and Soliman (2004), Review of Accounting Studies",
+   "mechanism": "Risk or mispricing: stocks whose value sits in distant cash flows earn less.",
+   "verdict": "watch list",
+   "windows": {
+    "full": {
+     "start": "1967-01",
+     "end": "2025-12",
+     "n": 708,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 10.5875,
+       "se": 2.3133
+      },
+      {
+       "model": "CAPM",
+       "est": 12.1247,
+       "se": 2.3198
+      },
+      {
+       "model": "FF3",
+       "est": 8.2091,
+       "se": 1.9271
+      },
+      {
+       "model": "FF5",
+       "est": 6.39,
+       "se": 1.91
+      },
+      {
+       "model": "FF6",
+       "est": 5.4402,
+       "se": 1.8883
+      },
+      {
+       "model": "q5",
+       "est": 3.3229,
+       "se": 2.2872
+      }
+     ]
+    },
+    "post_sample": {
+     "start": "1999-01",
+     "end": "2025-12",
+     "n": 324,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 8.8835,
+       "se": 3.5378
+      },
+      {
+       "model": "CAPM",
+       "est": 11.9093,
+       "se": 3.5451
+      },
+      {
+       "model": "FF3",
+       "est": 10.7672,
+       "se": 2.7155
+      },
+      {
+       "model": "FF5",
+       "est": 8.1217,
+       "se": 2.5163
+      },
+      {
+       "model": "FF6",
+       "est": 7.3416,
+       "se": 2.3751
+      },
+      {
+       "model": "q5",
+       "est": 5.4462,
+       "se": 2.902
+      }
+     ]
+    },
+    "post_pub": {
+     "start": "2005-01",
+     "end": "2025-12",
+     "n": 252,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 7.9124,
+       "se": 3.1605
+      },
+      {
+       "model": "CAPM",
+       "est": 9.4008,
+       "se": 3.2964
+      },
+      {
+       "model": "FF3",
+       "est": 8.4741,
+       "se": 2.2283
+      },
+      {
+       "model": "FF5",
+       "est": 7.2269,
+       "se": 2.1652
+      },
+      {
+       "model": "FF6",
+       "est": 7.028,
+       "se": 2.2022
+      },
+      {
+       "model": "q5",
+       "est": 6.3258,
+       "se": 2.7075
+      }
+     ]
+    }
+   },
+   "legs": {
+    "long": {
+     "est": 0.7248,
+     "se": 0.9374
+    },
+    "short": {
+     "est": 4.7154,
+     "se": 1.7906
+    }
+   }
+  },
+  {
+   "key": "debt_refinancing",
+   "label": "Debt refinancing",
+   "pillar": "Resilience",
+   "paper": "Friewald, Nagler and Wagner (2022), Journal of Finance",
+   "mechanism": "Risk: equity of firms that must roll over short-term debt bears more systematic risk.",
+   "verdict": "untested"
+  },
+  {
+   "key": "max",
+   "label": "MAX (lottery stocks)",
+   "pillar": "Resilience",
+   "paper": "Bali, Cakici and Whitelaw (2011), Journal of Financial Economics",
+   "mechanism": "Preference for lottery-like payoffs bids up stocks with extreme recent daily gains.",
+   "verdict": "watch list",
+   "windows": {
+    "full": {
+     "start": "1967-01",
+     "end": "2025-12",
+     "n": 708,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 7.7572,
+       "se": 3.4697
+      },
+      {
+       "model": "CAPM",
+       "est": 14.6987,
+       "se": 2.8017
+      },
+      {
+       "model": "FF3",
+       "est": 13.2796,
+       "se": 2.2466
+      },
+      {
+       "model": "FF5",
+       "est": 7.7907,
+       "se": 1.9433
+      },
+      {
+       "model": "FF6",
+       "est": 6.2748,
+       "se": 2.2313
+      },
+      {
+       "model": "q5",
+       "est": 5.2765,
+       "se": 2.3213
+      }
+     ]
+    },
+    "post_sample": {
+     "start": "2006-01",
+     "end": "2025-12",
+     "n": 240,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 2.2141,
+       "se": 5.2952
+      },
+      {
+       "model": "CAPM",
+       "est": 13.3032,
+       "se": 3.5053
+      },
+      {
+       "model": "FF3",
+       "est": 11.6219,
+       "se": 2.7964
+      },
+      {
+       "model": "FF5",
+       "est": 9.201,
+       "se": 2.7601
+      },
+      {
+       "model": "FF6",
+       "est": 8.361,
+       "se": 2.6663
+      },
+      {
+       "model": "q5",
+       "est": 8.096,
+       "se": 2.6354
+      }
+     ]
+    },
+    "post_pub": {
+     "start": "2012-01",
+     "end": "2025-12",
+     "n": 168,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 1.2489,
+       "se": 5.5463
+      },
+      {
+       "model": "CAPM",
+       "est": 16.1098,
+       "se": 3.7498
+      },
+      {
+       "model": "FF3",
+       "est": 12.1024,
+       "se": 2.8773
+      },
+      {
+       "model": "FF5",
+       "est": 11.6624,
+       "se": 2.5557
+      },
+      {
+       "model": "FF6",
+       "est": 11.1091,
+       "se": 2.5458
+      },
+      {
+       "model": "q5",
+       "est": 9.4005,
+       "se": 2.9278
+      }
+     ]
+    }
+   },
+   "legs": {
+    "long": {
+     "est": -0.4222,
+     "se": 0.9918
+    },
+    "short": {
+     "est": 6.697,
+     "se": 2.0321
+    }
+   }
+  },
+  {
+   "key": "liquidity_beta",
+   "label": "Liquidity risk",
+   "pillar": "Resilience",
+   "paper": "P\u00e1stor and Stambaugh (2003), Journal of Political Economy",
+   "mechanism": "Risk: stocks that fall when market liquidity dries up should pay a premium.",
+   "verdict": "decayed",
+   "windows": {
+    "full": {
+     "start": "1968-01",
+     "end": "2025-12",
+     "n": 696,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 3.5674,
+       "se": 1.7237
+      },
+      {
+       "model": "CAPM",
+       "est": 3.4478,
+       "se": 1.7181
+      },
+      {
+       "model": "FF3",
+       "est": 3.7867,
+       "se": 1.6798
+      },
+      {
+       "model": "FF5",
+       "est": 4.1198,
+       "se": 1.7748
+      },
+      {
+       "model": "FF6",
+       "est": 3.9077,
+       "se": 1.8295
+      },
+      {
+       "model": "q5",
+       "est": 4.8659,
+       "se": 1.8427
+      }
+     ]
+    },
+    "post_sample": {
+     "start": "2000-01",
+     "end": "2025-12",
+     "n": 312,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 3.319,
+       "se": 2.9584
+      },
+      {
+       "model": "CAPM",
+       "est": 2.3858,
+       "se": 2.9003
+      },
+      {
+       "model": "FF3",
+       "est": 2.9366,
+       "se": 2.9078
+      },
+      {
+       "model": "FF5",
+       "est": 1.9821,
+       "se": 3.0628
+      },
+      {
+       "model": "FF6",
+       "est": 1.5876,
+       "se": 3.0718
+      },
+      {
+       "model": "q5",
+       "est": 3.0567,
+       "se": 2.7578
+      }
+     ]
+    },
+    "post_pub": {
+     "start": "2004-01",
+     "end": "2025-12",
+     "n": 264,
+     "rows": [
+      {
+       "model": "Raw",
+       "est": 0.9309,
+       "se": 3.1827
+      },
+      {
+       "model": "CAPM",
+       "est": -0.2112,
+       "se": 3.073
+      },
+      {
+       "model": "FF3",
+       "est": -0.0776,
+       "se": 3.1752
+      },
+      {
+       "model": "FF5",
+       "est": -0.3289,
+       "se": 3.3431
+      },
+      {
+       "model": "FF6",
+       "est": -1.213,
+       "se": 3.248
+      },
+      {
+       "model": "q5",
+       "est": 0.854,
+       "se": 2.9762
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

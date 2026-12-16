@@ -3455,7 +3455,7 @@
    "key": "liquidity_beta",
    "label": "Liquidity risk",
    "pillar": "Resilience",
-   "paper": "Pastor and Stambaugh (2003), Journal of Political Economy",
+   "paper": "P\u00e1stor and Stambaugh (2003), Journal of Political Economy",
    "mechanism": "Risk: stocks that fall when market liquidity dries up should pay a premium.",
    "sample_end": 1999,
    "pub_year": 2003,

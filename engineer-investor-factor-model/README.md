@@ -5,14 +5,21 @@ Supports https://summitward.com/learn/engineer-investor-factor-model.
 Version 0 of the Engineer Investor Factor Model (EIFM): ten proposed equity
 factors tested against the Fama-French six-factor model (FF6) and the
 Hou-Xue-Zhang q5 model under rules written down first, in
-[`PREREGISTRATION.md`](PREREGISTRATION.md). That file was committed before any
-of the regressions here were run; the git history shows the order.
+[`PREREGISTRATION.md`](PREREGISTRATION.md). That file was committed before
+`analyze.py` or `momentum_sleeve.py` was run; the git history shows the order.
+The plan lists the scoping results already seen when it was written, including
+a four-factor alpha of the liquidity factor for 2004-2025 and a regression of
+MTUM and IMTM on Ken French's factors.
 
 ```bash
 pip install numpy pandas pyarrow openpyxl yfinance
 python3 analyze.py           # the ten candidates      -> output/results.json, output/output.txt
 python3 momentum_sleeve.py   # the momentum sleeve test -> output/momentum_sleeve.json, .txt
+python3 export_site_json.py  # US-only slim file for the guide's explorer -> output/eifm-site.json
 ```
+
+`eifm-site.json` leaves out every JKP-derived figure (see Data); the guide
+copies it to `web/src/data/eifm-results.json`.
 
 Both scripts are deterministic given the cached inputs: a second run from the
 same `.cache/` reproduces `results.json` byte for byte.
@@ -61,7 +68,8 @@ MAX loaded -0.57 on the market and +1.13 on profitability, the profile of a
 low-risk bet, and FF6 has no low-risk factor. Adding AQR's US
 betting-against-beta factor to FF6 for every tested candidate: MAX's alpha
 falls to +4.42% (t 1.94) with a BAB loading of +0.44 (t 6.24). No other
-candidate loads significantly on BAB.
+candidate loads significantly on BAB over the full sample; after publication,
+customer momentum loads -0.39 (t -2.84).
 
 ## Momentum sleeve test
 
