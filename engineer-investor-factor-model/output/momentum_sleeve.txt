@@ -1,0 +1,47 @@
+  VTI   2013-02..2026-10 n=165  
+  VXUS  2013-02..2026-10 n=165  
+  MTUM  2013-05..2026-10 n=162  
+  IMTM  2015-02..2026-10 n=141  
+  AVGV  2023-07..2026-10 n=40  
+  AVLV  2021-10..2026-10 n=61  
+  AVUV  2019-10..2026-10 n=85 |r|>25%: [(Timestamp('2020-03-31 00:00:00'), -0.289)]
+  AVIV  2021-10..2026-10 n=61  
+  AVES  2021-10..2026-10 n=61  
+  AVDV  2019-10..2026-10 n=85  
+  AVMV  2023-12..2026-10 n=35  
+
+1. The swap S = 0.12 (MTUM - VTI) + 0.08 (IMTM - VXUS)
+  2015-02..2026-10 n=141 R2 0.68
+   dMkt-RF +0.006  [-0.004, +0.016]  t +1.15
+   dSMB    -0.033  [-0.061, -0.005]  t -2.30
+   dHML    -0.012  [-0.049, +0.025]  t -0.64
+   dRMW    -0.042  [-0.097, +0.012]  t -1.53
+   dCMA    +0.011  [-0.044, +0.066]  t +0.38
+   dWML    +0.100  [+0.078, +0.122]  t +8.86
+  alpha -0.22%/yr (t -0.78)
+  realized mean +0.20%/yr, tracking error 1.45%
+  added fee 0.034%/yr
+  implied at 100pct: +0.505%/yr (se 0.191; market part +0.043, style part +0.463); net of fee +0.471
+  implied at 50pct : +0.253%/yr (se 0.096; market part +0.021, style part +0.231); net of fee +0.218
+  implied at 0pct  : +0.000%/yr (se 0.000; market part +0.000, style part +0.000); net of fee -0.034
+  rule: {'wml_lower_bound_above_zero': True, 'implied_at_50pct_exceeds_fee': True, 'recommend_sleeve': True}
+
+2. Legs on their own region's factors
+  MTUM_minus_VTI_us          2013-05..2026-10 n=162: Mkt-RF +0.11 SMB -0.15 HML -0.03 RMW -0.30 CMA +0.07 WML +0.45 | alpha -0.87% (t -0.57)
+  IMTM_minus_VXUS_dev_ex_us  2015-02..2026-10 n=141: Mkt-RF -0.06 SMB -0.21 HML +0.00 RMW +0.24 CMA -0.06 WML +0.31 | alpha -1.14% (t -0.87)
+
+3. Context: fund loadings over own histories (excess of the factor file's RF)
+  VTI   2013-02..2026-10 n=165: Mkt-RF +0.99 SMB +0.01 HML +0.01 RMW +0.03 CMA +0.01 WML +0.00
+  MTUM  2013-05..2026-10 n=162: Mkt-RF +1.10 SMB -0.14 HML -0.02 RMW -0.27 CMA +0.07 WML +0.45
+  AVLV  2021-10..2026-10 n= 61: Mkt-RF +1.00 SMB +0.20 HML +0.28 RMW +0.10 CMA +0.21 WML -0.02
+  AVUV  2019-10..2026-10 n= 85: Mkt-RF +1.06 SMB +0.90 HML +0.54 RMW +0.24 CMA -0.05 WML +0.02
+  AVMV  2023-12..2026-10 n= 35: Mkt-RF +1.04 SMB +0.54 HML +0.27 RMW +0.29 CMA +0.22 WML +0.07
+  VXUS  2013-02..2026-10 n=165: Mkt-RF +1.00 SMB -0.03 HML -0.01 RMW -0.10 CMA +0.02 WML +0.07
+  IMTM  2015-02..2026-10 n=141: Mkt-RF +0.93 SMB -0.22 HML -0.01 RMW +0.09 CMA -0.07 WML +0.38
+  AVIV  2021-10..2026-10 n= 61: Mkt-RF +1.04 SMB -0.19 HML +0.51 RMW +0.03 CMA -0.21 WML -0.08
+  AVDV  2019-10..2026-10 n= 85: Mkt-RF +1.17 SMB +0.73 HML +0.48 RMW +0.26 CMA -0.13 WML +0.09
+  AVGV  2023-07..2026-10 n= 40: Mkt-RF +1.06 SMB +0.23 HML +0.48 RMW -0.03 CMA +0.08 WML -0.03
+  current      2023-07..2026-10 n=40: Mkt-RF +1.01 SMB +0.11 HML +0.21 RMW -0.04 CMA +0.02 WML +0.01
+  with_sleeve  2023-07..2026-10 n=40: Mkt-RF +1.00 SMB +0.07 HML +0.19 RMW -0.08 CMA +0.05 WML +0.12
+
+Saved output/momentum_sleeve.json

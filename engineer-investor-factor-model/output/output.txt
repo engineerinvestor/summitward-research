@@ -1,0 +1,120 @@
+0. Loading data
+  french_ff5: 1963-07..2026-10
+  french_mom: 1927-01..2026-10
+  french_ni: 1963-07..2026-10
+  global_q5: 1967-01..2025-12
+  osap_vw: 1926-01..2025-12
+  osap_op: 1926-01..2025-12
+  jkp_world_ex_us: 1986-01..2025-12
+  jkp_developed: 1986-01..2025-12
+  jkp_emerging: 1986-01..2025-12
+  jkp_usa: 1926-01..2025-12
+  French Mkt-RF vs q R_MKT correlation: 1.0
+  RMW on q5 1967-01..2025-12 n=708: alpha +0.10%/yr NW t +0.11
+
+1. US tests
+
+  Innovative efficiency (OSAP CitationsRD, original-paper long-short (no decile sort exists))
+    full        1977-07..2025-12 n=582 raw  +2.01% (t +1.68) | FF6 a  +0.62% (t +0.53) | q5 a  -1.24% (t -1.16)
+    post_sample 2009-01..2025-12 n=204 raw  +2.19% (t +0.91) | FF6 a  +0.82% (t +0.42) | q5 a  -0.87% (t -0.47)
+    post_pub    2014-01..2025-12 n=144 raw  +1.77% (t +0.59) | FF6 a  +0.73% (t +0.34) | q5 a  -1.34% (t -0.59)
+
+  Intangible value (HML-INT (hml_int_t100), Eisfeldt-Kim-Papanikolaou data repository)
+    full        1975-01..2023-03 n=579 raw  +5.80% (t +4.70) | FF6 a  +2.54% (t +4.27) | q5 a  +2.31% (t +2.74)
+    post_pub    2020-12..2023-03 n= 28 raw +13.16% (t +2.22) | FF6 a  +0.61% (t +0.17) | q5 a  +2.56% (t +0.45)
+
+  Expected growth (global-q R_EG)
+    full        1967-01..2025-12 n=708 raw  +9.08% (t +8.69) | FF6 a  +8.46% (t +10.22) | q4 a  +8.13% (t +9.62)
+    post_sample 2019-01..2025-12 n= 84 raw  +1.83% (t +0.42) | FF6 a  +0.78% (t +0.34) | q4 a  -0.65% (t -0.27)
+    post_pub    2022-01..2025-12 n= 48 raw  +1.99% (t +0.52) | FF6 a  +0.77% (t +0.30) | q4 a  -2.47% (t -0.94)
+
+  Customer momentum (OSAP CustomerMomentum, value-weighted deciles 10 minus 1)
+    CustomerMomentum: dropped 21 months with a leg under 10 stocks
+    full        1979-04..2025-12 n=561 raw  +9.27% (t +2.89) | FF6 a  +8.56% (t +2.50) | q5 a  +7.03% (t +1.96)
+    post_sample 2005-01..2025-12 n=252 raw  +6.75% (t +1.90) | FF6 a  +7.18% (t +1.79) | q5 a  +5.92% (t +1.48)
+    post_pub    2009-01..2025-12 n=204 raw  +9.22% (t +2.21) | FF6 a  +9.77% (t +2.19) | q5 a  +8.21% (t +1.79)
+    legs: long FF6 a +4.38% (t +1.91), short side a +4.18% (t +1.89)
+
+  Residual momentum (OSAP ResidualMomentum, value-weighted deciles 10 minus 1)
+    full        1967-01..2025-12 n=708 raw  +7.38% (t +4.38) | FF6 a  +2.07% (t +1.40) | q5 a  +1.93% (t +0.82)
+    post_sample 2010-01..2025-12 n=192 raw  +0.84% (t +0.34) | FF6 a  -0.37% (t -0.16) | q5 a  +2.04% (t +0.83)
+    post_pub    2012-01..2025-12 n=168 raw  +0.22% (t +0.08) | FF6 a  -2.54% (t -1.22) | q5 a  +0.43% (t +0.17)
+    legs: long FF6 a +1.71% (t +1.89), short side a +0.36% (t +0.37)
+    corr with JKP USA resff3_12_1: 0.688 (n=708)
+
+  Net share issuance (OSAP ShareIss1Y, value-weighted deciles 10 minus 1)
+    full        1967-01..2025-12 n=708 raw  +8.64% (t +5.55) | FF6 a  +5.17% (t +4.04) | q5 a  +2.32% (t +1.63)
+    post_sample 2004-01..2025-12 n=264 raw  +7.80% (t +2.74) | FF6 a  +5.75% (t +2.83) | q5 a  +5.37% (t +2.18)
+    post_pub    2009-01..2025-12 n=204 raw  +8.05% (t +2.36) | FF6 a  +7.38% (t +3.46) | q5 a  +5.97% (t +2.09)
+    legs: long FF6 a +0.55% (t +0.93), short side a +4.62% (t +4.21)
+    corr with JKP USA chcsho_12m: 0.565 (n=708)
+
+  Equity duration (OSAP EquityDuration, value-weighted deciles 10 minus 1)
+    EquityDuration: dropped 12 months with a leg under 10 stocks
+    full        1967-01..2025-12 n=708 raw +10.59% (t +4.58) | FF6 a  +5.44% (t +2.88) | q5 a  +3.32% (t +1.45)
+    post_sample 1999-01..2025-12 n=324 raw  +8.88% (t +2.51) | FF6 a  +7.34% (t +3.09) | q5 a  +5.45% (t +1.88)
+    post_pub    2005-01..2025-12 n=252 raw  +7.91% (t +2.50) | FF6 a  +7.03% (t +3.19) | q5 a  +6.33% (t +2.34)
+    legs: long FF6 a +0.72% (t +0.77), short side a +4.72% (t +2.63)
+    corr with JKP USA eq_dur: 0.577 (n=708)
+
+  Debt refinancing (No free return series found)
+    untested: no free series
+
+  MAX (lottery stocks) (OSAP MaxRet, value-weighted deciles 10 minus 1)
+    full        1967-01..2025-12 n=708 raw  +7.76% (t +2.24) | FF6 a  +6.27% (t +2.81) | q5 a  +5.28% (t +2.27)
+    post_sample 2006-01..2025-12 n=240 raw  +2.21% (t +0.42) | FF6 a  +8.36% (t +3.14) | q5 a  +8.10% (t +3.07)
+    post_pub    2012-01..2025-12 n=168 raw  +1.25% (t +0.23) | FF6 a +11.11% (t +4.36) | q5 a  +9.40% (t +3.21)
+    legs: long FF6 a -0.42% (t -0.43), short side a +6.70% (t +3.30)
+    corr with JKP USA rmax1_21d: 0.877 (n=708)
+
+  Liquidity risk (Pastor traded liquidity factor LIQ_V (value-weighted 10-1 on historical liquidity betas))
+    full        1968-01..2025-12 n=696 raw  +3.57% (t +2.07) | FF6 a  +3.91% (t +2.14) | q5 a  +4.87% (t +2.64)
+    post_sample 2000-01..2025-12 n=312 raw  +3.32% (t +1.12) | FF6 a  +1.59% (t +0.52) | q5 a  +3.06% (t +1.11)
+    post_pub    2004-01..2025-12 n=264 raw  +0.93% (t +0.29) | FF6 a  -1.21% (t -0.37) | q5 a  +0.85% (t +0.29)
+    BetaLiquidityPS: dropped 30 months with a leg under 10 stocks
+
+2. Out-of-region tests (JKP, CC BY-NC 4.0)
+  Residual momentum      world_ex_us              1990-07..2025-12 n=426 raw  +6.13% | alpha  +2.74% (t +4.96)
+  Residual momentum      developed                1990-07..2025-12 n=426 raw  +5.94% | alpha  +2.59% (t +4.67)
+  Residual momentum      emerging                 1997-01..2025-12 n=323 raw  +4.79% | alpha  +2.05% (t +2.16)
+  Net share issuance     world_ex_us              1987-01..2025-12 n=468 raw  +2.73% | alpha  +2.47% (t +1.91)
+  Net share issuance     world_ex_us_netis_at     1987-01..2025-12 n=422 raw  +5.95% | alpha  +4.67% (t +5.25)
+  Net share issuance     developed                1987-01..2025-12 n=468 raw  +2.89% | alpha  +1.85% (t +1.50)
+  Net share issuance     developed_netis_at       1987-01..2025-12 n=419 raw  +5.67% | alpha  +4.04% (t +4.42)
+  Net share issuance     emerging                 1993-05..2025-12 n=392 raw  +2.06% | alpha  +1.74% (t +1.75)
+  Net share issuance     emerging_netis_at        1995-05..2025-12 n=368 raw  +5.31% | alpha  +4.74% (t +4.32)
+  Equity duration        world_ex_us              1987-01..2025-12 n=465 raw  +5.54% | alpha  -0.22% (t -0.44)
+  Equity duration        developed                1987-01..2025-12 n=465 raw  +5.25% | alpha  -0.39% (t -0.68)
+  Equity duration        emerging                 1993-05..2025-12 n=392 raw  +5.49% | alpha  +1.03% (t +1.21)
+  MAX (lottery stocks)   world_ex_us              1987-01..2025-12 n=468 raw  +3.73% | alpha  +0.47% (t +0.37)
+  MAX (lottery stocks)   developed                1987-01..2025-12 n=468 raw  +3.59% | alpha  +0.36% (t +0.26)
+  MAX (lottery stocks)   emerging                 1993-05..2025-12 n=392 raw  +3.27% | alpha  +1.37% (t +1.52)
+
+3. Verdicts (rules from PREREGISTRATION.md)
+  Innovative efficiency    fails                  FF6 t +0.53, q5 t -1.16, raw t +1.68, post-publication FF6 alpha +0.73%/yr
+  Intangible value         watch list             FF6 t +4.27, q5 t +2.74, raw t +4.70, post-publication FF6 alpha +0.61%/yr
+  Expected growth          watch list (US only)   FF6 t +10.22, q4 t +9.62, raw t +8.69, post-publication FF6 alpha +0.77%/yr
+  Customer momentum        watch list             FF6 t +2.50, q5 t +1.96, raw t +2.89, post-publication FF6 alpha +9.77%/yr
+  Residual momentum        redundant              FF6 t +1.40, q5 t +0.82, raw t +4.38, post-publication FF6 alpha -2.54%/yr, ex-US t +4.96; largest FF6 loading Mom (t +10.57)
+  Net share issuance       watch list             FF6 t +4.04, q5 t +1.63, raw t +5.55, post-publication FF6 alpha +7.38%/yr, ex-US t +1.91
+  Equity duration          watch list             FF6 t +2.88, q5 t +1.45, raw t +4.58, post-publication FF6 alpha +7.03%/yr, ex-US t -0.44
+  Debt refinancing         untested               No free return series.
+  MAX (lottery stocks)     watch list             FF6 t +2.81, q5 t +2.27, raw t +2.24, post-publication FF6 alpha +11.11%/yr, ex-US t +0.37
+  Liquidity risk           decayed                FF6 t +2.14, q5 t +2.64, raw t +2.07, post-publication FF6 alpha -1.21%/yr
+
+4. Post hoc: FF6 plus AQR BAB (added after the verdicts; changes no verdict)
+  Innovative efficiency    full FF6+BAB alpha  +0.88% (t +0.73), BAB loading -0.06 (t -1.35)
+  Intangible value         full FF6+BAB alpha  +2.56% (t +4.18), BAB loading -0.00 (t -0.20)
+  Expected growth          full FF6+BAB alpha  +8.34% (t +9.83), BAB loading +0.03 (t +1.08)
+    CustomerMomentum: dropped 21 months with a leg under 10 stocks
+  Customer momentum        full FF6+BAB alpha  +9.33% (t +2.61), BAB loading -0.16 (t -1.67)
+  Residual momentum        full FF6+BAB alpha  +1.87% (t +1.21), BAB loading +0.05 (t +0.81)
+  Net share issuance       full FF6+BAB alpha  +5.42% (t +4.03), BAB loading -0.06 (t -1.24)
+    EquityDuration: dropped 12 months with a leg under 10 stocks
+  Equity duration          full FF6+BAB alpha  +5.18% (t +2.70), BAB loading +0.06 (t +0.77)
+  MAX (lottery stocks)     full FF6+BAB alpha  +4.42% (t +1.94), BAB loading +0.44 (t +6.24)
+  Liquidity risk           full FF6+BAB alpha  +3.39% (t +1.72), BAB loading +0.12 (t +1.39)
+
+EIFM v0: {'baseline': 'FF6 (Mkt-RF, SMB, HML, RMW, CMA, Mom)', 'added': [], 'watch_list': ['intangible_value', 'expected_growth', 'customer_momentum', 'net_share_issuance', 'equity_duration', 'max']}
+
+Saved output/results.json
