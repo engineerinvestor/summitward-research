@@ -18,6 +18,15 @@ from pathlib import Path
 from breakeven import run
 
 HERE = Path(__file__).parent
+INPUT_KEYS = (
+    "required_return",
+    "rewards_kept",
+    "opex_cut",
+    "fee_share_in_cap",
+    "loss_multiplier",
+    "combined",
+    "risk_premium_as_return",
+)
 
 
 def history() -> list[dict]:
@@ -53,6 +62,7 @@ def main() -> None:
             {
                 "key": s["key"],
                 "label": s["label"],
+                "inputs": {k: s[k] for k in INPUT_KEYS},
                 "needed": s["needed_yield"],
                 "clears": {
                     cap: {
@@ -73,6 +83,9 @@ def main() -> None:
             "history_last": hist[-1]["q"],
             "quarters": len(hist),
             "quarters_ff_plus_co_over_10": len(over),
+            "finance_charge_fee_share": be["finance_charge_fee_share"],
+            "losses": be["loss_multipliers"],
+            "borrower_weight": {b["fico"]: b["borrower_weight"] for b in be["bands"]},
         },
         "breakeven": summary,
         "history": hist,
