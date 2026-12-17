@@ -12,7 +12,7 @@ a four-factor alpha of the liquidity factor for 2004-2025 and a regression of
 MTUM and IMTM on Ken French's factors.
 
 ```bash
-pip install numpy pandas pyarrow openpyxl yfinance
+pip install -r requirements.txt   # the versions used for v0
 python3 analyze.py           # the ten candidates      -> output/results.json, output/output.txt
 python3 momentum_sleeve.py   # the momentum sleeve test -> output/momentum_sleeve.json, .txt
 python3 export_site_json.py  # US-only slim file for the guide's explorer -> output/eifm-site.json
@@ -22,7 +22,10 @@ python3 export_site_json.py  # US-only slim file for the guide's explorer -> out
 copies it to `web/src/data/eifm-results.json`.
 
 Both scripts are deterministic given the cached inputs: a second run from the
-same `.cache/` reproduces `results.json` byte for byte.
+same `.cache/` reproduces `results.json` byte for byte. `output/SHA256SUMS`
+lists the checksum of every input file used for v0, cached and committed;
+upstream files are revised, so a fresh download may not match it. The git tag
+`engineer-investor-factor-model-v0` marks the version the guide describes.
 
 ## Result
 
@@ -33,7 +36,7 @@ start) to 2025-12, alphas annualized with Newey-West (6 lag) t-statistics:
 | Candidate | FF6 alpha | q5 alpha | Post-publication FF6 alpha | Verdict |
 |---|---|---|---|---|
 | Innovative efficiency | +0.62% (t 0.53) | -1.24% (t -1.16) | +0.73% (t 0.34), 2014-2025 | fails |
-| Intangible value | +2.54% (t 4.27) | +2.31% (t 2.74) | +0.61% (t 0.17), 28 months | watch list |
+| Intangible value | +2.54% (t 4.27) | +2.31% (t 2.74) | +0.61% (t 0.17), 28 months after the working paper | watch list |
 | Expected growth | +8.46% (t 10.22) | q4: +8.13% (t 9.62) | +0.77% (t 0.30), 2022-2025 | watch list (US only) |
 | Customer momentum | +8.56% (t 2.50) | +7.03% (t 1.96) | +9.77% (t 2.19), 2009-2025 | watch list |
 | Residual momentum | +2.07% (t 1.40) | +1.93% (t 0.82) | -2.54% (t -1.22), 2012-2025 | redundant (momentum) |
@@ -88,14 +91,28 @@ French Developed factors:
 
 By the rule in `PREREGISTRATION.md` (lower bound of the momentum change above
 zero, and the implied change at 50% of historical premiums above the added
-fee), the sleeve passes. The swap's own alpha is about the size of the
-implied gain at half premiums, with a wide interval; see the guide for how to
-read that.
+fee), the sleeve passes. The swap's own alpha, fees included, is about the
+size of the implied gain at half premiums: if it continued, the gain at half
+premiums would be +0.04% a year, and breaking even would take 43% of the
+historical premiums instead of 7% for the fee alone. The alpha's 95% interval
+runs from -0.77% to +0.33% a year, so the shortfall is not established either.
 
 ## Deviations from the test plan and clarifications
 
 - Added one post hoc analysis (FF6 plus AQR BAB), described above. No rule or
   verdict changed.
+- Departure in the write-up (2026-12-16, after the results and an outside
+  review): `PREREGISTRATION.md` says a sleeve that passes the rule is
+  recommended. The sleeve passed, and the guide reports that verdict, but the
+  guide does not recommend it; it calls the sleeve optional and leaves the
+  Engineer Investor portfolio at 36/24/40. Reason: the rule credited the funds
+  with their full factor loadings and charged only the added expense ratio
+  (0.034% a year). Over their own histories MTUM and IMTM earned 0.87% and
+  1.14% a year less than their loadings predicted against VTI and VXUS, and
+  the swap's alpha was -0.22% a year (fees included), which would cancel the
+  half-premium gain if it continued. The rule should have charged an
+  implementation shortfall; the next version's plan will. This makes the
+  write-up more conservative than the plan; no number or verdict changed.
 - Clarification: `PREREGISTRATION.md` did not say which split to use when a series has no
   verified original sample end; for intangible value only the
   post-publication split (from the November 2020 working paper) is run, as the
