@@ -116,12 +116,30 @@ def evaluate(
 ) -> dict:
     out = {}
     for name, wt in w.items():
+        held = wt.shift(1).fillna(0.0) != 0
+        gaps = int((held & rets_m.isna()).loc[start:].to_numpy().sum())
+        if gaps:
+            raise ValueError(f"{name}: {gaps} held position-months have no return")
         port = (wt.shift(1) * rets_m.fillna(0)).sum(axis=1).loc[start:]
         port = port[
             port.index > port.index[0]
         ]  # skip first month with no prior weights
+        # Full-sample scaling to 10% volatility uses the whole sample, so it sets
+        # return levels and drawdowns with hindsight; the Sharpe ratio is
+        # unaffected. The trailing version below scales each month by the
+        # previous 36 months' realized volatility instead.
         scale = 0.10 / (port.std() * np.sqrt(12))
         r = port * scale
+        trail_vol = port.rolling(36, min_periods=24).std().shift(1) * np.sqrt(12)
+        rt = (port * 0.10 / trail_vol).dropna()
+        trailing = {
+            "start": f"{rt.index[0]:%Y-%m}",
+            "sharpe": float(rt.mean() / rt.std() * np.sqrt(12)),
+            "vol": float(rt.std() * np.sqrt(12)),
+            "max_dd": float(
+                ((1 + rt).cumprod() / (1 + rt).cumprod().cummax() - 1).min()
+            ),
+        }
         turn = (wt * scale).diff().abs().sum(axis=1).loc[r.index].mean() * 12
         yrs = len(r) / 12
         mu, vol = r.mean() * 12, r.std() * np.sqrt(12)
@@ -134,11 +152,14 @@ def evaluate(
             "years": round(yrs, 1),
             "mean": mu,
             "sharpe": sr,
-            "se": float(np.sqrt((1 + sr**2 / 2) / yrs)),
+            # Lo (2002) IID standard error for a Sharpe ratio annualized from monthly
+            # returns: sqrt((1 + S^2/24) / years), not the annual-data 1 + S^2/2.
+            "se": float(np.sqrt((1 + sr**2 / 24) / yrs)),
             "sharpe_after_cost": rc.mean() * 12 / (rc.std() * np.sqrt(12)),
             "turnover": turn,
             "max_dd": float(((1 + r).cumprod() / (1 + r).cumprod().cummax() - 1).min()),
             "years_ret": {int(k): float(v) for k, v in yr.items()},
+            "trailing_scaled": trailing,
         }
         if bench is not None:
             j = pd.concat([r, bench], axis=1).dropna()
@@ -167,6 +188,11 @@ def report(title: str, res: dict, years: list[int]) -> None:
             f"after-cost {v['sharpe_after_cost']:5.2f} turnover {v['turnover']:.1f}x "
             f"maxDD {v['max_dd'] * 100:5.1f}%{extra} | {yrs}"
         )
+        t = v["trailing_scaled"]
+        print(
+            f"  {'':22s} trailing-36m scaled from {t['start']}: SR {t['sharpe']:5.2f} "
+            f"vol {t['vol'] * 100:4.1f}% maxDD {t['max_dd'] * 100:5.1f}%"
+        )
 
 
 def part_a(end: str) -> dict:
@@ -193,7 +219,7 @@ def part_a(end: str) -> dict:
         f"Part A: markets with a signal at {start[:7]}: {int(n_avail.loc[:start].iloc[-1])}; at end: {int(n_avail.iloc[-1])}"
     )
     report(
-        "Part A: 21 ETF proxies, excess of T-bills (gross)",
+        "Part A: 21 ETF proxies, returns over T-bills, after ETF expenses, before strategy costs",
         res,
         [2008, 2014, 2020, 2022, 2023],
     )

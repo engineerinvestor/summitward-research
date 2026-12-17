@@ -138,13 +138,80 @@ def ann_stats(r: pd.Series, cash: pd.Series, bench: pd.Series | None = None) -> 
         "excess": mu,
         "vol": vol,
         "sharpe": sr,
-        "sharpe_se": float(np.sqrt((1 + sr**2 / 2) / yrs)),
+        # Lo (2002) IID standard error for a Sharpe ratio annualized from monthly
+        # returns: sqrt((1 + S^2/24) / years), not the annual-data 1 + S^2/2.
+        "sharpe_se": float(np.sqrt((1 + sr**2 / 24) / yrs)),
         "max_dd": float((w / w.cummax() - 1).min()),
     }
     if bench is not None:
         out["corr"] = float(np.corrcoef(r, bench)[0, 1])
         out["te"] = float((r - bench).std() * np.sqrt(12))
     return out
+
+
+def boot_du(
+    alt: pd.Series,
+    b: pd.Series,
+    cash: pd.Series,
+    g: float = 5.0,
+    lam: float = 5.0,
+    block: int = 12,
+    reps: int = 5000,
+    seed: int = 20261217,
+) -> dict:
+    """Circular block bootstrap of U(alt) - U(b), resampling months in blocks."""
+    a_, b_, c_ = alt.to_numpy(), b.to_numpy(), cash.to_numpy()
+    n = len(a_)
+
+    def du(ix):
+        pa, pb, pc = a_[ix], b_[ix], c_[ix]
+        ea, eb = pa - pc, pb - pc
+        ua = (
+            ea.mean() * 12
+            - g / 2 * ea.var(ddof=1) * 12
+            - lam / 2 * (pa - pb).var(ddof=1) * 12
+        )
+        ub = eb.mean() * 12 - g / 2 * eb.var(ddof=1) * 12
+        return ua - ub
+
+    rng = np.random.default_rng(seed)
+    nb = -(-n // block)
+    draws = np.empty(reps)
+    for k in range(reps):
+        starts = rng.integers(0, n, nb)
+        ix = (starts[:, None] + np.arange(block)[None, :]).ravel()[:n] % n
+        draws[k] = du(ix)
+    return {
+        "point": du(np.arange(n)),
+        "median": float(np.median(draws)),
+        "p05": float(np.quantile(draws, 0.05)),
+        "p95": float(np.quantile(draws, 0.95)),
+        "share_positive": float((draws > 0).mean()),
+        "gamma": g,
+        "lambda": lam,
+        "block_months": block,
+        "reps": reps,
+    }
+
+
+def drawdown_episodes(w: pd.Series, threshold: float = -0.07) -> list[tuple]:
+    """Peak-to-trough months of a wealth index whose drawdown passes threshold."""
+    eps, peak, trough, in_ep = [], w.index[0], None, False
+    run_max = w.cummax()
+    for t in w.index:
+        if w[t] >= run_max[t]:
+            if in_ep:
+                eps.append((peak, trough))
+                in_ep = False
+            peak = t
+        elif w[t] / run_max[t] - 1 < threshold:
+            if not in_ep:
+                in_ep, trough = True, t
+            if w[t] < w[trough]:
+                trough = t
+    if in_ep:
+        eps.append((peak, trough))
+    return eps
 
 
 def fmt(d: dict) -> str:
@@ -237,6 +304,52 @@ def main() -> None:
             f"  VBINX check: fund SR {v['fund']['sharpe']:.2f} corr {v['fund']['corr']:+.2f}; "
             f"stack CAGR {v['stack_costless']['cagr'] * 100:.2f}% carve {v['carve']['cagr'] * 100:.2f}% "
             f"60/40 {v['bench']['cagr'] * 100:.2f}%"
+        )
+
+    # Realized model objective: block bootstrap of U(alternative) - U(60/40) at
+    # the model example's penalties (gamma = lambda = 5), over each fund's window.
+    print("\nRealized utility change vs 60/40 (gamma = lambda = 5, 12-month blocks):")
+    out["boot_du"] = {}
+    for f in ("AQMIX", "ASFYX"):
+        d = m[[f, "G6040", "BIL"]].dropna()
+        d = d[d.index > px[f].first_valid_index() + pd.offsets.MonthEnd(0)]
+        A, B, c = d[f], d["G6040"], d["BIL"]
+        alts = {
+            "stack_costed": B + a.x * (A - c) - a.x * a.stack_cost / 12,
+            "carve": (1 - a.x) * B + a.x * A,
+        }
+        out["boot_du"][f] = {}
+        for k, alt in alts.items():
+            r = boot_du(alt, B, c)
+            out["boot_du"][f][k] = r
+            print(
+                f"  {f} {k:12s}: point {r['point'] * 100:+.2f}%, median "
+                f"{r['median'] * 100:+.2f}%, 5-95% {r['p05'] * 100:+.2f}% to "
+                f"{r['p95'] * 100:+.2f}%, share > 0 {r['share_positive'] * 100:.0f}%"
+            )
+
+    # Bad markets: 60/40 drawdowns worse than -7% (month-end data) since Feb 2010
+    g = m["G6040"].loc["2010-02":].dropna()
+    w = (1 + g).cumprod()
+    print(
+        "\n60/40 drawdown episodes worse than -7% (month-end), fund returns over each:"
+    )
+    out["episodes"] = []
+    for pk, tr in drawdown_episodes(w):
+        seg = m.loc[pk:tr].iloc[1:]
+        row = {"peak": f"{pk:%Y-%m}", "trough": f"{tr:%Y-%m}"}
+        for col in ("G6040", "AQMIX", "ASFYX", "DBMF"):
+            sr = seg[col]
+            row[col] = float((1 + sr).prod() - 1) if sr.notna().all() else None
+        out["episodes"].append(row)
+        print(
+            f"  {row['peak']} to {row['trough']}: "
+            + " ".join(
+                f"{col} {row[col] * 100:+.1f}%"
+                if row[col] is not None
+                else f"{col} n/a"
+                for col in ("G6040", "AQMIX", "ASFYX", "DBMF")
+            )
         )
 
     # The issuer's forward Sharpe ratio of 0.30 applies to stocks and bonds

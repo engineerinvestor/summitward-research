@@ -102,6 +102,34 @@ def optimal_stack(i: Inputs, mu_a: float) -> float:
     return max(0.0, x)
 
 
+def optimal_carve(i: Inputs, mu_a: float) -> float:
+    """Carve-out size that maximizes du_carve, clipped to [0, 1]."""
+    g, lam = i.gamma, i.lam
+    x = (mu_a - i.mu_b + g * (i.vol_b**2 - i.rho * i.vol_b * i.vol_a)) / (
+        (g + lam) * swap_var(i)
+    )
+    return min(1.0, max(0.0, x))
+
+
+def best_sizes(i: Inputs, mu_a: float, stack_extra: float = 0.0) -> dict:
+    """Stack and carve-out each at its own best size, and their utility changes."""
+    xs = optimal_stack(i, mu_a - stack_extra)
+    xc = optimal_carve(i, mu_a)
+    du_s = du_stack(Inputs(**{**asdict(i), "x": xs}), mu_a - stack_extra)
+    du_c = du_carve(Inputs(**{**asdict(i), "x": xc}), mu_a)
+    return {"x_stack": xs, "x_carve": xc, "du_stack": du_s, "du_carve": du_c}
+
+
+def break_cost_at_best(i: Inputs, mu_a: float) -> float:
+    """Stacking cost at which the two best-sized implementations tie (m = 1).
+
+    At m = 1 the carve-out numerator equals the stack's before cost, N, and the
+    stack wins while N - c > N * sigma_A / sqrt(V), i.e. c < N (1 - sigma_A / sqrt(V)).
+    """
+    n = mu_a - i.gamma * i.rho * i.vol_b * i.vol_a
+    return n * (1 - i.vol_a / math.sqrt(swap_var(i)))
+
+
 def stack_minus_carve(i: Inputs, stack_extra: float = 0.0) -> float:
     """Utility of stack minus carve-out (independent of mu_a).
 
@@ -148,8 +176,15 @@ def portfolio(i: Inputs, mu_a: float) -> dict:
 
 
 def sharpe_se(s: float, years: float) -> float:
-    """Lo (2002) IID standard error of an annual Sharpe ratio."""
-    return math.sqrt((1 + s**2 / 2) / years)
+    """Lo (2002) IID standard error of an annualized Sharpe ratio s estimated
+    from monthly returns over `years` years.
+
+    Lo's per-period formula is sqrt((1 + s_m^2 / 2) / n) for n observations of
+    a per-period Sharpe ratio s_m. With s_m = s / sqrt(12) and n = 12 * years,
+    scaling by sqrt(12) gives sqrt((1 + s^2 / 24) / years). The annual-data
+    version, sqrt((1 + s^2 / 2) / years), overstates the error for monthly data.
+    """
+    return math.sqrt((1 + s**2 / 24) / years)
 
 
 def years_to_separate(
@@ -159,7 +194,7 @@ def years_to_separate(
 
     z_power 0 gives even odds (50% power); 0.8416 gives 80% power.
     """
-    return (z + z_power) ** 2 * (1 + s_hi**2 / 2) / (s_hi - s_lo) ** 2
+    return (z + z_power) ** 2 * (1 + s_hi**2 / 24) / (s_hi - s_lo) ** 2
 
 
 # Calculator presets. mu_a is the trend return over cash after a standalone
@@ -346,6 +381,52 @@ def main() -> None:
         out["x_star"].append({"s_a": s_a, "x_star": xs})
         print(f"  S_A {s_a:.2f}: x* {xs * 100:.0f}%")
 
+    print("\nBest stack size by trend Sharpe and correlation, 0.25% stacking cost:")
+    out["x_star_scenarios"] = []
+    for s_a in (0.0, 0.10, 0.20, 0.30, 0.50):
+        row = {"s_a": s_a}
+        for rho in (0.0, -0.2):
+            i = Inputs(rho=rho)
+            row[f"rho_{rho:+.1f}"] = optimal_stack(i, s_a * i.vol_a - 0.0025)
+        out["x_star_scenarios"].append(row)
+        print(
+            f"  S_A {s_a:.2f}: rho 0 {row['rho_+0.0'] * 100:4.1f}%  "
+            f"rho -0.2 {row['rho_-0.2'] * 100:4.1f}%"
+        )
+
+    print("\nStack hurdle by stacking cost (baseline, x 20%):")
+    out["cost_hurdle"] = []
+    for c in (0.0, 0.0025, 0.005, 0.01):
+        h = hurdle_stack(base) + c / base.vol_a
+        out["cost_hurdle"].append({"cost": c, "hurdle_stack": h})
+        print(f"  cost {c * 100:.2f}%: stack needs {h:.3f}")
+
+    print("\nEach implementation at its own best size (baseline otherwise):")
+    out["best_sizes"] = []
+    for s_a, c in (
+        (0.25, 0.0),
+        (0.25, 0.0025),
+        (0.25, 0.005),
+        (0.25, 0.01),
+        (0.50, 0.0),
+    ):
+        r = best_sizes(base, s_a * base.vol_a, c)
+        r.update(s_a=s_a, cost=c)
+        r["winner"] = "stack" if r["du_stack"] >= r["du_carve"] else "carve"
+        out["best_sizes"].append(r)
+        print(
+            f"  S_A {s_a:.2f} cost {c * 100:.2f}%: stack {r['x_stack'] * 100:4.1f}% "
+            f"({pct(r['du_stack'])}), carve-out {r['x_carve'] * 100:4.1f}% "
+            f"({pct(r['du_carve'])}) -> {r['winner']}"
+        )
+    bc = break_cost_at_best(base, 0.025)
+    out["break_cost_at_best_s_a_0_25"] = bc
+    out["break_cost_share_of_mu"] = bc / 0.025
+    print(
+        f"  tie at a stacking cost of {bc * 100:.2f}% for S_A 0.25 "
+        f"({bc / 0.025 * 100:.0f}% of the trend's expected return)"
+    )
+
     s_6040 = json.loads((HERE / "live_funds.json").read_text())["issuer_6040"][
         "sharpe_6040"
     ]
@@ -365,7 +446,9 @@ def main() -> None:
         f"{optimal_stack(issuer, 0.0275) * 100:.1f}%)"
     )
 
-    print("\nSharpe-ratio sampling error (Lo 2002, IID), true Sharpe 0.50:")
+    print(
+        "\nSharpe-ratio sampling error (Lo 2002, IID monthly data), true Sharpe 0.50:"
+    )
     out["sharpe_se"] = []
     for yrs in (5, 10, 17, 20, 50, 100):
         se = sharpe_se(0.5, yrs)

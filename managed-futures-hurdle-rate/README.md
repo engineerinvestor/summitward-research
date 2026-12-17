@@ -38,11 +38,21 @@ and two results the guide relies on:
     dU_stack - dU_carve = x (1 - m) mu_B - x c
                           + ((gamma + lambda)/2) x^2 sigma_B (sigma_B - 2 rho sigma_A)
     x*_stack = (S_A / S_B - rho) / ((1 + q) k)
+    x*_carve = (mu_A - mu_B + gamma (sigma_B^2 - rho sigma_B sigma_A))
+               / ((gamma + lambda) (sigma_B^2 + sigma_A^2 - 2 rho sigma_B sigma_A))
 
 c is a yearly stacking cost per sleeve dollar, which also adds c / sigma_A to
-the stack hurdle. The gap does not depend on mu_A. At m = 1 and c = 0,
-stacking beats carving out whenever rho < sigma_B / (2 sigma_A), whatever
-trend earns; `rho_break()` solves the general case.
+the stack hurdle. At a fixed sleeve size the gap does not depend on mu_A. At
+m = 1 and c = 0, stacking beats carving out whenever rho < sigma_B / (2
+sigma_A), whatever trend earns; `rho_break()` solves the general case.
+
+Sized at their own best amounts, the comparison does depend on mu_A and c.
+At m = 1 the two optimal sizes share a numerator N = mu_A - gamma rho sigma_B
+sigma_A before cost, and the best stack beats the best carve-out while
+c < N (1 - sigma_A / sqrt(V)), V = sigma_B^2 + sigma_A^2 - 2 rho sigma_B
+sigma_A. At rho 0 and equal vols that is c < 0.29 mu_A (`break_cost_at_best()`).
+x*_stack is quoted after the stacking cost, x*_stack = (mu_A - c - gamma rho
+sigma_B sigma_A) / ((gamma + lambda) sigma_A^2).
 
 | Figure (S_B 0.50, equal 10% vols, rho 0, x 20%, q 1, m 1) | Value |
 |---|---|
@@ -63,10 +73,24 @@ trend earns; `rho_break()` solves the general case.
 | x* at S_A 0.25, rho 0 | 25% |
 | q 0 / q 4 hurdles | 0.05 / 0.10; 0.25 / 0.50 |
 | x* at S_A 0.10 / 0.30 / 0.50 | 10% / 30% / 50% |
+| Stack hurdle at a stacking cost of 0 / 0.25% / 0.50% / 1.00% | 0.10 / 0.125 / 0.15 / 0.20 |
+| Best sizes at S_A 0.25: stack (cost 0 / 0.25% / 0.50% / 1.00%) | 25% / 22.5% / 20% / 15% |
+| Utility change at those sizes, stack | +0.31% / +0.25% / +0.20% / +0.11% a year |
+| Best carve-out at S_A 0.25; utility change | 12.5%; +0.16% a year |
+| Stacking cost at which the best-sized pair ties, S_A 0.25 | 0.73% (29% of mu_A) |
+| Best sizes at S_A 0.50, no cost: stack / carve-out | 50% (+1.25%) / 25% (+0.62%) |
+| Best stack after a 0.25% cost, S_A 0 / 0.10 / 0.20 / 0.30 / 0.50, rho 0 | 0% / 7.5% / 17.5% / 27.5% / 47.5% |
+| Same at rho -0.2 | 7.5% / 17.5% / 27.5% / 37.5% / 57.5% |
 | Issuer forward (stocks, bonds, trend each 0.30; 60/40 Sharpe 0.33): stack hurdle, x* | 0.066, 45.5% (41.7% with a 0.25% stacking cost) |
-| Lo (2002) 95% band, true Sharpe 0.50, 10 / 17 / 50 years | -0.16 to 1.16 / 0.00 to 1.00 / 0.21 to 0.79 |
-| Years for a true 0.30 to test above 0.10 at the 5% level: even odds / 80% odds | 100 / 205 |
-| Years for a true 0.10 to test above zero: even odds / 80% odds | 386 / 789 |
+| Lo (2002) 95% band, true Sharpe 0.50, 10 / 17 / 50 years | -0.12 to 1.12 / 0.02 to 0.98 / 0.22 to 0.78 |
+| Years for a true 0.30 to test above 0.10 at the 5% level (two-sided): even odds / 80% odds | 96 / 197 |
+| Years for a true 0.10 to test above zero: even odds / 80% odds | 384 / 785 |
+
+**Sharpe standard errors.** Every script uses Lo's (2002) IID standard error
+for a Sharpe ratio annualized from monthly returns, sqrt((1 + S^2/24) / T)
+with T in years. Versions before December 17, 2026 used the annual-data
+formula sqrt((1 + S^2/2) / T), which overstated every standard error (for
+example 0.28 instead of 0.21 for TSMOM's 1985-2009 Sharpe ratio of 1.41).
 
 The issuer's forward Sharpe ratio of 0.30 applies to U.S. stocks and U.S.
 bonds separately. `live_funds.py` combines two 0.30 assets at VT and BND
@@ -88,13 +112,13 @@ is R_B + 0.2 (R_A - cash) minus 0.25% a year on the sleeve; the carve-out is
 
 | Fund | Window | Return over cash | Vol | Sharpe (SE) | Corr. with 60/40 |
 |---|---|---|---|---|---|
-| AQMIX | Feb 2010-Nov 2026 | 3.37% | 9.9% | 0.34 (0.25) | -0.23 |
+| AQMIX | Feb 2010-Nov 2026 | 3.37% | 9.9% | 0.34 (0.24) | -0.23 |
 | AQMIX | Feb 2010-Dec 2021 | 0.60% | 9.0% | 0.07 (0.29) | -0.03 |
-| AQMIX | Jan 2022-Nov 2026 | 10.09% | 11.7% | 0.86 (0.53) | -0.53 |
+| AQMIX | Jan 2022-Nov 2026 | 10.09% | 11.7% | 0.86 (0.46) | -0.53 |
 | ASFYX | Sep 2010-Nov 2026 | 3.00% | 12.3% | 0.24 (0.25) | -0.02 |
-| ASFYX | Sep 2010-Dec 2021 | 3.69% | 11.0% | 0.33 (0.31) | +0.24 |
+| ASFYX | Sep 2010-Dec 2021 | 3.69% | 11.0% | 0.33 (0.30) | +0.24 |
 | ASFYX | Jan 2022-Nov 2026 | 1.41% | 14.9% | 0.09 (0.45) | -0.39 |
-| DBMF | Jun 2019-Nov 2026 | 6.68% | 11.2% | 0.60 (0.40) | -0.23 |
+| DBMF | Jun 2019-Nov 2026 | 6.68% | 11.2% | 0.60 (0.37) | -0.23 |
 
 | 20% sleeve | Compound return | Vol | Worst drawdown |
 |---|---|---|---|
@@ -107,6 +131,29 @@ is R_B + 0.2 (R_A - cash) minus 0.25% a year on the sleeve; the carve-out is
 
 t-statistics of the monthly return difference from the 60/40: AQMIX stack
 +1.29, carve-out -0.76; ASFYX stack +0.90, carve-out -0.84.
+
+**Realized utility.** `boot_du()` scores each 20% sleeve by the model's own
+objective, U = mean excess return - (gamma/2) var - (lambda/2) TE^2 with
+gamma = lambda = 5, against the 60/40 over the fund's window. Intervals come
+from a circular block bootstrap of 12-month blocks (5,000 draws, fixed seed).
+
+| Utility change vs 60/40, % a year | Point | 5% to 95% | Share above 0 |
+|---|---|---|---|
+| AQMIX stacked (after 0.25% cost) | +0.64 | -0.17 to +1.53 | 90% |
+| AQMIX carved out | +0.09 | -1.06 to +1.41 | 51% |
+| ASFYX stacked | +0.27 | -0.88 to +1.50 | 64% |
+| ASFYX carved out | -0.24 | -1.62 to +1.30 | 37% |
+
+**Bad markets.** Month-end 60/40 drawdowns worse than -7% since February
+2010, peak month to trough month, and each fund's return over the same months:
+
+| 60/40 peak to trough | 60/40 | AQMIX | ASFYX | DBMF |
+|---|---|---|---|---|
+| Apr 2011-Sep 2011 | -11.9% | -5.4% | -6.2% | n/a |
+| May 2015-Feb 2016 | -7.6% | +1.5% | +0.7% | n/a |
+| Jan 2018-Dec 2018 | -8.3% | -12.3% | -17.8% | n/a |
+| Dec 2019-Mar 2020 | -12.9% | +3.2% | +7.1% | +0.2% |
+| Dec 2021-Sep 2022 | -21.2% | +40.9% | +47.6% | +31.6% |
 
 RSST minus SPY, Oct 2023-Nov 2026: -1.01% a year, 10.7% volatility.
 
@@ -134,13 +181,15 @@ gross of fees. Excess returns, annualized.
 
 | Window | Mean | Vol | Sharpe (SE) | Minus 1% fee |
 |---|---|---|---|---|
-| 1985-2009 (paper sample) | 16.84% | 11.93% | 1.41 (0.28) | 1.33 |
+| 1985-2009 (paper sample) | 16.84% | 11.93% | 1.41 (0.21) | 1.33 |
+| 2010-May 2026 (after the sample) | 5.25% | 13.06% | 0.40 (0.25) | 0.33 |
 | Jun 2012-May 2026 (after publication) | 4.38% | 13.02% | 0.34 (0.27) | 0.26 |
-| 2010-2021 | 4.16% | 13.45% | 0.31 (0.30) | 0.23 |
-| 2022-May 2026 | 8.22% | 12.02% | 0.68 (0.53) | 0.60 |
+| 2010-2021 | 4.16% | 13.45% | 0.31 (0.29) | 0.23 |
+| 2022-May 2026 | 8.22% | 12.02% | 0.68 (0.48) | 0.60 |
 
-By asset class, 1985-2009 vs after publication: commodities 1.01 / 0.17,
-equity indexes 0.83 / 0.16, bonds 0.71 / 0.29, currencies 0.78 / 0.19.
+By asset class, 1985-2009 / 2010 on / after publication: commodities 1.01 /
+0.18 / 0.17, equity indexes 0.83 / 0.09 / 0.16, bonds 0.71 / 0.45 / 0.29,
+currencies 0.78 / 0.19 / 0.19.
 
 ## decompose.py: trend signal vs. volatility scaling
 
@@ -150,10 +199,16 @@ EFA EWJ EEM IWM, SHY IEF TLT BWX, GLD SLV USO UNG DBA DBB, FXE FXY FXB FXA FXC
 FXF), total returns from closes plus dividends, in excess of the 13-week bill
 (^IRX). Eighteen markets have a 12-month signal in February 2008, all 21 by
 the end. Volatility is an EWMA of daily returns with a 60-day center of mass.
-Every variant is scaled to 10% volatility; costs are 5 bp per unit of
-turnover.
+Every variant is scaled to 10% volatility over the full sample; costs are
+5 bp per unit of turnover. All figures are returns over T-bills: they include
+the ETFs' own expense ratios, ignore the cost of borrowing ETFs for short
+positions, and exclude any strategy fee. Full-sample scaling uses hindsight
+for return levels and drawdowns but leaves the Sharpe ratio unchanged; each
+variant is also run scaled by its trailing 36-month volatility, from
+February 2010 (the "Trailing" columns). `evaluate()` stops if any held
+position has a missing return.
 
-| Feb 2008-Nov 2026, gross | Sharpe | After cost | Corr. 60/40 | 2008 | 2022 |
+| Feb 2008-Nov 2026, over T-bills | Sharpe | After cost | Corr. 60/40 | 2008 | 2022 |
 |---|---|---|---|---|---|
 | Long all, equal | 0.07 | 0.07 | +0.86 | -21.5% | -8.8% |
 | Long all, vol-scaled | -0.01 | -0.02 | +0.78 | -11.3% | -18.2% |
@@ -161,13 +216,23 @@ turnover.
 | 12-month sign, vol-scaled | 0.32 | 0.28 | -0.20 | +14.8% | +19.5% |
 | 1/3/12-month, vol-scaled | 0.29 | 0.16 | -0.30 | +20.8% | +15.8% |
 
+| Trailing-scaled, Feb 2010-Nov 2026 | Sharpe | Worst drawdown |
+|---|---|---|
+| Long all, equal | 0.07 | -33.6% |
+| Long all, vol-scaled | 0.00 | -33.5% |
+| 12-month sign, equal | 0.26 | -21.5% |
+| 12-month sign, vol-scaled | 0.38 | -16.7% |
+| 1/3/12-month, vol-scaled | 0.24 | -22.4% |
+
 Sharpe standard errors are about 0.23. Difference t-statistics: sign trend vs
 long all 0.33; vol-scaled trend vs vol-scaled long 1.00; vol-scaled vs sign
 trend 1.29. Correlations from July 2008, when the benchmark begins.
 
 Part B applies the same rules to AQR's Century of Factor Premia asset-class
 Market series (equity indices, fixed income, commodities), with a 12-month
-rolling volatility, January 1928 to February 2026, gross:
+rolling volatility, January 1928 to February 2026, over cash and before
+costs. AQR's Market series are excess returns, so the drawdowns are of
+returns over cash:
 
 | Variant | Sharpe | Worst drawdown | 1974 | 2008 |
 |---|---|---|---|---|
@@ -177,7 +242,9 @@ rolling volatility, January 1928 to February 2026, gross:
 | 12-month sign, vol-scaled | 1.02 | -22.6% | +36.4% | +15.4% |
 
 t-statistics: sign trend vs long all 0.32; vol-scaled trend vs vol-scaled
-long 1.79.
+long 1.79. Scaled by trailing 36-month volatility from 1930, the worst
+drawdowns are -46.3% (long all, equal) and -41.2% (12-month sign, equal);
+Sharpe ratios 0.74 and 0.78.
 
 `hurdle.py` passes the Part A rows through the stack hurdle: long all (0.07,
 +0.86) needs 0.53 and fails; sign trend (0.18, -0.24) needs -0.02 and passes.

@@ -62,7 +62,9 @@ def stats(r: pd.Series, fee: float = 0.0) -> dict:
         "mean": mu,
         "vol": vol,
         "sharpe": sr,
-        "se": float(np.sqrt((1 + sr**2 / 2) / yrs)),
+        # Lo (2002) IID standard error for a Sharpe ratio annualized from monthly
+        # returns: sqrt((1 + S^2/24) / years), not the annual-data 1 + S^2/2.
+        "se": float(np.sqrt((1 + sr**2 / 24) / yrs)),
     }
 
 
