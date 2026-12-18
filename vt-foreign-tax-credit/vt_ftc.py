@@ -105,6 +105,9 @@ VT_HISTORY = [
     (2017, 11_763_000, 0.520),
     (2018, 18_504_000, 0.551),
 ]
+# FY2021 annual report (accession 0001104659-21-154154) designates this much,
+# at a 59.1% U.S. weight (net assets); kept out of VT_HISTORY until reconciled.
+VT_FY2021_REPORTED = 32_300_000
 
 
 # ---------------------------------------------------------------- model
@@ -189,6 +192,19 @@ def main() -> None:
     no_credit = annual_edge(w, y, f, 0.0, 0.0, *EXPENSE.values())
     print(f"  No usable credit and no tax on the gross-up: {no_credit['total'] * 1e4:.2f} bp")
 
+    # Share of the credit used this year (Form 1116 limit, small federal tax).
+    # Unused credit carries back one year and forward ten, so these understate
+    # its eventual value. Below about 20% use the gross-up tax exceeds the
+    # credit used, but a taxpayer that limited usually owes little tax on the
+    # gross-up either; the fee gap is the floor in that case.
+    print("\nShare of the credit used this year, 20% tax on the gross-up (bp):")
+    usage = {}
+    for u in (1.0, 0.75, 0.5):
+        usage[u] = annual_edge(w, y, f, u, tg, *EXPENSE.values())["total"] * 1e4
+        print(f"  {u:4.0%} used: {usage[u]:5.2f}")
+    print(f"  no credit and no gross-up tax (fees only): {no_credit['total'] * 1e4:.2f}")
+    out["credit_use_bp"] = {str(k): v for k, v in usage.items()}
+
     # Dollar figures at sizes the guide quotes.
     print("\nDollars a year:")
     for size in (100_000, 500_000, 1_000_000):
@@ -240,9 +256,13 @@ def main() -> None:
         print(f"\nU.S. weight {VT_US_WEIGHT:.2%} -> {target:.1%}: U.S. growth must be "
               f"{r:.3f} x non-U.S. growth ({1 - r:.0%} behind)")
         out[f"relative_growth_to_{target}"] = r
-    print(f"VT last designated foreign taxes in FY{last_yes[0]} "
+    print(f"VT last designated foreign taxes without conflict in FY{last_yes[0]} "
           f"(${last_yes[1]:,}) at a {last_yes[2]:.1%} U.S. weight")
+    print(f"FY2021 unresolved: annual report designates ${VT_FY2021_REPORTED:,}, "
+          "but Vanguard's tax-year 2021 credit table does not list VT")
     out["vt_history"] = VT_HISTORY
+    out["vt_fy2021_unresolved"] = {"annual_report_designation": VT_FY2021_REPORTED,
+                                   "in_vanguard_ty2021_table": False}
 
     # Cases pinned by vt-switch-math.test.ts.
     ex = annual_edge(0.376, 0.025, 0.0711, 1, 0.2, 0.0006, 0.0003, 0.0005)

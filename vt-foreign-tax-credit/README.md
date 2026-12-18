@@ -55,6 +55,8 @@ pins on the site, so the guide's calculator and this script agree.
 | Fee gap, VT 0.06% vs. the pair at VT's weights | $23 (2.3 bp) |
 | Total edge | $80 (8.0 bp) |
 | Range, foreign tax 5.94% to 8.52% and gross-up tax 0% to 40% | 5.9 to 10.9 bp |
+| Total edge with 75% / 50% of the credit used this year | 6.2 / 4.4 bp |
+| No credit used and no tax on the gross-up (fees only) | 2.3 bp |
 | U.S. growth relative to non-U.S. for VT to reach 52.4% U.S. | 0.648 |
 | Same, to reach 50% U.S. | 0.589 |
 
@@ -72,6 +74,16 @@ and 2.26 bp of fees:
 
 The largest gain that pays back within ten years when taxed at the end is
 12% of value at a 15% gains rate, 10% at 18.8% (with NIIT) and 8% at 23.8%.
+
+The total edge assumes the whole credit is used each year. When the Form 1116
+limit binds or federal tax is small, less of it is used that year; unused
+credit carries back one year and forward ten, so the partial-use rows
+understate its eventual value. The range is a sensitivity over the inputs
+shown, not a confidence interval.
+
+VT's history: designations for fiscal 2008 to 2018, none for 2019, 2020 and
+2022 to 2025. Fiscal 2021 is printed separately as unresolved (the annual
+report designates $32.3 million; Vanguard's tax-year 2021 table omits VT).
 
 ## Data and sources (read December 2026)
 
