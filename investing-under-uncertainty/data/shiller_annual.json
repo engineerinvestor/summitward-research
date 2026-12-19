@@ -1,0 +1,490 @@
+{
+ "_metadata": {
+  "source": "Robert J. Shiller, long-run US stock market data (ie_data.xls, 'Data' sheet), the series behind Irrational Exuberance",
+  "landing_page": "https://shillerdata.com/",
+  "extracted": "2026-08-08",
+  "observation_month": "January of each year"
+ },
+ "data": [
+  {
+   "year": 1947,
+   "price": 15.21,
+   "dividend": 0.713333,
+   "earnings": 1.13
+  },
+  {
+   "year": 1948,
+   "price": 14.83,
+   "dividend": 0.843333,
+   "earnings": 1.64333
+  },
+  {
+   "year": 1949,
+   "price": 15.36,
+   "dividend": 0.946667,
+   "earnings": 2.32
+  },
+  {
+   "year": 1950,
+   "price": 16.88,
+   "dividend": 1.15,
+   "earnings": 2.33667
+  },
+  {
+   "year": 1951,
+   "price": 21.21,
+   "dividend": 1.48667,
+   "earnings": 2.83667
+  },
+  {
+   "year": 1952,
+   "price": 24.19,
+   "dividend": 1.41333,
+   "earnings": 2.42667
+  },
+  {
+   "year": 1953,
+   "price": 26.18,
+   "dividend": 1.41,
+   "earnings": 2.41
+  },
+  {
+   "year": 1954,
+   "price": 25.46,
+   "dividend": 1.45667,
+   "earnings": 2.52333
+  },
+  {
+   "year": 1955,
+   "price": 35.6,
+   "dividend": 1.54667,
+   "earnings": 2.83333
+  },
+  {
+   "year": 1956,
+   "price": 44.15,
+   "dividend": 1.67,
+   "earnings": 3.64333
+  },
+  {
+   "year": 1957,
+   "price": 45.43,
+   "dividend": 1.73667,
+   "earnings": 3.40667
+  },
+  {
+   "year": 1958,
+   "price": 41.12,
+   "dividend": 1.78333,
+   "earnings": 3.29333
+  },
+  {
+   "year": 1959,
+   "price": 55.62,
+   "dividend": 1.75667,
+   "earnings": 2.96333
+  },
+  {
+   "year": 1960,
+   "price": 58.03,
+   "dividend": 1.86667,
+   "earnings": 3.39
+  },
+  {
+   "year": 1961,
+   "price": 59.72,
+   "dividend": 1.94667,
+   "earnings": 3.21
+  },
+  {
+   "year": 1962,
+   "price": 69.07,
+   "dividend": 2.02667,
+   "earnings": 3.25
+  },
+  {
+   "year": 1963,
+   "price": 65.06,
+   "dividend": 2.13667,
+   "earnings": 3.68333
+  },
+  {
+   "year": 1964,
+   "price": 76.45,
+   "dividend": 2.29667,
+   "earnings": 4.07333
+  },
+  {
+   "year": 1965,
+   "price": 86.12,
+   "dividend": 2.51667,
+   "earnings": 4.59333
+  },
+  {
+   "year": 1966,
+   "price": 93.32,
+   "dividend": 2.74,
+   "earnings": 5.24
+  },
+  {
+   "year": 1967,
+   "price": 84.45,
+   "dividend": 2.88,
+   "earnings": 5.51667
+  },
+  {
+   "year": 1968,
+   "price": 95.04,
+   "dividend": 2.93,
+   "earnings": 5.36667
+  },
+  {
+   "year": 1969,
+   "price": 102.0,
+   "dividend": 3.08,
+   "earnings": 5.78
+  },
+  {
+   "year": 1970,
+   "price": 90.31,
+   "dividend": 3.16333,
+   "earnings": 5.73
+  },
+  {
+   "year": 1971,
+   "price": 93.49,
+   "dividend": 3.13,
+   "earnings": 5.16
+  },
+  {
+   "year": 1972,
+   "price": 103.3,
+   "dividend": 3.07,
+   "earnings": 5.73667
+  },
+  {
+   "year": 1973,
+   "price": 118.4,
+   "dividend": 3.15667,
+   "earnings": 6.54667
+  },
+  {
+   "year": 1974,
+   "price": 96.11,
+   "dividend": 3.4,
+   "earnings": 8.22667
+  },
+  {
+   "year": 1975,
+   "price": 72.56,
+   "dividend": 3.62333,
+   "earnings": 8.74333
+  },
+  {
+   "year": 1976,
+   "price": 96.86,
+   "dividend": 3.68333,
+   "earnings": 8.19333
+  },
+  {
+   "year": 1977,
+   "price": 103.8,
+   "dividend": 4.09667,
+   "earnings": 9.96667
+  },
+  {
+   "year": 1978,
+   "price": 90.25,
+   "dividend": 4.71333,
+   "earnings": 10.9
+  },
+  {
+   "year": 1979,
+   "price": 99.71,
+   "dividend": 5.11333,
+   "earnings": 12.6533
+  },
+  {
+   "year": 1980,
+   "price": 110.9,
+   "dividend": 5.7,
+   "earnings": 15.0033
+  },
+  {
+   "year": 1981,
+   "price": 133.0,
+   "dividend": 6.2,
+   "earnings": 14.74
+  },
+  {
+   "year": 1982,
+   "price": 117.3,
+   "dividend": 6.66,
+   "earnings": 15.1767
+  },
+  {
+   "year": 1983,
+   "price": 144.3,
+   "dividend": 6.88333,
+   "earnings": 12.5667
+  },
+  {
+   "year": 1984,
+   "price": 166.4,
+   "dividend": 7.12,
+   "earnings": 14.44
+  },
+  {
+   "year": 1985,
+   "price": 171.6,
+   "dividend": 7.57333,
+   "earnings": 16.5567
+  },
+  {
+   "year": 1986,
+   "price": 208.2,
+   "dividend": 7.94,
+   "earnings": 14.58
+  },
+  {
+   "year": 1987,
+   "price": 264.5,
+   "dividend": 8.3,
+   "earnings": 14.6867
+  },
+  {
+   "year": 1988,
+   "price": 250.5,
+   "dividend": 8.85667,
+   "earnings": 17.8633
+  },
+  {
+   "year": 1989,
+   "price": 285.4,
+   "dividend": 9.81333,
+   "earnings": 24.16
+  },
+  {
+   "year": 1990,
+   "price": 339.97,
+   "dividend": 11.14,
+   "earnings": 22.49
+  },
+  {
+   "year": 1991,
+   "price": 325.49,
+   "dividend": 12.1067,
+   "earnings": 21.1833
+  },
+  {
+   "year": 1992,
+   "price": 416.08,
+   "dividend": 12.24,
+   "earnings": 16.0467
+  },
+  {
+   "year": 1993,
+   "price": 435.23,
+   "dividend": 12.4133,
+   "earnings": 19.34
+  },
+  {
+   "year": 1994,
+   "price": 472.99,
+   "dividend": 12.6233,
+   "earnings": 22.1567
+  },
+  {
+   "year": 1995,
+   "price": 465.25,
+   "dividend": 13.18,
+   "earnings": 31.25
+  },
+  {
+   "year": 1996,
+   "price": 614.42,
+   "dividend": 13.8933,
+   "earnings": 33.9867
+  },
+  {
+   "year": 1997,
+   "price": 766.22,
+   "dividend": 14.9533,
+   "earnings": 39.2333
+  },
+  {
+   "year": 1998,
+   "price": 963.36,
+   "dividend": 15.55,
+   "earnings": 39.66
+  },
+  {
+   "year": 1999,
+   "price": 1248.77,
+   "dividend": 16.283333,
+   "earnings": 37.933333
+  },
+  {
+   "year": 2000,
+   "price": 1425.59,
+   "dividend": 16.713333,
+   "earnings": 49.096667
+  },
+  {
+   "year": 2001,
+   "price": 1335.63,
+   "dividend": 16.17,
+   "earnings": 48.48
+  },
+  {
+   "year": 2002,
+   "price": 1140.21,
+   "dividend": 15.736667,
+   "earnings": 24.693333
+  },
+  {
+   "year": 2003,
+   "price": 895.84,
+   "dividend": 16.12,
+   "earnings": 28.5
+  },
+  {
+   "year": 2004,
+   "price": 1132.52,
+   "dividend": 17.6,
+   "earnings": 49.826667
+  },
+  {
+   "year": 2005,
+   "price": 1181.41,
+   "dividend": 19.703333,
+   "earnings": 59.106667
+  },
+  {
+   "year": 2006,
+   "price": 1278.73,
+   "dividend": 22.406667,
+   "earnings": 70.776667
+  },
+  {
+   "year": 2007,
+   "price": 1424.16,
+   "dividend": 25.083333,
+   "earnings": 82.056667
+  },
+  {
+   "year": 2008,
+   "price": 1378.76,
+   "dividend": 27.92,
+   "earnings": 64.25
+  },
+  {
+   "year": 2009,
+   "price": 865.58,
+   "dividend": 28.013333,
+   "earnings": 12.206667
+  },
+  {
+   "year": 2010,
+   "price": 1123.58,
+   "dividend": 22.24,
+   "earnings": 54.29
+  },
+  {
+   "year": 2011,
+   "price": 1282.62,
+   "dividend": 22.963333,
+   "earnings": 78.67
+  },
+  {
+   "year": 2012,
+   "price": 1300.58,
+   "dividend": 26.736667,
+   "earnings": 87.48
+  },
+  {
+   "year": 2013,
+   "price": 1480.4,
+   "dividend": 31.536667,
+   "earnings": 86.906667
+  },
+  {
+   "year": 2014,
+   "price": 1822.36,
+   "dividend": 35.403333,
+   "earnings": 100.416667
+  },
+  {
+   "year": 2015,
+   "price": 2028.18,
+   "dividend": 39.896667,
+   "earnings": 101.29
+  },
+  {
+   "year": 2016,
+   "price": 1918.6,
+   "dividend": 43.553333,
+   "earnings": 86.5
+  },
+  {
+   "year": 2017,
+   "price": 2275.12,
+   "dividend": 45.926667,
+   "earnings": 96.463333
+  },
+  {
+   "year": 2018,
+   "price": 2789.8,
+   "dividend": 49.286667,
+   "earnings": 111.733333
+  },
+  {
+   "year": 2019,
+   "price": 2607.39,
+   "dividend": 54.146667,
+   "earnings": 133.056667
+  },
+  {
+   "year": 2020,
+   "price": 3278.2029,
+   "dividend": 58.686868,
+   "earnings": 131.756667
+  },
+  {
+   "year": 2021,
+   "price": 3793.7484,
+   "dividend": 58.063693,
+   "earnings": 105.486667
+  },
+  {
+   "year": 2022,
+   "price": 4573.8155,
+   "dividend": 60.921403,
+   "earnings": 197.883333
+  },
+  {
+   "year": 2023,
+   "price": 3960.6565,
+   "dividend": 67.35,
+   "earnings": 173.556667
+  },
+  {
+   "year": 2024,
+   "price": 4815.6139,
+   "dividend": 70.477403,
+   "earnings": 192.083333
+  },
+  {
+   "year": 2025,
+   "price": 5979.5155,
+   "dividend": 75.269937,
+   "earnings": 212.343333
+  },
+  {
+   "year": 2026,
+   "price": 6929.122,
+   "dividend": 79.801767,
+   "earnings": 247.663667
+  }
+ ]
+}

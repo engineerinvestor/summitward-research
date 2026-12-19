@@ -1,0 +1,654 @@
+{
+ "meta": {
+  "first": 1948,
+  "last": 2025,
+  "taxGain": 0.15,
+  "taxInterest": 0.24,
+  "sources": [
+   "Kenneth R. French Data Library, monthly US market and one-month bill",
+   "BEA real GDP",
+   "NBER business cycle dates",
+   "Aswath Damodaran, annual returns",
+   "Robert Shiller, S&P Composite dividends and earnings"
+  ]
+ },
+ "foresight": {
+  "rows": [
+   {
+    "id": "bills",
+    "pre": 3.94,
+    "after": 2.98,
+    "shareInStocks": 0.0,
+    "switches": 0
+   },
+   {
+    "id": "slowHalf",
+    "pre": 9.41,
+    "after": 7.93,
+    "shareInStocks": 0.5,
+    "switches": 35
+   },
+   {
+    "id": "hold",
+    "pre": 11.58,
+    "after": 10.86,
+    "shareInStocks": 1.0,
+    "switches": 0
+   },
+   {
+    "id": "recessions",
+    "pre": 11.91,
+    "after": 10.41,
+    "shareInStocks": 0.868,
+    "switches": 24
+   },
+   {
+    "id": "recessionsEarly",
+    "pre": 14.23,
+    "after": 12.63,
+    "shareInStocks": 0.917,
+    "switches": 22
+   },
+   {
+    "id": "slowQuarter",
+    "pre": 12.49,
+    "after": 10.81,
+    "shareInStocks": 0.744,
+    "switches": 26
+   },
+   {
+    "id": "market",
+    "pre": 16.33,
+    "after": 14.09,
+    "shareInStocks": 0.731,
+    "switches": 34
+   }
+  ],
+  "stats": {
+   "medianGrowth": 2.91,
+   "quarterGrowth": 1.99,
+   "sharpeHold": 0.51,
+   "sharpeTimer": 0.53,
+   "sharpeQuarter": 0.66,
+   "volHold": 17.3,
+   "volTimer": 11.1,
+   "constantHalf": 8.13,
+   "beatsRandom": 0.952,
+   "randomMean": 7.69,
+   "meanFastHalf": 15.9,
+   "meanSlowHalf": 10.1,
+   "beatBillsFast": 0.821,
+   "beatBillsSlow": 0.641,
+   "beatBillsAll": 0.731,
+   "growthOf1Hold": 5157,
+   "growthOf1Timer": 1112
+  },
+  "cutoffs": [
+   {
+    "pct": 0,
+    "pre": 11.58,
+    "after": 10.86,
+    "yearsOut": 0
+   },
+   {
+    "pct": 10,
+    "pre": 11.62,
+    "after": 10.43,
+    "yearsOut": 8
+   },
+   {
+    "pct": 20,
+    "pre": 12.1,
+    "after": 10.52,
+    "yearsOut": 16
+   },
+   {
+    "pct": 25,
+    "pre": 12.49,
+    "after": 10.81,
+    "yearsOut": 20
+   },
+   {
+    "pct": 30,
+    "pre": 12.49,
+    "after": 10.77,
+    "yearsOut": 24
+   },
+   {
+    "pct": 40,
+    "pre": 11.39,
+    "after": 9.72,
+    "yearsOut": 31
+   },
+   {
+    "pct": 50,
+    "pre": 9.41,
+    "after": 7.93,
+    "yearsOut": 39
+   },
+   {
+    "pct": 60,
+    "pre": 7.66,
+    "after": 6.38,
+    "yearsOut": 47
+   }
+  ],
+  "halves": [
+   {
+    "span": "1948-1986",
+    "hold": 11.92,
+    "timer": 9.95
+   },
+   {
+    "span": "1987-2025",
+    "hold": 11.24,
+    "timer": 10.11
+   }
+  ],
+  "bestCutoff": {
+   "pre": 12.84,
+   "after": 11.8
+  },
+  "recessionBuyback": [
+   {
+    "buyEarly": 0,
+    "pre": 11.91,
+    "after": 10.41
+   },
+   {
+    "buyEarly": 1,
+    "pre": 12.68,
+    "after": 11.11
+   },
+   {
+    "buyEarly": 2,
+    "pre": 13.16,
+    "after": 11.64
+   },
+   {
+    "buyEarly": 3,
+    "pre": 13.7,
+    "after": 12.14
+   },
+   {
+    "buyEarly": 4,
+    "pre": 14.23,
+    "after": 12.63
+   },
+   {
+    "buyEarly": 5,
+    "pre": 13.92,
+    "after": 12.36
+   },
+   {
+    "buyEarly": 6,
+    "pre": 13.71,
+    "after": 12.18
+   },
+   {
+    "buyEarly": 7,
+    "pre": 13.3,
+    "after": 11.82
+   },
+   {
+    "buyEarly": 8,
+    "pre": 12.87,
+    "after": 11.6
+   },
+   {
+    "buyEarly": 9,
+    "pre": 12.43,
+    "after": 11.19
+   }
+  ],
+  "recessionPeakMonth": {
+   "pre": 12.57,
+   "after": 10.98
+  },
+  "yearAverage": {
+   "slowHalf": {
+    "pre": 7.23,
+    "after": 6.11
+   },
+   "slowQuarter": {
+    "pre": 10.17,
+    "after": 8.79
+   }
+  },
+  "twoYearsAhead": {
+   "timer": {
+    "pre": 13.09,
+    "after": 11.38
+   },
+   "hold": {
+    "pre": 11.51,
+    "after": 10.78
+   },
+   "yearsOut": 19
+  },
+  "recessionMonths": 124,
+  "marketInRecessions": 2.6,
+  "billsInRecessions": 5.0,
+  "slowest": [
+   {
+    "year": 2008,
+    "gdp": -2.5,
+    "stocks": -36.7
+   },
+   {
+    "year": 1974,
+    "gdp": -1.9,
+    "stocks": -27.8
+   },
+   {
+    "year": 1949,
+    "gdp": -1.5,
+    "stocks": 20.2
+   },
+   {
+    "year": 1982,
+    "gdp": -1.4,
+    "stocks": 21.5
+   },
+   {
+    "year": 2020,
+    "gdp": -0.9,
+    "stocks": 24.1
+   },
+   {
+    "year": 1970,
+    "gdp": -0.2,
+    "stocks": 0.1
+   },
+   {
+    "year": 1980,
+    "gdp": -0.0,
+    "stocks": 33.3
+   },
+   {
+    "year": 2009,
+    "gdp": 0.1,
+    "stocks": 28.6
+   },
+   {
+    "year": 2001,
+    "gdp": 0.2,
+    "stocks": -11.2
+   },
+   {
+    "year": 1957,
+    "gdp": 0.4,
+    "stocks": -10.0
+   }
+  ]
+ },
+ "explained": {
+  "first": 1948,
+  "last": 2024,
+  "n": 77,
+  "gdp": {
+   "r2": 0.0849,
+   "adj": 0.0727
+  },
+  "gdpBoth": {
+   "r2": 0.1635,
+   "adj": 0.1409
+  },
+  "average": {
+   "r2": 0.004,
+   "adj": -0.0093
+  },
+  "averageBoth": {
+   "r2": 0.2866,
+   "adj": 0.2673
+  },
+  "all": {
+   "r2": 0.2047,
+   "adj": 0.1487
+  }
+ },
+ "decades": {
+  "weights": [
+   100,
+   80,
+   60,
+   40,
+   20,
+   0
+  ],
+  "table": [
+   {
+    "label": "1930s",
+    "real": [
+     1.1,
+     3.0,
+     4.4,
+     5.4,
+     5.9,
+     6.1
+    ],
+    "behind": [
+     5.0,
+     3.1,
+     1.7,
+     0.8,
+     0.2,
+     0.0
+    ]
+   },
+   {
+    "label": "1940s",
+    "real": [
+     3.0,
+     2.0,
+     0.9,
+     -0.2,
+     -1.4,
+     -2.7
+    ],
+    "behind": [
+     0.0,
+     1.0,
+     2.0,
+     3.2,
+     4.4,
+     5.7
+    ]
+   },
+   {
+    "label": "1950s",
+    "real": [
+     16.9,
+     13.5,
+     9.9,
+     6.3,
+     2.5,
+     -1.4
+    ],
+    "behind": [
+     0.0,
+     3.4,
+     6.9,
+     10.6,
+     14.4,
+     18.3
+    ]
+   },
+   {
+    "label": "1960s",
+    "real": [
+     5.1,
+     4.2,
+     3.3,
+     2.2,
+     1.1,
+     -0.1
+    ],
+    "behind": [
+     0.0,
+     0.9,
+     1.8,
+     2.9,
+     4.0,
+     5.2
+    ]
+   },
+   {
+    "label": "1970s",
+    "real": [
+     -1.3,
+     -1.2,
+     -1.2,
+     -1.3,
+     -1.5,
+     -1.8
+    ],
+    "behind": [
+     0.2,
+     0.0,
+     0.0,
+     0.1,
+     0.3,
+     0.6
+    ]
+   },
+   {
+    "label": "1980s",
+    "real": [
+     11.7,
+     10.8,
+     9.8,
+     8.8,
+     7.7,
+     6.5
+    ],
+    "behind": [
+     0.0,
+     0.9,
+     1.8,
+     2.9,
+     3.9,
+     5.1
+    ]
+   },
+   {
+    "label": "1990s",
+    "real": [
+     14.7,
+     12.7,
+     10.7,
+     8.6,
+     6.5,
+     4.3
+    ],
+    "behind": [
+     0.0,
+     2.0,
+     4.0,
+     6.1,
+     8.2,
+     10.4
+    ]
+   },
+   {
+    "label": "2000s",
+    "real": [
+     -3.4,
+     -1.3,
+     0.4,
+     1.8,
+     2.9,
+     3.6
+    ],
+    "behind": [
+     7.0,
+     4.9,
+     3.2,
+     1.9,
+     0.8,
+     0.0
+    ]
+   },
+   {
+    "label": "2010s",
+    "real": [
+     11.5,
+     9.8,
+     8.0,
+     6.2,
+     4.3,
+     2.3
+    ],
+    "behind": [
+     0.0,
+     1.7,
+     3.4,
+     5.3,
+     7.2,
+     9.1
+    ]
+   },
+   {
+    "label": "2020-25",
+    "real": [
+     10.5,
+     7.6,
+     4.7,
+     1.7,
+     -1.3,
+     -4.4
+    ],
+    "behind": [
+     0.0,
+     2.9,
+     5.8,
+     8.8,
+     11.9,
+     15.0
+    ]
+   }
+  ],
+  "worstGap": [
+   7.0,
+   4.9,
+   6.9,
+   10.6,
+   14.4,
+   18.3
+  ],
+  "shiftWinner": {
+   "1928": 80,
+   "1929": 80,
+   "1930": 80,
+   "1931": 80,
+   "1932": 80,
+   "1933": 100,
+   "1934": 100,
+   "1935": 100,
+   "1936": 100,
+   "1937": 100
+  },
+  "rolling": {
+   "n": 89,
+   "wins": {
+    "100": 66,
+    "80": 6,
+    "60": 4,
+    "40": 2,
+    "20": 2,
+    "0": 9
+   }
+  }
+ },
+ "example": {
+  "inputs": {
+   "saved": 250000,
+   "saving": 30000,
+   "years": 20,
+   "spend": 58000,
+   "rate": 0.04,
+   "planned": 0.04,
+   "actual": 0.02
+  },
+  "target": 1450000,
+  "plannedEnd": 1457385,
+  "actualEnd": 1107066,
+  "shortfall": 342934,
+  "behind": {
+   "5": 7.7,
+   "10": 13.6
+  },
+  "behindByLuck": 0.354,
+  "extraMonths": 75,
+  "spendLess": 13717,
+  "fixes": [
+   {
+    "notice": 0,
+    "extraSaving": 13986
+   },
+   {
+    "notice": 5,
+    "extraSaving": 19651
+   },
+   {
+    "notice": 10,
+    "extraSaving": 31036
+   },
+   {
+    "notice": 15,
+    "extraSaving": 65301
+   }
+  ]
+ },
+ "forecasts": {
+  "firms": [
+   {
+    "firm": "Schwab",
+    "value": 5.9,
+    "horizon": "10 years",
+    "asOf": "Oct 2025",
+    "url": "https://www.schwab.com/learn/story/schwabs-long-term-capital-market-expectations"
+   },
+   {
+    "firm": "Vanguard",
+    "value": 6.0,
+    "horizon": "10 years",
+    "asOf": "Oct 2026",
+    "p5": -2.3,
+    "p25": 2.7,
+    "p75": 9.7,
+    "p95": 15.1,
+    "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html"
+   },
+   {
+    "firm": "AQR",
+    "value": 6.3,
+    "horizon": "5 to 10 years",
+    "asOf": "Dec 2025",
+    "url": "https://www.aqr.com/insights/research/alternative-thinking/2026-capital-market-assumptions-for-major-asset-classes"
+   },
+   {
+    "firm": "JPMorgan",
+    "value": 7.5,
+    "horizon": "10 to 15 years",
+    "asOf": "Oct 2026",
+    "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/about-us/media/press-releases/jp-morgan-releases-2027-long-term-capital-market-assumptions/"
+   },
+   {
+    "firm": "BlackRock",
+    "value": 9.8,
+    "horizon": "10 years",
+    "asOf": "Sep 2026",
+    "url": "https://www.blackrock.com/us/financial-professionals/insights/capital-market-assumptions"
+   }
+  ],
+  "gap": 3.9,
+  "band": 17.4,
+  "low": 177402,
+  "high": 254697,
+  "bandLow": 79240,
+  "bandHigh": 408087
+ },
+ "declines": [
+  {
+   "fall": 50.3,
+   "peak": "2007-10",
+   "trough": "2009-02"
+  },
+  {
+   "fall": 46.5,
+   "peak": "1972-12",
+   "trough": "1974-09"
+  },
+  {
+   "fall": 45.0,
+   "peak": "2000-08",
+   "trough": "2002-09"
+  },
+  {
+   "fall": 33.6,
+   "peak": "1968-11",
+   "trough": "1970-06"
+  }
+ ]
+}
