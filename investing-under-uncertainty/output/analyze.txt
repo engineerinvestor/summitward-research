@@ -61,6 +61,23 @@
      {'year': 2001, 'gdp': 0.2, 'stocks': -11.2}
      {'year': 1957, 'gdp': 0.4, 'stocks': -10.0}
 
+1b. Against a steady mix with the same share in stocks, before tax
+     {'id': 'slowHalf', 'share': 0.5, 'rule': 9.41, 'mix': 8.13, 'edge': 1.27, 'sharpe': 0.53, 'mixSharpe': 0.51, 'drop': 29.9, 'mixDrop': 26.4, 'beatsRandom': 0.952}
+     {'id': 'slowQuarter', 'share': 0.744, 'rule': 12.49, 'mix': 9.91, 'edge': 2.58, 'sharpe': 0.66, 'mixSharpe': 0.51, 'drop': 29.9, 'mixDrop': 38.6, 'beatsRandom': 0.999}
+     {'id': 'slowHalfAverage', 'share': 0.5, 'rule': 7.23, 'mix': 8.13, 'edge': -0.9, 'sharpe': 0.36, 'mixSharpe': 0.51, 'drop': 29.9, 'mixDrop': 26.4, 'beatsRandom': 0.329}
+     {'id': 'slowQuarterAverage', 'share': 0.744, 'rule': 10.17, 'mix': 9.91, 'edge': 0.25, 'sharpe': 0.54, 'mixSharpe': 0.51, 'drop': 29.9, 'mixDrop': 38.6, 'beatsRandom': 0.748}
+     {'id': 'recessions', 'share': 0.868, 'rule': 11.91, 'mix': 10.74, 'edge': 1.17, 'sharpe': 0.62, 'mixSharpe': 0.51, 'drop': 43.7, 'mixDrop': 44.4}
+     {'id': 'recessionsEarly', 'share': 0.917, 'rule': 14.23, 'mix': 11.06, 'edge': 3.16, 'sharpe': 0.68, 'mixSharpe': 0.51, 'drop': 47.2, 'mixDrop': 46.6}
+
+1c. After-tax return by tax case: none is a Roth IRA or 401(k), low is 0% and 12%,
+    base is 15% and 24%, top is 23.8% and 40.8%
+     none             {'slowHalf': 9.41, 'slowQuarter': 12.49, 'hold': 11.58}
+     low              {'slowHalf': 9.15, 'slowQuarter': 12.34, 'hold': 11.58}
+     base             {'slowHalf': 7.93, 'slowQuarter': 10.81, 'hold': 10.86}
+     top              {'slowHalf': 7.0, 'slowQuarter': 9.76, 'hold': 10.42}
+     baseCarryLosses  {'slowHalf': 7.92, 'slowQuarter': 10.81, 'hold': 10.86}
+     baseShortTerm    {'slowHalf': 7.76, 'slowQuarter': 10.78, 'hold': 10.86}
+
 2. Share of yearly return variance explained, 1948-2024, n=77
    gdp      R2 0.085  adjusted 0.073
    gdpBoth  R2 0.164  adjusted 0.141
@@ -101,6 +118,8 @@
    percent behind the plan after 5 and 10 years: 7.7, 13.6
    chance a sound plan is at least that far behind after 5 years: 35.4%
    work 75 more months, or spend 13,717 less a year
+   at a 3.5% withdrawal rate: {'rate': 0.035, 'target': 1657143, 'shortfall': 550077}
+   a 4% withdrawal, raised with inflation, lasts 34 years at 2% real
 
 5. $100,000 after ten years at each firm's forecast
    Schwab         5.9%  177,402
@@ -116,5 +135,8 @@
    46.5% from 1972-12 to 1974-09
    45.0% from 2000-08 to 2002-09
    33.6% from 1968-11 to 1970-06
+   since 1926: 83.7% from 1929-08 to 1932-06
+
+7. Fast growth with a loss: {'year': 1973, 'gdp': 4.0, 'stocks': -19.3}
 
 wrote output/investing-under-uncertainty.json

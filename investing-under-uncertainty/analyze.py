@@ -155,29 +155,73 @@ def pre_tax(in_stocks: np.ndarray) -> float:
     return annual(np.where(in_stocks, MKT[:n], BILL[:n]))
 
 
-def after_tax(in_stocks: np.ndarray) -> float:
+def after_tax(
+    in_stocks: np.ndarray,
+    gain: float = TAX_GAIN,
+    interest: float = TAX_INTEREST,
+    short_gain: float | None = None,
+    carry_losses: bool = False,
+) -> float:
     """Taxable account. Dividends and interest are taxed monthly, gains on each sale and
-    at the end. Losses are deducted at the gains rate when realized. The dividend yield is
-    the S&P Composite's each January (Shiller), used for the whole market."""
-    value, basis, holding = 1.0, 0.0, False
+    at the end. Losses are deducted at the gains rate when realized, or with carry_losses
+    only against later gains. short_gain taxes stock held 12 months or less at its own
+    rate. The dividend yield is the S&P Composite's each January (Shiller), used for the
+    whole market."""
+    value, basis, holding, held, unused = 1.0, 0.0, False, 0, 0.0
     months = MONTHS[: len(in_stocks)]
+
+    def tax_on(profit: float) -> float:
+        nonlocal unused
+        rate = short_gain if short_gain is not None and held <= 12 else gain
+        if not carry_losses:
+            return rate * profit
+        if profit < 0:
+            unused -= profit
+            return 0.0
+        used = min(unused, profit)
+        unused -= used
+        return rate * (profit - used)
+
     for k, (year, _) in enumerate(months):
         if in_stocks[k] and not holding:
-            basis, holding = value, True
+            basis, holding, held = value, True, 0
         elif not in_stocks[k] and holding:
-            value -= TAX_GAIN * (value - basis)
+            value -= tax_on(value - basis)
             holding = False
         if holding:
+            held += 1
             row = SHILLER[year]
             dy = row["dividend"] / row["price"] / 12
-            net_div = value * dy * (1 - TAX_GAIN)
+            net_div = value * dy * (1 - gain)
             value = value * (1 + MKT[k] - dy) + net_div
             basis += net_div
         else:
-            value *= 1 + BILL[k] * (1 - TAX_INTEREST)
+            value *= 1 + BILL[k] * (1 - interest)
     if holding:
-        value -= TAX_GAIN * (value - basis)
+        value -= tax_on(value - basis)
     return float(value ** (12 / len(months)) - 1) * 100
+
+
+def steady_mix(share: float) -> np.ndarray:
+    """Monthly returns of a fixed stock share, the rest in bills, rebalanced each January."""
+    out = []
+    for y in range(len(YEARS)):
+        stocks, bills = share, 1 - share
+        for k in range(12 * y, 12 * y + 12):
+            before = stocks + bills
+            stocks *= 1 + MKT[k]
+            bills *= 1 + BILL[k]
+            out.append((stocks + bills) / before - 1)
+    return np.array(out)
+
+
+def worst_drop(monthly: np.ndarray) -> float:
+    level = np.concatenate([[1.0], np.cumprod(1 + monthly)])
+    return float((1 - level / np.maximum.accumulate(level)).max()) * 100
+
+
+def yearly(monthly: np.ndarray) -> np.ndarray:
+    return np.prod(1 + monthly.reshape(-1, 12), axis=1) - 1
 
 
 def r_squared(cols: list[np.ndarray], y: np.ndarray) -> tuple[float, float]:
@@ -369,6 +413,80 @@ def foresight() -> dict:
     }
 
 
+# ------------------------------------------------------------------ 1b. same stock share
+
+
+def same_share() -> list[dict]:
+    """Each rule against a fixed mix that holds the same share in stocks, before tax."""
+    avg = np.array([gdp_growth(average=True)[y] for y in YEARS])
+
+    def skip(growth: np.ndarray, pct: int) -> np.ndarray:
+        return by_year(growth >= np.percentile(growth, pct))
+
+    rules = {
+        "slowHalf": skip(G, 50),
+        "slowQuarter": skip(G, 25),
+        "slowHalfAverage": skip(avg, 50),
+        "slowQuarterAverage": skip(avg, 25),
+        "recessions": recession_flag(),
+        "recessionsEarly": recession_flag(0, 4),
+    }
+    print("\n1b. Against a steady mix with the same share in stocks, before tax")
+    rng = np.random.default_rng(20261218)
+    log_mkt, log_bill = np.log1p(MKT_Y), np.log1p(BILL_Y)
+    rows = []
+    for key, flag in rules.items():
+        rule = np.where(flag, MKT, BILL)
+        mix = steady_mix(float(flag.mean()))
+        row = {
+            "id": key,
+            "share": round(float(flag.mean()), 3),
+            "rule": round(annual(rule), 2),
+            "mix": round(annual(mix), 2),
+            "edge": round(annual(rule) - annual(mix), 2),
+            "sharpe": round(sharpe(yearly(rule)), 2),
+            "mixSharpe": round(sharpe(yearly(mix)), 2),
+            "drop": round(worst_drop(rule), 1),
+            "mixDrop": round(worst_drop(mix), 1),
+        }
+        if key.startswith("slow"):  # whole calendar years, so schedules can be shuffled
+            in_year = flag[::12]
+            wins = 0
+            for _ in range(20_000):
+                pick = np.zeros(len(YEARS), bool)
+                pick[rng.choice(len(YEARS), int(in_year.sum()), replace=False)] = True
+                wins += np.where(pick, log_mkt, log_bill).sum() < np.log1p(rule).sum()
+            row["beatsRandom"] = round(int(wins) / 20_000, 3)
+        rows.append(row)
+        print("    ", row)
+    return rows
+
+
+def tax_cases() -> dict:
+    """How the after-tax comparison moves with the tax rates and the loss rules."""
+    always = np.ones(len(MONTHS), bool)
+    half, quarter = (by_year(G >= np.percentile(G, p)) for p in (50, 25))
+    cases = {
+        "none": {"gain": 0.0, "interest": 0.0},
+        "low": {"gain": 0.0, "interest": 0.12},
+        "base": {},
+        "top": {"gain": 0.238, "interest": 0.408},
+        "baseCarryLosses": {"carry_losses": True},
+        "baseShortTerm": {"short_gain": 0.24},
+    }
+    print("\n1c. After-tax return by tax case: none is a Roth IRA or 401(k), low is 0% and 12%,")
+    print("    base is 15% and 24%, top is 23.8% and 40.8%")
+    out = {}
+    for key, kw in cases.items():
+        out[key] = {
+            "slowHalf": round(after_tax(half, **kw), 2),
+            "slowQuarter": round(after_tax(quarter, **kw), 2),
+            "hold": round(after_tax(always, **kw), 2),
+        }
+        print(f"     {key:16s}", out[key])
+    return out
+
+
 # ------------------------------------------------------------------ 2. explained variance
 
 
@@ -520,6 +638,50 @@ def plan_b() -> dict:
         "fixes": fixes,
     }
     print(f"   work {m - years * 12} more months, or spend {out['spendLess']:,} less a year")
+
+    careful = 0.035
+    left, lasts = 1.0, 0
+    while left >= rate:  # withdraw at the start of each year, then earn the low return
+        left = (left - rate) * (1 + got)
+        lasts += 1
+    out |= {
+        "lowerRate": {
+            "rate": careful,
+            "target": round(spend / careful),
+            "shortfall": round(spend / careful - actual),
+        },
+        "withdrawalYears": lasts,
+    }
+    print(f"   at a {careful:.1%} withdrawal rate: {out['lowerRate']}")
+    print(f"   a {rate:.0%} withdrawal, raised with inflation, lasts {lasts} years at {got:.0%} real")
+    return out
+
+
+def worst_since_1926() -> dict:
+    m = french_monthly()
+    months = sorted(k for k in m if k[0] <= LAST)
+    level = np.cumprod([1 + m[k][0] for k in months])
+    fall = 1 - level / np.maximum.accumulate(level)
+    low = int(fall.argmax())
+    top = int(level[: low + 1].argmax())
+    out = {
+        "fall": round(float(fall[low]) * 100, 1),
+        "peak": "{}-{:02d}".format(*months[top]),
+        "trough": "{}-{:02d}".format(*months[low]),
+    }
+    print(f"   since 1926: {out['fall']}% from {out['peak']} to {out['trough']}")
+    return out
+
+
+def fast_growth_loss() -> dict:
+    """The guide's example of a year when the economy grew fast and stocks fell."""
+    y = 1973
+    out = {
+        "year": y,
+        "gdp": round(GDP[y] * 100, 1),
+        "stocks": round(float(MKT_Y[YEARS.index(y)]) * 100, 1),
+    }
+    print(f"\n7. Fast growth with a loss: {out}")
     return out
 
 
@@ -587,11 +749,15 @@ def main() -> None:
             ],
         },
         "foresight": foresight(),
+        "sameShare": same_share(),
+        "taxCases": tax_cases(),
         "explained": explained(),
         "decades": decades(),
         "example": plan_b(),
         "forecasts": forecasts(),
         "declines": declines(),
+        "worstSince1926": worst_since_1926(),
+        "fastGrowthLoss": fast_growth_loss(),
     }
     if "--write" in sys.argv:
         path = HERE / "output" / "investing-under-uncertainty.json"
