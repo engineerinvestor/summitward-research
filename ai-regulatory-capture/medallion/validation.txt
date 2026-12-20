@@ -1,0 +1,21 @@
+months with data: 177 of 179 listed; rows: 7657
+row source by month: {'newest workbook': 144, 'own report': 33}
+report layouts used: {'B': 29, 'A': 33, 'C': 115}
+categories: {'bankruptcy': 102, 'divorce': 1, 'estate': 378, 'family': 56, 'foreclosure': 3659, 'full_sale': 2252, 'nominal_price': 1, 'other_noted': 7, 'partial_interest': 29, 'restructuring': 173, 'stock_transfer': 892, 'unknown_lot_size': 3, 'zero_price': 104}
+months with no data: 2020-04: no data (missing (no link; guesses failed); not in 2026-11.xls either); 2020-05: no data (missing (no link; guesses failed); not in 2026-11.xls either)
+own report vs 2026-11.xls, compared on (sale_type, price_total, transfer_category): 135 months identical, 9 differ
+2019-01: own report 81 rows, 2026-11.xls 81 rows; only in own report {('asset sale', 350000.0, 'full_sale'): 1}; only in 2026-11.xls {('asset sale', 350000.0, 'foreclosure'): 1}
+2019-06: own report 55 rows, 2026-11.xls 55 rows; only in own report {('asset sale', 160000.0, 'full_sale'): 1, ('asset sale', 140000.0, 'full_sale'): 1, ('asset sale', 125000.0, 'full_sale'): 1}; only in 2026-11.xls {('asset sale', 160000.0, 'foreclosure'): 1, ('asset sale', 140000.0, 'foreclosure'): 1, ('asset sale', 125000.0, 'foreclosure'): 1}
+2021-01: own report 27 rows, 2026-11.xls 27 rows; only in own report {('asset sale', 0.0, 'family'): 1, ('asset sale', 0.0, 'estate'): 1}; only in 2026-11.xls {('asset sale', 0.0, 'restructuring'): 2}
+2021-10: own report 73 rows, 2026-11.xls 73 rows; only in own report {('asset sale', 90000.0, 'foreclosure'): 1, ('asset sale', 210000.0, 'foreclosure'): 1, ('asset sale', 150000.0, 'foreclosure'): 1, ('asset sale', 130000.0, 'foreclosure'): 1, ('asset sale', 105000.0, 'foreclosure'): 1, ('asset sale', 95000.0, 'foreclosure'): 3}; only in 2026-11.xls {('asset sale', 210000.0, 'full_sale'): 1, ('asset sale', 150000.0, 'full_sale'): 1, ('asset sale', 130000.0, 'full_sale'): 1, ('asset sale', 105000.0, 'full_sale'): 1, ('asset sale', 95000.0, 'full_sale'): 3, ('asset sale', 90000.0, 'full_sale'): 1}
+2023-01: own report 67 rows, 2026-11.xls 66 rows; only in own report {('stock transfer', 0.0, 'stock_transfer'): 1}; only in 2026-11.xls {}
+2023-12: own report 60 rows, 2026-11.xls 60 rows; only in own report {('asset sale', 100000.0, 'foreclosure'): 1, ('asset sale', 0.0, 'family'): 1}; only in 2026-11.xls {('asset sale', 100000.0, 'full_sale'): 1, ('asset sale', 0.0, 'zero_price'): 1}
+2024-03: own report 40 rows, 2026-11.xls 40 rows; only in own report {('asset sale', 210000.0, 'full_sale'): 1, ('asset sale', 117500.0, 'estate'): 1}; only in 2026-11.xls {('asset sale', 210000.0, 'foreclosure'): 1, ('asset sale', 117500.0, 'full_sale'): 1}
+2024-07: own report 99 rows, 2026-11.xls 99 rows; only in own report {('asset sale', 95000.0, 'full_sale'): 1, ('asset sale', 90000.0, 'foreclosure'): 1, ('asset sale', 90000.0, 'estate'): 2}; only in 2026-11.xls {('asset sale', 95000.0, 'foreclosure'): 1, ('asset sale', 90000.0, 'full_sale'): 3}
+2026-06: own report 76 rows, 2026-11.xls 76 rows; only in own report {('asset sale', 10000.0, 'full_sale'): 1, ('asset sale', 0.0, 'zero_price'): 3}; only in 2026-11.xls {('asset sale', 100000.0, 'estate'): 1, ('asset sale', 0.0, 'restructuring'): 2, ('asset sale', 0.0, 'estate'): 1}
+PDF months checked against 2026-11.xls: ['2012-01', '2014-11', '2014-12']
+spot-check 2014-04 independent unrestricted full sales: [1050000.0, 1025000.0, 1024000.0, 1020000.0, 1010000.0, 1010000.0, 1000000.0, 972000.0]
+--- parser warnings ---
+2026-10 October 2026 row 4: note without price 'Foreclosure'
+2026-10 October 2026 row 4: note without price 'Foreclosure'
+2026-11.xls also holds ['2011-10', '2011-11']; outside the page's listed months, not used

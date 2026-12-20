@@ -1,0 +1,195 @@
+{
+ "meta": {
+  "source": "https://lda.gov/api/v1/filings/",
+  "retrieved": "2026-12-20",
+  "method": [
+   "For each company and year, sums the EXPENSES line of the company's own (self-filed)",
+   "quarterly reports, keeping only the latest-posted report or amendment per quarter.",
+   "A self-filer's expenses cover all of its lobbying, including payments to outside",
+   "firms, so outside firms' INCOME from the same client is not added (that would double"
+  ]
+ },
+ "companies": {
+  "Meta": {
+   "2024": {
+    "in_house_expenses": 24430000,
+    "in_house_quarters": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "outside_firm_income": 3575000
+   },
+   "2025": {
+    "in_house_expenses": 26290000,
+    "in_house_quarters": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "outside_firm_income": 3686250
+   },
+   "2026": {
+    "in_house_expenses": 18950000,
+    "in_house_quarters": [
+     1,
+     2,
+     3
+    ],
+    "outside_firm_income": 3150000
+   }
+  },
+  "Google": {
+   "2024": {
+    "in_house_expenses": 12310000,
+    "in_house_quarters": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "outside_firm_income": 3970000
+   },
+   "2025": {
+    "in_house_expenses": 13100000,
+    "in_house_quarters": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "outside_firm_income": 4890000
+   },
+   "2026": {
+    "in_house_expenses": 9660000,
+    "in_house_quarters": [
+     1,
+     2,
+     3
+    ],
+    "outside_firm_income": 3690000
+   }
+  },
+  "Microsoft": {
+   "2024": {
+    "in_house_expenses": 9424000,
+    "in_house_quarters": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "outside_firm_income": 3885000
+   },
+   "2025": {
+    "in_house_expenses": 9360000,
+    "in_house_quarters": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "outside_firm_income": 3572500
+   },
+   "2026": {
+    "in_house_expenses": 7520000,
+    "in_house_quarters": [
+     1,
+     2,
+     3
+    ],
+    "outside_firm_income": 2762500
+   }
+  },
+  "Nvidia": {
+   "2024": {
+    "in_house_expenses": 0,
+    "in_house_quarters": [],
+    "outside_firm_income": 640000
+   },
+   "2025": {
+    "in_house_expenses": 4970000,
+    "in_house_quarters": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "outside_firm_income": 1030000
+   },
+   "2026": {
+    "in_house_expenses": 4690000,
+    "in_house_quarters": [
+     1,
+     2,
+     3
+    ],
+    "outside_firm_income": 1350000
+   }
+  },
+  "Anthropic": {
+   "2024": {
+    "in_house_expenses": 720000,
+    "in_house_quarters": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "outside_firm_income": 320000
+   },
+   "2025": {
+    "in_house_expenses": 3130000,
+    "in_house_quarters": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "outside_firm_income": 680000
+   },
+   "2026": {
+    "in_house_expenses": 5640000,
+    "in_house_quarters": [
+     1,
+     2,
+     3
+    ],
+    "outside_firm_income": 2470000
+   }
+  },
+  "OpenAI": {
+   "2024": {
+    "in_house_expenses": 1760000,
+    "in_house_quarters": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "outside_firm_income": 690000
+   },
+   "2025": {
+    "in_house_expenses": 2990000,
+    "in_house_quarters": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "outside_firm_income": 1150000
+   },
+   "2026": {
+    "in_house_expenses": 3750000,
+    "in_house_quarters": [
+     1,
+     2,
+     3
+    ],
+    "outside_firm_income": 870000
+   }
+  }
+ }
+}

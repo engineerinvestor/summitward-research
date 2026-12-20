@@ -1,0 +1,551 @@
+{
+  "source": "NYC Taxi & Limousine Commission monthly medallion transfer reports, https://www.nyc.gov/site/tlc/businesses/medallion-transfers.page",
+  "unit": "US dollars per medallion, nominal",
+  "year_basis": "report month (reports carry no transfer dates)",
+  "statistic": "median and 25th/75th percentiles (linear interpolation) of price_per_medallion over full_sale rows; n = number of reported sales (a multi-medallion lot counts once)",
+  "nominal_floor_per_medallion": 10000,
+  "months_missing": [
+    "2020-04: no data (missing (no link; guesses failed); not in 2026-11.xls either)",
+    "2020-05: no data (missing (no link; guesses failed); not in 2026-11.xls either)"
+  ],
+  "all_full_sales": [
+    {
+      "year": 2012,
+      "median": 710000.0,
+      "n": 133,
+      "p25": 700000.0,
+      "p75": 800000.0,
+      "months_parsed": 12,
+      "partial_year": false
+    },
+    {
+      "year": 2013,
+      "median": 980000.0,
+      "n": 77,
+      "p25": 875000.0,
+      "p75": 1025000.0,
+      "months_parsed": 12,
+      "partial_year": false
+    },
+    {
+      "year": 2014,
+      "median": 1000000.0,
+      "n": 72,
+      "p25": 971500.0,
+      "p75": 1025000.0,
+      "months_parsed": 12,
+      "partial_year": false
+    },
+    {
+      "year": 2015,
+      "median": 802500.0,
+      "n": 14,
+      "p25": 734375.0,
+      "p75": 875000.0,
+      "months_parsed": 12,
+      "partial_year": false
+    },
+    {
+      "year": 2016,
+      "median": 570000.0,
+      "n": 13,
+      "p25": 405000.0,
+      "p75": 600000.0,
+      "months_parsed": 12,
+      "partial_year": false
+    },
+    {
+      "year": 2017,
+      "median": 230000.0,
+      "n": 45,
+      "p25": 180000.0,
+      "p75": 399291.4,
+      "months_parsed": 12,
+      "partial_year": false
+    },
+    {
+      "year": 2018,
+      "median": 175000.0,
+      "n": 88,
+      "p25": 160000.0,
+      "p75": 185000.0,
+      "months_parsed": 12,
+      "partial_year": false
+    },
+    {
+      "year": 2019,
+      "median": 138750.0,
+      "n": 124,
+      "p25": 125000.0,
+      "p75": 173125.0,
+      "months_parsed": 12,
+      "partial_year": false
+    },
+    {
+      "year": 2020,
+      "median": 125000.0,
+      "n": 76,
+      "p25": 88750.0,
+      "p75": 145000.0,
+      "months_parsed": 10,
+      "partial_year": true
+    },
+    {
+      "year": 2021,
+      "median": 85000.0,
+      "n": 221,
+      "p25": 75000.0,
+      "p75": 105000.0,
+      "months_parsed": 12,
+      "partial_year": false
+    },
+    {
+      "year": 2022,
+      "median": 140000.0,
+      "n": 291,
+      "p25": 125000.0,
+      "p75": 145000.0,
+      "months_parsed": 12,
+      "partial_year": false
+    },
+    {
+      "year": 2023,
+      "median": 125000.0,
+      "n": 292,
+      "p25": 120000.0,
+      "p75": 135000.0,
+      "months_parsed": 12,
+      "partial_year": false
+    },
+    {
+      "year": 2024,
+      "median": 95000.0,
+      "n": 400,
+      "p25": 90000.0,
+      "p75": 115000.0,
+      "months_parsed": 12,
+      "partial_year": false
+    },
+    {
+      "year": 2025,
+      "median": 105000.0,
+      "n": 240,
+      "p25": 95000.0,
+      "p75": 115000.0,
+      "months_parsed": 12,
+      "partial_year": false
+    },
+    {
+      "year": 2026,
+      "median": 105000.0,
+      "n": 166,
+      "p25": 100000.0,
+      "p75": 115000.0,
+      "months_parsed": 11,
+      "partial_year": true
+    }
+  ],
+  "by_class": {
+    "note": "Reports distinguish independent (individual) from corporate (minifleet) medallions only through Feb 2017. From Mar 2017 they report Wheelchair Accessible / Alternative Fuel / Unrestricted with a lot-size column, so no consistent split exists after Feb 2017. 2017 covers Jan-Feb only.",
+    "individual": [
+      {
+        "year": 2012,
+        "median": 705000.0,
+        "n": 104,
+        "p25": 700000.0,
+        "p75": 710000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2013,
+        "median": 925000.0,
+        "n": 67,
+        "p25": 875000.0,
+        "p75": 1000000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2014,
+        "median": 1000000.0,
+        "n": 55,
+        "p25": 971000.0,
+        "p75": 1010000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2015,
+        "median": 715000.0,
+        "n": 6,
+        "p25": 715000.0,
+        "p75": 778750.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2016,
+        "median": 520000.0,
+        "n": 9,
+        "p25": 387717.6,
+        "p75": 575000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2017,
+        "median": null,
+        "n": 0,
+        "p25": null,
+        "p75": null,
+        "months_parsed": 2,
+        "partial_year": true
+      }
+    ],
+    "corporate": [
+      {
+        "year": 2012,
+        "median": 1000000.0,
+        "n": 29,
+        "p25": 1000000.0,
+        "p75": 1050000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2013,
+        "median": 1200000.0,
+        "n": 10,
+        "p25": 1100000.0,
+        "p75": 1200000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2014,
+        "median": 1200000.0,
+        "n": 17,
+        "p25": 1000000.0,
+        "p75": 1200000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2015,
+        "median": 875000.0,
+        "n": 8,
+        "p25": 857500.0,
+        "p75": 900000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2016,
+        "median": 625531.91,
+        "n": 4,
+        "p25": 568750.0,
+        "p75": 657047.86,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2017,
+        "median": null,
+        "n": 0,
+        "p25": null,
+        "p75": null,
+        "months_parsed": 2,
+        "partial_year": true
+      }
+    ]
+  },
+  "sensitivity_incl_distressed": {
+    "note": "Asset sales at or above the floor whose note is blank, Foreclosure or Bankruptcy (distressed sales are most of the market from 2017 on).",
+    "series": [
+      {
+        "year": 2012,
+        "median": 710000.0,
+        "n": 133,
+        "p25": 700000.0,
+        "p75": 800000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2013,
+        "median": 980000.0,
+        "n": 77,
+        "p25": 875000.0,
+        "p75": 1025000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2014,
+        "median": 1000000.0,
+        "n": 76,
+        "p25": 950000.0,
+        "p75": 1025000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2015,
+        "median": 757500.0,
+        "n": 25,
+        "p25": 715000.0,
+        "p75": 805000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2016,
+        "median": 573750.0,
+        "n": 28,
+        "p25": 547500.0,
+        "p75": 602500.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2017,
+        "median": 337500.0,
+        "n": 82,
+        "p25": 200000.0,
+        "p75": 418750.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2018,
+        "median": 200000.0,
+        "n": 561,
+        "p25": 170000.0,
+        "p75": 235000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2019,
+        "median": 181500.0,
+        "n": 634,
+        "p25": 160000.0,
+        "p75": 225000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2020,
+        "median": 125000.0,
+        "n": 326,
+        "p25": 85672.92,
+        "p75": 170000.0,
+        "months_parsed": 10,
+        "partial_year": true
+      },
+      {
+        "year": 2021,
+        "median": 95000.0,
+        "n": 637,
+        "p25": 75000.0,
+        "p75": 115000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2022,
+        "median": 140000.0,
+        "n": 743,
+        "p25": 122500.0,
+        "p75": 161500.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2023,
+        "median": 125000.0,
+        "n": 559,
+        "p25": 120000.0,
+        "p75": 155000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2024,
+        "median": 120000.0,
+        "n": 771,
+        "p25": 92000.0,
+        "p75": 200000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2025,
+        "median": 170000.0,
+        "n": 839,
+        "p25": 105000.0,
+        "p75": 200000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2026,
+        "median": 130000.0,
+        "n": 510,
+        "p25": 110000.0,
+        "p75": 200000.0,
+        "months_parsed": 11,
+        "partial_year": true
+      }
+    ]
+  },
+  "sensitivity_first_published": {
+    "note": "all_full_sales rules applied to each month's report as first posted instead of the newest workbook's revision.",
+    "series": [
+      {
+        "year": 2012,
+        "median": 710000.0,
+        "n": 133,
+        "p25": 700000.0,
+        "p75": 800000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2013,
+        "median": 980000.0,
+        "n": 77,
+        "p25": 875000.0,
+        "p75": 1025000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2014,
+        "median": 1000000.0,
+        "n": 72,
+        "p25": 971500.0,
+        "p75": 1025000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2015,
+        "median": 802500.0,
+        "n": 14,
+        "p25": 734375.0,
+        "p75": 875000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2016,
+        "median": 570000.0,
+        "n": 13,
+        "p25": 405000.0,
+        "p75": 600000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2017,
+        "median": 230000.0,
+        "n": 45,
+        "p25": 180000.0,
+        "p75": 399291.4,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2018,
+        "median": 175000.0,
+        "n": 88,
+        "p25": 160000.0,
+        "p75": 185000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2019,
+        "median": 140000.0,
+        "n": 128,
+        "p25": 125000.0,
+        "p75": 173125.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2020,
+        "median": 125000.0,
+        "n": 76,
+        "p25": 88750.0,
+        "p75": 145000.0,
+        "months_parsed": 10,
+        "partial_year": true
+      },
+      {
+        "year": 2021,
+        "median": 85000.0,
+        "n": 213,
+        "p25": 75000.0,
+        "p75": 105000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2022,
+        "median": 140000.0,
+        "n": 291,
+        "p25": 125000.0,
+        "p75": 145000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2023,
+        "median": 125000.0,
+        "n": 291,
+        "p25": 120000.0,
+        "p75": 135000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2024,
+        "median": 95000.0,
+        "n": 398,
+        "p25": 90000.0,
+        "p75": 115000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2025,
+        "median": 105000.0,
+        "n": 240,
+        "p25": 95000.0,
+        "p75": 115000.0,
+        "months_parsed": 12,
+        "partial_year": false
+      },
+      {
+        "year": 2026,
+        "median": 105000.0,
+        "n": 167,
+        "p25": 100000.0,
+        "p75": 115000.0,
+        "months_parsed": 11,
+        "partial_year": true
+      }
+    ]
+  },
+  "summary": {
+    "coverage": "2012-01 to 2026-11",
+    "peak_year": 2014,
+    "peak_median": 1000000.0,
+    "latest_full_year": 2025,
+    "latest_median": 105000.0,
+    "pct_change_peak_to_latest": -89.5
+  }
+}
