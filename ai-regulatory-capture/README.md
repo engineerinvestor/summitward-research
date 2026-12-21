@@ -7,16 +7,17 @@ Standard library only. Run each script with `python3 -I`.
 
 ## open_closed_frontier.py: best open-weight vs. best closed model
 
-Input: `data/epoch_benchmarked_models.csv`, Epoch AI's benchmarked-models file
-(https://epoch.ai/data/charts/open-closed-eci-gap/benchmarked_models.csv,
-CC BY 4.0), downloaded December 20, 2026 (643 rows).
+Input: `data/epoch_eci_scores.csv`, Epoch AI's Capabilities Index scores
+(https://epoch.ai/data/eci_scores.csv, CC BY 4.0, "Updated Dec. 21, 2026"),
+downloaded December 20, 2026: 273 models released February 24, 2023 to
+December 17, 2026.
 
-The script classifies a model as **open** when its `Accessibility` is one of the
-three "Open weights" values (unrestricted, restricted use, non-commercial) and as
-**closed** when it is "API access" or "Hosted access (no API)". Rows with no
-access label and unreleased models are dropped, leaving 379 models with an
-Epoch Capabilities Index (ECI) score. For each group it builds a running record:
-the highest ECI reached by any model released on or before each date.
+The script classifies a model as **open** when its `Model accessibility` is one
+of the three "Open weights" values (unrestricted, restricted use,
+non-commercial) and as **closed** when it is "API access" or "Hosted access (no
+API)". Models labeled "Unknown" (17) or "Unreleased" (2) are dropped, leaving
+254. For each group it builds a running record: the highest ECI reached by any
+model released on or before each date.
 
 ```bash
 python3 -I open_closed_frontier.py
@@ -25,8 +26,8 @@ python3 -I open_closed_frontier.py
 Outputs:
 
 - `output/open_closed_frontier.json`: every record-setting model in each group,
-  and the lag from the newest open record to the first closed model that scored
-  at least as high.
+  the lag from the newest open record to the first closed model that scored at
+  least as high, and the same lag measured at the file's last release date.
 - `output/site_open_closed.json`: monthly points from April 2023 plus the final
   release date, copied unchanged to the site as
   `web/src/data/ai-open-closed-frontier.json`.
@@ -35,18 +36,22 @@ Results as of the download:
 
 | Item | Value |
 |---|---|
-| Newest open-weight record | Kimi K2.6 (Moonshot), April 20, 2026, ECI 151.6 |
-| First closed model at or above it | Gemini 3 Pro Preview (Google DeepMind), November 18, 2025, ECI 153.4 |
-| Lag | 5.0 months |
-| Newest closed record | GPT-5.5 Pro (xhigh), April 23, 2026, ECI 159.3 |
-| Best US open-weight model | gpt-oss-120b, August 5, 2025, ECI 140.8 |
+| Newest open-weight record | Kimi K3.1 Pro (Moonshot), October 23, 2026, ECI 161.1 |
+| First closed model at or above it | GPT-5.5 Pro (OpenAI), April 23, 2026, ECI 162.8 |
+| Lag at the open record's release | 6.0 months |
+| Lag at December 17, 2026 (no newer open record) | 7.8 months |
+| Newest closed record | GPT-6.3 Astra (OpenAI), December 11, 2026, ECI 174.7 |
 
-Every open-weight record set since January 2025 came from DeepSeek, Alibaba
-(Qwen) or Moonshot.
+Every open-weight record set from January 2025 through December 2026 came from
+DeepSeek, Alibaba (Qwen), Moonshot or Zhipu AI. The lag at each open record
+since July 2025 ranged from 3.8 to 7.5 months.
 
-The record-lag figure is a single comparison at one date. Epoch's own estimate
-of the typical lag (about four months, or six under a stricter match) uses its
-own method and is the figure the article quotes as the general result.
+Epoch refits ECI as it adds models (anchored at Claude 3.5 Sonnet = 130 and
+GPT-5 = 150), so these scores are not comparable with its May 2026
+benchmarked-models file (for example, GPT-5.5 Pro scored 159.3 there and 162.8
+here). The record lags are single comparisons at one date. Epoch's own
+published estimates use its own method: about four months in May 2026, and
+six to seven months on cybersecurity tasks in October 2026.
 
 ## medallion/: New York City taxi medallion prices
 

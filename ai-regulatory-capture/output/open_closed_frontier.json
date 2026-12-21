@@ -1,20 +1,27 @@
 {
- "source": "Epoch AI, Epoch Capabilities Index, benchmarked_models.csv (CC BY 4.0), downloaded 2026-12-20",
- "latest_release_in_data": "2026-04-23",
- "n_models": 379,
+ "source": "Epoch AI, Epoch Capabilities Index, eci_scores.csv (CC BY 4.0), updated 2026-12-21, downloaded 2026-12-20",
+ "latest_release_in_data": "2026-12-17",
+ "n_models": 254,
  "open_record": {
-  "name": "Kimi K2.6",
+  "name": "Kimi K3.1 Pro",
   "org": "Moonshot",
-  "date": "2026-04-20",
-  "eci": 151.6
+  "date": "2026-10-23",
+  "eci": 161.1
  },
  "first_closed_at_or_above": {
-  "name": "Gemini 3 Pro Preview",
-  "org": "Google DeepMind",
-  "date": "2025-11-18",
-  "eci": 153.4
+  "name": "GPT-5.5 Pro",
+  "org": "OpenAI",
+  "date": "2026-04-23",
+  "eci": 162.8
  },
- "lag_months_at_latest_open_record": 5.0,
+ "lag_months_at_latest_open_record": 6.0,
+ "lag_months_at_last_release_in_data": 7.8,
+ "closed_record_latest": {
+  "name": "GPT-6.3 Astra",
+  "org": "OpenAI",
+  "date": "2026-12-11",
+  "eci": 174.7
+ },
  "series": [
   {
    "month": "2023-01",
@@ -28,412 +35,548 @@
   },
   {
    "month": "2023-03",
-   "open": 109.3,
+   "open": 101.8,
    "closed": null
   },
   {
    "month": "2023-04",
-   "open": 109.3,
-   "closed": 126.0
+   "open": 101.8,
+   "closed": 121.6
   },
   {
    "month": "2023-05",
-   "open": 109.3,
-   "closed": 126.0
+   "open": 101.8,
+   "closed": 121.6
   },
   {
    "month": "2023-06",
-   "open": 109.3,
-   "closed": 126.0
+   "open": 101.8,
+   "closed": 121.6
   },
   {
    "month": "2023-07",
-   "open": 109.3,
-   "closed": 126.0
+   "open": 101.8,
+   "closed": 121.6
   },
   {
    "month": "2023-08",
-   "open": 116.3,
-   "closed": 126.0
+   "open": 109.6,
+   "closed": 121.6
   },
   {
    "month": "2023-09",
-   "open": 116.3,
-   "closed": 126.0
+   "open": 109.6,
+   "closed": 121.6
   },
   {
    "month": "2023-10",
-   "open": 116.3,
-   "closed": 126.0
+   "open": 109.6,
+   "closed": 121.6
   },
   {
    "month": "2023-11",
-   "open": 116.3,
-   "closed": 126.0
+   "open": 109.6,
+   "closed": 121.6
   },
   {
    "month": "2023-12",
-   "open": 117.4,
-   "closed": 126.0
+   "open": 109.6,
+   "closed": 121.6
   },
   {
    "month": "2024-01",
-   "open": 117.7,
-   "closed": 126.0
+   "open": 113.3,
+   "closed": 121.6
   },
   {
    "month": "2024-02",
-   "open": 117.7,
-   "closed": 126.0
+   "open": 113.3,
+   "closed": 124.8
   },
   {
    "month": "2024-03",
-   "open": 117.7,
-   "closed": 127.8
+   "open": 113.3,
+   "closed": 125.7
   },
   {
    "month": "2024-04",
-   "open": 117.7,
-   "closed": 127.8
+   "open": 113.3,
+   "closed": 125.7
   },
   {
    "month": "2024-05",
-   "open": 122.6,
-   "closed": 127.8
+   "open": 121.5,
+   "closed": 125.9
   },
   {
    "month": "2024-06",
-   "open": 124.4,
-   "closed": 128.9
+   "open": 121.5,
+   "closed": 128.1
   },
   {
    "month": "2024-07",
-   "open": 125.7,
+   "open": 122.5,
    "closed": 130.0
   },
   {
    "month": "2024-08",
-   "open": 129.0,
+   "open": 127.9,
    "closed": 130.0
   },
   {
    "month": "2024-09",
-   "open": 129.0,
+   "open": 127.9,
    "closed": 130.0
   },
   {
    "month": "2024-10",
-   "open": 129.4,
-   "closed": 136.7
+   "open": 127.9,
+   "closed": 135.4
   },
   {
    "month": "2024-11",
-   "open": 129.4,
-   "closed": 136.7
+   "open": 127.9,
+   "closed": 135.4
   },
   {
    "month": "2024-12",
-   "open": 129.4,
-   "closed": 136.7
+   "open": 127.9,
+   "closed": 135.4
   },
   {
    "month": "2025-01",
-   "open": 133.1,
-   "closed": 142.8
+   "open": 131.7,
+   "closed": 141.3
   },
   {
    "month": "2025-02",
-   "open": 139.9,
-   "closed": 142.8
+   "open": 138.7,
+   "closed": 141.3
   },
   {
    "month": "2025-03",
-   "open": 139.9,
-   "closed": 142.8
+   "open": 138.7,
+   "closed": 141.3
   },
   {
    "month": "2025-04",
-   "open": 139.9,
-   "closed": 145.1
+   "open": 138.7,
+   "closed": 144.1
   },
   {
    "month": "2025-05",
-   "open": 139.9,
-   "closed": 147.3
+   "open": 138.7,
+   "closed": 147.0
   },
   {
    "month": "2025-06",
-   "open": 142.2,
-   "closed": 147.3
+   "open": 140.8,
+   "closed": 147.0
   },
   {
    "month": "2025-07",
-   "open": 142.2,
-   "closed": 147.3
+   "open": 140.8,
+   "closed": 147.4
   },
   {
    "month": "2025-08",
-   "open": 145.8,
+   "open": 143.4,
    "closed": 147.4
   },
   {
    "month": "2025-09",
-   "open": 145.8,
+   "open": 143.4,
    "closed": 150.0
   },
   {
    "month": "2025-10",
-   "open": 145.8,
+   "open": 144.5,
    "closed": 150.0
   },
   {
    "month": "2025-11",
-   "open": 145.8,
-   "closed": 150.2
+   "open": 144.5,
+   "closed": 151.3
   },
   {
    "month": "2025-12",
-   "open": 146.5,
-   "closed": 153.4
+   "open": 146.2,
+   "closed": 153.0
   },
   {
    "month": "2026-01",
-   "open": 146.5,
-   "closed": 154.2
+   "open": 146.2,
+   "closed": 157.4
   },
   {
    "month": "2026-02",
-   "open": 148.2,
-   "closed": 154.2
+   "open": 148.8,
+   "closed": 157.4
   },
   {
    "month": "2026-03",
-   "open": 148.2,
-   "closed": 156.6
+   "open": 148.8,
+   "closed": 157.4
   },
   {
    "month": "2026-04",
-   "open": 148.2,
-   "closed": 157.7
+   "open": 148.8,
+   "closed": 160.3
   },
   {
-   "month": "2026-04-23",
-   "open": 151.6,
-   "closed": 159.3
+   "month": "2026-05",
+   "open": 151.9,
+   "closed": 162.8
+  },
+  {
+   "month": "2026-06",
+   "open": 151.9,
+   "closed": 162.8
+  },
+  {
+   "month": "2026-07",
+   "open": 153.1,
+   "closed": 164.0
+  },
+  {
+   "month": "2026-08",
+   "open": 158.5,
+   "closed": 164.4
+  },
+  {
+   "month": "2026-09",
+   "open": 158.5,
+   "closed": 166.4
+  },
+  {
+   "month": "2026-10",
+   "open": 158.5,
+   "closed": 169.1
+  },
+  {
+   "month": "2026-11",
+   "open": 161.1,
+   "closed": 169.1
+  },
+  {
+   "month": "2026-12",
+   "open": 161.1,
+   "closed": 172.5
+  },
+  {
+   "month": "2026-12-17",
+   "open": 161.1,
+   "closed": 174.7
   }
  ],
  "open_records": [
   {
    "date": "2023-02-24",
-   "name": "LLaMA-7B",
-   "eci": 95.6
-  },
-  {
-   "date": "2023-02-24",
-   "name": "LLaMA-13B",
-   "eci": 99.6
-  },
-  {
-   "date": "2023-02-24",
-   "name": "LLaMA-33B",
-   "eci": 106.6
-  },
-  {
-   "date": "2023-02-24",
    "name": "LLaMA-65B",
-   "eci": 109.3
+   "org": "Meta AI",
+   "country": "United States of America",
+   "eci": 101.8
   },
   {
    "date": "2023-07-18",
    "name": "Llama 2-70B",
-   "eci": 113.1
+   "org": "Meta AI",
+   "country": "United States of America",
+   "eci": 106.0
   },
   {
    "date": "2023-07-20",
    "name": "Stable Beluga 2",
-   "eci": 116.3
-  },
-  {
-   "date": "2023-11-02",
-   "name": "Yi-34B",
-   "eci": 117.4
+   "org": "Stability AI",
+   "country": "United Kingdom",
+   "eci": 109.6
   },
   {
    "date": "2023-12-11",
    "name": "Mixtral 8x7B",
-   "eci": 117.7
+   "org": "Mistral AI",
+   "country": "France",
+   "eci": 113.3
   },
   {
    "date": "2024-04-17",
    "name": "Mixtral 8x22B",
-   "eci": 121.2
+   "org": "Mistral AI",
+   "country": "France",
+   "eci": 118.8
   },
   {
    "date": "2024-04-18",
    "name": "Llama 3-70B",
-   "eci": 122.6
-  },
-  {
-   "date": "2024-05-07",
-   "name": "DeepSeek-V2 (MoE-236B)",
-   "eci": 124.4
+   "org": "Meta AI",
+   "country": "United States of America",
+   "eci": 121.5
   },
   {
    "date": "2024-06-07",
    "name": "Qwen2-72B",
-   "eci": 125.7
+   "org": "Alibaba",
+   "country": "China",
+   "eci": 122.5
   },
   {
    "date": "2024-07-23",
    "name": "Llama 3.1-405B",
-   "eci": 129.0
-  },
-  {
-   "date": "2024-09-19",
-   "name": "Qwen2.5-72B",
-   "eci": 129.4
+   "org": "Meta AI",
+   "country": "United States of America",
+   "eci": 127.9
   },
   {
    "date": "2024-12-12",
    "name": "Phi-4",
-   "eci": 131.2
+   "org": "Microsoft Research",
+   "country": "United States of America",
+   "eci": 129.4
   },
   {
    "date": "2024-12-26",
    "name": "DeepSeek-V3",
-   "eci": 133.1
+   "org": "DeepSeek",
+   "country": "China",
+   "eci": 131.7
   },
   {
    "date": "2025-01-20",
    "name": "DeepSeek-R1",
-   "eci": 139.9
+   "org": "DeepSeek",
+   "country": "China",
+   "eci": 138.7
   },
   {
    "date": "2025-05-28",
    "name": "DeepSeek-R1 (May 2025)",
-   "eci": 142.2
+   "org": "DeepSeek",
+   "country": "China",
+   "eci": 140.8
+  },
+  {
+   "date": "2025-07-12",
+   "name": "Kimi K2 (Jul 2025)",
+   "org": "Moonshot",
+   "country": "China",
+   "eci": 141.2
   },
   {
    "date": "2025-07-25",
-   "name": "Qwen3-235B-A22B (Jul 2025)",
-   "eci": 145.8
+   "name": "Qwen3-235B-A22B-Thinking (Jul 2025)",
+   "org": "Alibaba",
+   "country": "China",
+   "eci": 143.4
+  },
+  {
+   "date": "2025-09-29",
+   "name": "DeepSeek-V3.2-Exp",
+   "org": "DeepSeek",
+   "country": "China",
+   "eci": 144.5
+  },
+  {
+   "date": "2025-11-06",
+   "name": "Kimi K2 Thinking",
+   "org": "Moonshot",
+   "country": "China",
+   "eci": 145.5
   },
   {
    "date": "2025-12-01",
-   "name": "DeepSeek-V3.2 (Thinking; Fireworks)",
-   "eci": 146.5
+   "name": "DeepSeek-V3.2",
+   "org": "DeepSeek",
+   "country": "China",
+   "eci": 146.2
   },
   {
    "date": "2026-01-27",
    "name": "Kimi K2.5",
-   "eci": 148.2
+   "org": "Moonshot",
+   "country": "China",
+   "eci": 148.8
+  },
+  {
+   "date": "2026-04-07",
+   "name": "GLM-5.1",
+   "org": "Z.ai (Zhipu AI)",
+   "country": "China",
+   "eci": 150.7
   },
   {
    "date": "2026-04-20",
    "name": "Kimi K2.6",
-   "eci": 151.6
+   "org": "Moonshot",
+   "country": "China",
+   "eci": 151.9
+  },
+  {
+   "date": "2026-06-16",
+   "name": "GLM-5.2",
+   "org": "Z.ai (Zhipu AI)",
+   "country": "China",
+   "eci": 153.1
+  },
+  {
+   "date": "2026-07-16",
+   "name": "Kimi K3",
+   "org": "Moonshot",
+   "country": "China",
+   "eci": 158.5
+  },
+  {
+   "date": "2026-10-17",
+   "name": "DeepSeek V4.1 Flash 1017",
+   "org": "DeepSeek",
+   "country": "China",
+   "eci": 159.0
+  },
+  {
+   "date": "2026-10-23",
+   "name": "Kimi K3.1 Pro",
+   "org": "Moonshot",
+   "country": "China",
+   "eci": 161.1
   }
  ],
  "closed_records": [
   {
    "date": "2023-03-14",
    "name": "GPT-4 (Mar 2023)",
-   "eci": 126.0
+   "org": "OpenAI",
+   "eci": 121.6
   },
   {
-   "date": "2024-02-15",
-   "name": "Gemini 1.5 Pro",
-   "eci": 127.8
+   "date": "2024-01-25",
+   "name": "GPT-4 Turbo (Nov 2023)",
+   "org": "OpenAI",
+   "eci": 124.8
+  },
+  {
+   "date": "2024-02-29",
+   "name": "Claude 3 Opus",
+   "org": "Anthropic",
+   "eci": 125.7
+  },
+  {
+   "date": "2024-04-09",
+   "name": "GPT-4 Turbo (Apr 2024)",
+   "org": "OpenAI",
+   "eci": 125.9
   },
   {
    "date": "2024-05-13",
    "name": "GPT-4o (May 2024)",
-   "eci": 128.9
+   "org": "OpenAI",
+   "eci": 128.1
   },
   {
    "date": "2024-06-20",
-   "name": "Claude 3.5 Sonnet (Jun 2024)",
+   "name": "Claude 3.5 Sonnet",
+   "org": "Anthropic",
    "eci": 130.0
   },
   {
    "date": "2024-09-12",
-   "name": "o1-preview",
-   "eci": 136.0
-  },
-  {
-   "date": "2024-09-12",
-   "name": "o1-mini (high)",
-   "eci": 136.7
+   "name": "o1-mini",
+   "org": "OpenAI",
+   "eci": 135.4
   },
   {
    "date": "2024-12-17",
-   "name": "o1 (high)",
-   "eci": 142.8
+   "name": "o1",
+   "org": "OpenAI",
+   "eci": 141.3
   },
   {
-   "date": "2025-03-25",
-   "name": "Gemini 2.5 Pro Exp (Mar 2025)",
-   "eci": 145.1
+   "date": "2025-03-31",
+   "name": "Gemini 2.5 Pro (Mar 2025)",
+   "org": "Google DeepMind",
+   "eci": 144.1
   },
   {
    "date": "2025-04-16",
-   "name": "o3 (medium)",
-   "eci": 147.3
+   "name": "o3",
+   "org": "OpenAI",
+   "eci": 147.0
   },
   {
-   "date": "2025-07-09",
-   "name": "Grok 4",
+   "date": "2025-06-10",
+   "name": "o3-pro",
+   "org": "OpenAI",
    "eci": 147.4
   },
   {
    "date": "2025-08-07",
-   "name": "GPT-5 (high)",
+   "name": "GPT-5",
+   "org": "OpenAI",
    "eci": 150.0
   },
   {
    "date": "2025-10-07",
    "name": "GPT-5 Pro",
-   "eci": 150.2
+   "org": "OpenAI",
+   "eci": 151.3
   },
   {
    "date": "2025-11-18",
-   "name": "Gemini 3 Pro Preview",
-   "eci": 153.4
+   "name": "Gemini 3 Pro",
+   "org": "Google DeepMind",
+   "eci": 153.0
   },
   {
    "date": "2025-12-11",
-   "name": "GPT-5.2 (high)",
-   "eci": 153.7
-  },
-  {
-   "date": "2025-12-11",
-   "name": "GPT-5.2 Pro (web)",
-   "eci": 154.2
-  },
-  {
-   "date": "2026-02-05",
-   "name": "GPT-5.3 Codex (high)",
-   "eci": 155.9
-  },
-  {
-   "date": "2026-02-19",
-   "name": "Gemini 3.1 Pro Preview",
-   "eci": 156.6
+   "name": "GPT-5.2 Pro",
+   "org": "OpenAI",
+   "eci": 157.4
   },
   {
    "date": "2026-03-05",
-   "name": "GPT-5.4 Pro (xhigh)",
-   "eci": 157.7
+   "name": "GPT-5.4 Pro",
+   "org": "OpenAI",
+   "eci": 160.3
   },
   {
    "date": "2026-04-23",
-   "name": "GPT-5.5 (low)",
-   "eci": 158.2
+   "name": "GPT-5.5 Pro",
+   "org": "OpenAI",
+   "eci": 162.8
   },
   {
-   "date": "2026-04-23",
-   "name": "GPT-5.5 Pro (xhigh)",
-   "eci": 159.3
+   "date": "2026-06-09",
+   "name": "Claude Fable 5",
+   "org": "Anthropic",
+   "eci": 164.0
+  },
+  {
+   "date": "2026-07-24",
+   "name": "Claude Opus 5",
+   "org": "Anthropic",
+   "eci": 164.4
+  },
+  {
+   "date": "2026-09-01",
+   "name": "Claude Fable 5.1",
+   "org": "Anthropic",
+   "eci": 166.4
+  },
+  {
+   "date": "2026-09-03",
+   "name": "GPT-6 Astra",
+   "org": "OpenAI",
+   "eci": 169.1
+  },
+  {
+   "date": "2026-11-09",
+   "name": "Claude Fable 5.2",
+   "org": "Anthropic",
+   "eci": 172.5
+  },
+  {
+   "date": "2026-12-11",
+   "name": "GPT-6.3 Astra",
+   "org": "OpenAI",
+   "eci": 174.7
   }
  ]
 }

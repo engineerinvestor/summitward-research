@@ -1,11 +1,14 @@
 """Best open-weight vs best closed model on Epoch's Capabilities Index (ECI).
 
-Reads data/epoch_benchmarked_models.csv (Epoch AI, CC BY 4.0, downloaded
-2026-12-20 from https://epoch.ai/data/charts/open-closed-eci-gap/benchmarked_models.csv)
-and writes output/open_closed_frontier.json: for each month, the highest ECI
-reached so far by an open-weight model and by a closed model (API or hosted
-access). Rows with no accessibility label (12 of 643) and unreleased models
-are excluded. Stdlib only.
+Reads data/epoch_eci_scores.csv (Epoch AI, CC BY 4.0, "Updated Dec. 21, 2026",
+downloaded 2026-12-20 from https://epoch.ai/data/eci_scores.csv; 273 models
+released 2023-02-24 to 2026-12-17) and writes output/open_closed_frontier.json:
+for each month, the highest ECI reached so far by an open-weight model and by a
+closed model (API or hosted access). Rows labeled "Unknown" (17) or
+"Unreleased" (2) are excluded. Stdlib only.
+
+All scores come from this one file. Epoch refits ECI as it adds models, so
+scores from its May 2026 file are not comparable with these.
 """
 
 import csv
@@ -24,9 +27,9 @@ CLOSED = {"API access", "Hosted access (no API)"}
 
 def load():
     rows = []
-    with open(HERE / "data" / "epoch_benchmarked_models.csv", newline="") as f:
+    with open(HERE / "data" / "epoch_eci_scores.csv", newline="") as f:
         for r in csv.DictReader(f):
-            if not r["ECI"] or not r["Version release date"]:
+            if not r["eci"] or not r["date"]:
                 continue
             acc = r["Model accessibility"]
             kind = "open" if acc in OPEN else "closed" if acc in CLOSED else None
@@ -34,11 +37,12 @@ def load():
                 continue
             rows.append(
                 {
-                    "date": date.fromisoformat(r["Version release date"]),
+                    "date": date.fromisoformat(r["date"]),
                     "kind": kind,
-                    "eci": float(r["ECI"]),
+                    "eci": float(r["eci"]),
                     "name": r["Display name"] or r["Model"],
                     "org": r["Organization"],
+                    "country": r["Country (of organization)"],
                 }
             )
     return sorted(rows, key=lambda r: r["date"])
@@ -68,6 +72,8 @@ def main():
     rows = load()
     op, cl = frontier(rows, "open"), frontier(rows, "closed")
     top, match, lag = lag_months(op, cl)
+    end_date = max(r["date"] for r in rows)
+    lag_at_end = match and round((end_date - match["date"]).days / 30.44, 1)
     start = date(2023, 1, 1)
     months = []
     d = start
@@ -82,15 +88,17 @@ def main():
     c = max(p["eci"] for p in cl)
     months.append({"month": end.isoformat(), "open": round(o, 1), "closed": round(c, 1)})
     out = {
-        "source": "Epoch AI, Epoch Capabilities Index, benchmarked_models.csv (CC BY 4.0), downloaded 2026-12-20",
+        "source": "Epoch AI, Epoch Capabilities Index, eci_scores.csv (CC BY 4.0), updated 2026-12-21, downloaded 2026-12-20",
         "latest_release_in_data": end.isoformat(),
         "n_models": len(rows),
         "open_record": {"name": top["name"], "org": top["org"], "date": top["date"].isoformat(), "eci": round(top["eci"], 1)},
         "first_closed_at_or_above": match and {"name": match["name"], "org": match["org"], "date": match["date"].isoformat(), "eci": round(match["eci"], 1)},
         "lag_months_at_latest_open_record": lag and round(lag, 1),
+        "lag_months_at_last_release_in_data": lag_at_end,
+        "closed_record_latest": {"name": cl[-1]["name"], "org": cl[-1]["org"], "date": cl[-1]["date"].isoformat(), "eci": round(cl[-1]["eci"], 1)},
         "series": months,
-        "open_records": [{"date": p["date"].isoformat(), "name": p["name"], "eci": round(p["eci"], 1)} for p in op],
-        "closed_records": [{"date": p["date"].isoformat(), "name": p["name"], "eci": round(p["eci"], 1)} for p in cl],
+        "open_records": [{"date": p["date"].isoformat(), "name": p["name"], "org": p["org"], "country": p["country"], "eci": round(p["eci"], 1)} for p in op],
+        "closed_records": [{"date": p["date"].isoformat(), "name": p["name"], "org": p["org"], "eci": round(p["eci"], 1)} for p in cl],
     }
     (HERE / "output" / "open_closed_frontier.json").write_text(json.dumps(out, indent=1) + "\n")
     # Compact copy for the Summitward chart (web/src/data/ai-open-closed-frontier.json).
