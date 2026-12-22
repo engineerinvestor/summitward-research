@@ -11,10 +11,10 @@ sorts every Division I school using the revenue each one reported to the
 Department of Education for 2024-25.
 
 ```
-python3 school_tiers.py path/to/instLevel.xlsx
+python3 school_tiers.py path/to/instLevel.xlsx path/to/schools.xlsx
 ```
 
-Get `instLevel.xlsx` from the zip at
+Get both files from the zip at
 https://ope.ed.gov/athletics/api/dataFiles/file?fileName=EADA_2024-2025.zip
 (public domain, 12 MB, not committed here). The script needs only the Python
 standard library.
@@ -26,6 +26,10 @@ Results, in `output/summary.json`:
 | $80 million or more (nine years) | 74 | 25.8% |
 | $50 million to under $80 million (four years) | 32 | 10.3% |
 | Under $50 million (no added floor) | 255 | 63.9% |
+
+The 255 schools with no added floor have 63.4% of women athletes, counting each
+athlete once. They also have 65.2% of roster spots outside football and men's
+basketball, where an athlete on two teams counts twice.
 
 The Act's full pay ceiling for 2026-27, $49.08 million ($21.58 million base
 plus $22.5 million for retention plus $5 million tied to other sports), is

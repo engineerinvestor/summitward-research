@@ -17,6 +17,16 @@
     "four": 10.3,
     "none": 63.9
   },
+  "women_athlete_share_pct": {
+    "nine": 26.3,
+    "four": 10.3,
+    "none": 63.4
+  },
+  "other_sport_roster_spot_share_pct": {
+    "nine": 24.8,
+    "four": 9.9,
+    "none": 65.2
+  },
   "nine_year_tier_by_class": {
     "NCAA Division I-FBS": 74,
     "NCAA Division I-FCS": 0,

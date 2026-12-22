@@ -7,9 +7,11 @@ million must do so for four years. Schools below $50 million have no such
 floor. Revenue is the figure each school reports under section 485(g) of the
 Higher Education Act, which the Department of Education publishes as EADA data.
 
-Usage:  python3 school_tiers.py path/to/instLevel.xlsx
-Get the file from
+Usage:  python3 school_tiers.py path/to/instLevel.xlsx path/to/schools.xlsx
+Both files are in
 https://ope.ed.gov/athletics/api/dataFiles/file?fileName=EADA_2024-2025.zip
+schools.xlsx has one row per school and sport. It gives the share of roster
+spots outside football and men's basketball at schools in each tier.
 
 Standard library only. Writes output/schools.csv, output/summary.json and
 output/pcsa-schools.json (the file the web tool reads).
@@ -106,15 +108,38 @@ def display_name(raw: str) -> str:
     return re.sub(r"^The (?=University|Ohio)", "", name)
 
 
-def main(path: Path) -> None:
+def pct_by_tier(counts: dict[str, int]) -> dict[str, float]:
+    total = sum(counts.values())
+    return {t: round(100 * n / total, 1) for t, n in counts.items()}
+
+
+def other_sport_spots(path: Path, tier_of: dict[str, str]) -> dict[str, int]:
+    """Roster spots outside football and men's basketball, by revenue tier.
+
+    An athlete on two teams counts twice, as in the source.
+    """
+    spots = {"nine": 0, "four": 0, "none": 0}
+    for r in read_xlsx(path):
+        t = tier_of.get(r["unitid"].split(".")[0])
+        if t is None or r["Sports"] == "Football":
+            continue
+        women = int(float(r["SUM_PARTIC_WOMEN"] or 0))
+        men = int(float(r["SUM_PARTIC_MEN"] or 0))
+        spots[t] += women + (0 if r["Sports"] == "Basketball" else men)
+    return spots
+
+
+def main(path: Path, sports_path: Path) -> None:
     conf = {i: c for c, ids in CONFERENCES.items() for i in ids.split()}
     schools = []
+    women = {"nine": 0, "four": 0, "none": 0}
     for r in read_xlsx(path):
         uid = r["unitid"].split(".")[0]
         division = RELABELED.get(uid, r["classification_name"])
         if division not in (FBS, FCS, NO_FOOTBALL):
             continue
         revenue = round(float(r["GRND_TOTAL_REVENUE"]))
+        women[tier(revenue)] += int(float(r["UNDUP_CT_PARTIC_WOMEN"] or 0))
         schools.append(
             {
                 "id": int(uid),
@@ -152,6 +177,10 @@ def main(path: Path) -> None:
             t: round(100 * sum(s["athletes"] for s in v) / athletes, 1)
             for t, v in tiers.items()
         },
+        "women_athlete_share_pct": pct_by_tier(women),
+        "other_sport_roster_spot_share_pct": pct_by_tier(
+            other_sport_spots(sports_path, {str(s["id"]): s["tier"] for s in schools})
+        ),
         "nine_year_tier_by_class": {
             c: sum(s["class_2024_25"] == c for s in tiers["nine"])
             for c in (FBS, FCS, NO_FOOTBALL)
@@ -186,4 +215,4 @@ def main(path: Path) -> None:
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]))
+    main(Path(sys.argv[1]), Path(sys.argv[2]))
