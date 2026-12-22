@@ -1,0 +1,36 @@
+{
+  "source": "EADA 2024-25 institution-level file, U.S. Department of Education",
+  "schools": 361,
+  "tiers": {
+    "nine": 74,
+    "four": 32,
+    "none": 255
+  },
+  "tier_share_pct": {
+    "nine": 20.5,
+    "four": 8.9,
+    "none": 70.6
+  },
+  "athletes": 166663,
+  "athlete_share_pct": {
+    "nine": 25.8,
+    "four": 10.3,
+    "none": 63.9
+  },
+  "nine_year_tier_by_class": {
+    "NCAA Division I-FBS": 74,
+    "NCAA Division I-FCS": 0,
+    "NCAA Division I without football": 0
+  },
+  "power_conference_schools": 67,
+  "power_conference_below_80m": 0,
+  "ceiling": 49080000,
+  "ceiling_exceeds_whole_revenue": 252,
+  "cap_exceeds_whole_revenue": 102,
+  "revenue_equals_expense": 271,
+  "ceiling_pct_of_revenue": {
+    "Ohio State University": 16.6,
+    "University of Texas at Austin": 14.3,
+    "Washington State University": 59.7
+  }
+}
