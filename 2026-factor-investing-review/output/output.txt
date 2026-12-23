@@ -39,55 +39,90 @@ VALUE BY SIZE
   em {"large_value": 13.8549, "large_growth": 5.5458, "small_value": -0.4537, "small_growth": -14.4165, "large_gap": 8.3091, "small_gap": 13.9628, "years": 35, "first_year": 1991, "years_with_wider_tilt_to_large": 14}
 
 momentum July {"us": {"ret": -12.28, "worse_months_since_1991": 6, "months": 430}, "dev": {"ret": -11.9, "worse_months_since_1991": 3, "months": 430}, "devx": {"ret": -10.14, "worse_months_since_1991": 4, "months": 430}, "em": {"ret": -16.84, "worse_months_since_1991": 0, "months": 430}}
-{"pairs": 61, "best_repeats": 10, "best_next_avg_rank": 3.0328, "positive_1964": {"SMB": [32, 62], "HML": [35, 62], "RMW": [42, 62], "CMA": [33, 62], "MOM": [44, 62]}, "positive_2007": {"SMB": [6, 19], "HML": [7, 19], "RMW": [13, 19], "CMA": [7, 19], "MOM": [11, 19]}, "all_five_positive": 4}
+{"pairs": 61, "best_repeats": 10, "times_best": {"MOM": 20, "HML": 14, "SMB": 14, "RMW": 12, "CMA": 2}, "repeats_if_shuffled": 14.1507, "chance_of_this_few": 13.04, "average_1964": {"SMB": 2.2721, "HML": 3.4456, "RMW": 3.1042, "CMA": 2.9105, "MOM": 7.0639}, "average_2007": {"SMB": -0.77, "HML": -1.7053, "RMW": 3.3879, "CMA": -0.2526, "MOM": 0.9763}, "best_next_avg_rank": 3.0328, "positive_1964": {"SMB": [32, 62], "HML": [35, 62], "RMW": [42, 62], "CMA": [33, 62], "MOM": [44, 62]}, "positive_2007": {"SMB": [6, 19], "HML": [7, 19], "RMW": [13, 19], "CMA": [7, 19], "MOM": [11, 19]}, "all_five_positive": 4}
 
 REPORT CARD  fund, months, R2 | implied, actual | gap, se, z, verdict | YTD Nov, latest
-  VTI   us    60 0.999 |   10.6   11.8 |   +1.1   0.5 +2.37 outside      |   8.63   8.88 | Mkt-RF=1.00(0.00) SMB=-0.00(0.01) HML=0.01(0.01) RMW=0.03(0.01) CMA=0.01(0.01) MOM=-0.01(0.01)
-  AVUV  us    60 0.972 |   16.7   22.2 |   +4.7   3.7 +1.26 normal error |  17.96  11.27 | Mkt-RF=1.04(0.04) SMB=0.87(0.06) HML=0.55(0.06) RMW=0.21(0.06) CMA=-0.07(0.07) MOM=-0.03(0.05)
-  DFSVX us    60 0.978 |   15.7   21.2 |   +4.7   3.0 +1.54 normal error |  17.12  10.10 | Mkt-RF=0.99(0.03) SMB=0.82(0.05) HML=0.51(0.05) RMW=0.24(0.05) CMA=-0.04(0.06) MOM=-0.02(0.04)
-  VBR   us    60 0.973 |   14.6   16.6 |   +1.9   3.0 +0.63 in line      |  16.29  12.25 | Mkt-RF=1.00(0.03) SMB=0.57(0.05) HML=0.38(0.05) RMW=0.15(0.05) CMA=-0.05(0.06) MOM=-0.02(0.04)
-  AVLV  us    51 0.956 |   16.0   25.2 |   +7.8   3.7 +2.12 outside      |  22.09  19.86 | Mkt-RF=1.01(0.04) SMB=0.13(0.07) HML=0.32(0.07) RMW=0.08(0.07) CMA=0.12(0.09) MOM=-0.01(0.05)
-  DFUV  us    43 0.959 |   16.5   23.2 |   +5.8   3.6 +1.62 normal error |  20.15  18.33 | Mkt-RF=0.89(0.04) SMB=0.13(0.08) HML=0.51(0.08) RMW=0.07(0.08) CMA=0.08(0.09) MOM=-0.07(0.05)
-  DFAC  us    54 0.995 |   12.3   14.2 |   +1.7   1.2 +1.39 normal error |  11.09  10.06 | Mkt-RF=0.99(0.01) SMB=0.18(0.02) HML=0.11(0.02) RMW=0.10(0.02) CMA=0.05(0.03) MOM=0.00(0.02)
-  VLUE  us    60 0.921 |   17.8   44.0 |  +23.1   4.8 +4.80 outside      |  35.11  36.77 | Mkt-RF=0.98(0.05) SMB=0.07(0.08) HML=0.41(0.07) RMW=-0.04(0.08) CMA=0.16(0.10) MOM=-0.15(0.06)
-  MTUM  us    60 0.885 |   14.4   14.0 |   +1.6   5.9 +0.27 in line      |   4.38   8.45 | Mkt-RF=1.08(0.06) SMB=-0.08(0.10) HML=0.03(0.09) RMW=-0.09(0.10) CMA=0.01(0.12) MOM=0.50(0.07)
-  QUAL  us    60 0.970 |    8.0   12.7 |   +4.2   2.8 +1.49 normal error |  10.57   9.46 | Mkt-RF=1.03(0.03) SMB=-0.12(0.05) HML=-0.01(0.04) RMW=0.22(0.05) CMA=-0.00(0.06) MOM=-0.03(0.03)
-  VEA   devx  60 0.990 |    8.7   12.2 |   +3.3   1.6 +2.11 outside      |   8.32   7.56 | Mkt-RF=1.03(0.02) SMB=-0.22(0.05) HML=-0.04(0.04) RMW=-0.11(0.07) CMA=0.01(0.08) MOM=-0.04(0.03)
-  AVDV  devx  60 0.969 |   14.4   14.0 |   -0.0   2.8 -0.01 in line      |   8.57   9.38 | Mkt-RF=1.15(0.04) SMB=0.54(0.09) HML=0.38(0.08) RMW=0.25(0.13) CMA=0.05(0.14) MOM=-0.01(0.06)
-  DISV  devx  45 0.974 |   15.5   14.1 |   -1.3   3.0 -0.42 in line      |   8.82   7.76 | Mkt-RF=1.15(0.04) SMB=0.28(0.10) HML=0.46(0.10) RMW=0.10(0.16) CMA=0.12(0.17) MOM=-0.15(0.08)
-  AVIV  devx  50 0.980 |   15.0   13.1 |   -2.0   2.4 -0.83 in line      |   9.71   8.29 | Mkt-RF=1.06(0.03) SMB=-0.27(0.08) HML=0.50(0.07) RMW=-0.03(0.12) CMA=-0.21(0.12) MOM=-0.11(0.06)
-  DFIV  devx  51 0.976 |   18.4   15.4 |   -3.0   2.6 -1.17 normal error |  11.81   9.84 | Mkt-RF=1.07(0.03) SMB=-0.29(0.08) HML=0.67(0.08) RMW=-0.01(0.13) CMA=-0.14(0.13) MOM=-0.04(0.06)
-  VWO   em    60 0.946 |    5.6    3.6 |   -2.8   3.7 -0.75 in line      |   2.70   0.74 | Mkt-RF=0.92(0.04) SMB=-0.07(0.09) HML=-0.14(0.07) RMW=-0.02(0.11) CMA=0.03(0.11) MOM=-0.16(0.05)
-  AVEM  em    60 0.964 |    9.3   13.2 |   +3.3   3.3 +0.99 in line      |   9.52   7.65 | Mkt-RF=1.09(0.04) SMB=0.08(0.08) HML=0.02(0.07) RMW=0.23(0.10) CMA=0.05(0.10) MOM=-0.11(0.05)
-  AVES  em    50 0.950 |    7.5    5.3 |   -2.1   4.1 -0.52 in line      |   2.27   0.64 | Mkt-RF=1.16(0.05) SMB=0.36(0.12) HML=0.22(0.09) RMW=0.26(0.14) CMA=0.31(0.13) MOM=-0.18(0.07)
-  DFEV  em    44 0.957 |   12.8   19.5 |   +6.0   3.7 +1.64 normal error |  14.06  12.44 | Mkt-RF=1.05(0.05) SMB=0.05(0.12) HML=0.23(0.09) RMW=0.21(0.15) CMA=0.22(0.13) MOM=-0.08(0.07)
-  VT    dev   60 0.993 |   10.1   11.1 |   +1.0   1.2 +0.84 in line      |   7.91   7.59 | Mkt-RF=0.99(0.01) SMB=-0.07(0.03) HML=-0.03(0.03) RMW=-0.06(0.04) CMA=0.06(0.04) MOM=-0.05(0.02)
-  AVGE  dev   39 0.984 |   13.6   15.7 |   +1.8   2.0 +0.90 in line      |  12.31  10.77 | Mkt-RF=1.09(0.03) SMB=-0.02(0.07) HML=0.33(0.06) RMW=-0.08(0.09) CMA=-0.09(0.09) MOM=-0.05(0.04)
-  AVGV  dev   30 0.973 |   17.5   18.3 |   +0.6   3.0 +0.21 not graded   |  14.92  12.25 | Mkt-RF=1.07(0.05) SMB=0.19(0.11) HML=0.53(0.09) RMW=-0.05(0.13) CMA=-0.06(0.14) MOM=0.01(0.09)
+  VTI   us    60 0.999 |   10.6   11.8 |   +1.2   0.5 +2.31 outside      |   8.63   8.88 | Mkt-RF=1.00(0.00) SMB=-0.00(0.01) HML=0.01(0.01) RMW=0.03(0.01) CMA=0.01(0.01) MOM=-0.01(0.01)
+  AVUV  us    60 0.972 |   16.7   22.2 |   +5.5   4.4 +1.25 normal error |  17.96  11.27 | Mkt-RF=1.04(0.04) SMB=0.87(0.06) HML=0.55(0.06) RMW=0.21(0.06) CMA=-0.07(0.07) MOM=-0.03(0.05)
+  DFSVX us    60 0.978 |   15.7   21.2 |   +5.5   3.6 +1.54 normal error |  17.12  10.10 | Mkt-RF=0.99(0.03) SMB=0.82(0.05) HML=0.51(0.05) RMW=0.24(0.05) CMA=-0.04(0.06) MOM=-0.02(0.04)
+  VBR   us    60 0.973 |   14.6   16.6 |   +2.0   3.5 +0.58 in line      |  16.29  12.25 | Mkt-RF=1.00(0.03) SMB=0.57(0.05) HML=0.38(0.05) RMW=0.15(0.05) CMA=-0.05(0.06) MOM=-0.02(0.04)
+  AVLV  us    51 0.956 |   16.0   25.2 |   +9.1   4.4 +2.06 outside      |  22.09  19.86 | Mkt-RF=1.01(0.04) SMB=0.13(0.07) HML=0.32(0.07) RMW=0.08(0.07) CMA=0.12(0.09) MOM=-0.01(0.05)
+  DFUV  us    43 0.959 |   16.5   23.2 |   +6.7   4.3 +1.56 normal error |  20.15  18.33 | Mkt-RF=0.89(0.04) SMB=0.13(0.08) HML=0.51(0.08) RMW=0.07(0.08) CMA=0.08(0.09) MOM=-0.07(0.05)
+  DFAC  us    54 0.995 |   12.3   14.2 |   +1.9   1.4 +1.38 normal error |  11.09  10.06 | Mkt-RF=0.99(0.01) SMB=0.18(0.02) HML=0.11(0.02) RMW=0.10(0.02) CMA=0.05(0.03) MOM=0.00(0.02)
+  VLUE  us    60 0.921 |   17.8   44.0 |  +26.1   6.5 +4.00 outside      |  35.11  36.77 | Mkt-RF=0.98(0.05) SMB=0.07(0.08) HML=0.41(0.07) RMW=-0.04(0.08) CMA=0.16(0.10) MOM=-0.15(0.06)
+  MTUM  us    60 0.885 |   14.4   14.0 |   -0.5   6.7 -0.07 in line      |   4.38   8.45 | Mkt-RF=1.08(0.06) SMB=-0.08(0.10) HML=0.03(0.09) RMW=-0.09(0.10) CMA=0.01(0.12) MOM=0.50(0.07)
+  QUAL  us    60 0.970 |    8.0   12.7 |   +4.7   3.1 +1.53 normal error |  10.57   9.46 | Mkt-RF=1.03(0.03) SMB=-0.12(0.05) HML=-0.01(0.04) RMW=0.22(0.05) CMA=-0.00(0.06) MOM=-0.03(0.03)
+  VEA   devx  60 0.990 |    8.7   12.2 |   +3.5   1.8 +2.01 outside      |   8.32   7.56 | Mkt-RF=1.03(0.02) SMB=-0.22(0.05) HML=-0.04(0.04) RMW=-0.11(0.07) CMA=0.01(0.08) MOM=-0.04(0.03)
+  AVDV  devx  60 0.969 |   14.4   14.0 |   -0.4   3.2 -0.11 in line      |   8.57   9.38 | Mkt-RF=1.15(0.04) SMB=0.54(0.09) HML=0.38(0.08) RMW=0.25(0.13) CMA=0.05(0.14) MOM=-0.01(0.06)
+  DISV  devx  45 0.974 |   15.5   14.1 |   -1.3   3.4 -0.40 in line      |   8.82   7.76 | Mkt-RF=1.15(0.04) SMB=0.28(0.10) HML=0.46(0.10) RMW=0.10(0.16) CMA=0.12(0.17) MOM=-0.15(0.08)
+  AVIV  devx  51 0.980 |   15.1   13.1 |   -2.0   2.7 -0.74 in line      |   9.71   8.29 | Mkt-RF=1.06(0.03) SMB=-0.27(0.08) HML=0.50(0.07) RMW=-0.03(0.12) CMA=-0.21(0.12) MOM=-0.10(0.06)
+  DFIV  devx  51 0.976 |   18.4   15.4 |   -3.0   3.0 -1.00 normal error |  11.81   9.84 | Mkt-RF=1.07(0.03) SMB=-0.29(0.08) HML=0.67(0.08) RMW=-0.01(0.13) CMA=-0.14(0.13) MOM=-0.04(0.06)
+  VWO   em    60 0.946 |    5.6    3.6 |   -2.0   3.7 -0.54 in line      |   2.70   0.74 | Mkt-RF=0.92(0.04) SMB=-0.07(0.09) HML=-0.14(0.07) RMW=-0.02(0.11) CMA=0.03(0.11) MOM=-0.16(0.05)
+  AVEM  em    60 0.964 |    9.3   13.2 |   +3.8   3.6 +1.07 normal error |   9.52   7.65 | Mkt-RF=1.09(0.04) SMB=0.08(0.08) HML=0.02(0.07) RMW=0.23(0.10) CMA=0.05(0.10) MOM=-0.11(0.05)
+  AVES  em    51 0.950 |    7.4    5.3 |   -2.1   4.3 -0.49 in line      |   2.27   0.64 | Mkt-RF=1.16(0.05) SMB=0.37(0.12) HML=0.22(0.09) RMW=0.26(0.13) CMA=0.31(0.13) MOM=-0.18(0.07)
+  DFEV  em    44 0.957 |   12.8   19.5 |   +6.7   4.1 +1.62 normal error |  14.06  12.44 | Mkt-RF=1.05(0.05) SMB=0.05(0.12) HML=0.23(0.09) RMW=0.21(0.15) CMA=0.22(0.13) MOM=-0.08(0.07)
+  VT    dev   60 0.993 |   10.1   11.1 |   +1.0   1.3 +0.74 in line      |   7.91   7.59 | Mkt-RF=0.99(0.01) SMB=-0.07(0.03) HML=-0.03(0.03) RMW=-0.06(0.04) CMA=0.06(0.04) MOM=-0.05(0.02)
+  AVGE  dev   39 0.984 |   13.6   15.7 |   +2.1   2.2 +0.92 in line      |  12.31  10.77 | Mkt-RF=1.09(0.03) SMB=-0.02(0.07) HML=0.33(0.06) RMW=-0.08(0.09) CMA=-0.09(0.09) MOM=-0.05(0.04)
+  AVGV  dev   30 0.973 |   17.5   18.3 |   +0.8   3.4 +0.23 not graded   |  14.92  12.25 | Mkt-RF=1.07(0.05) SMB=0.19(0.11) HML=0.53(0.09) RMW=-0.05(0.13) CMA=-0.06(0.14) MOM=0.01(0.09)
+
+FIRST EDITION'S MEASURE (monthly differences summed)
+  VTI     +1.1   0.5 +2.37 outside
+  AVUV    +4.7   3.7 +1.26 normal error
+  DFSVX   +4.7   3.0 +1.54 normal error
+  VBR     +1.9   3.0 +0.63 in line
+  AVLV    +7.8   3.7 +2.12 outside
+  DFUV    +5.8   3.6 +1.62 normal error
+  DFAC    +1.7   1.2 +1.39 normal error
+  VLUE   +23.1   4.8 +4.80 outside
+  MTUM    +1.6   5.9 +0.27 in line
+  QUAL    +4.2   2.8 +1.49 normal error
+  VEA     +3.3   1.6 +2.11 outside
+  AVDV    -0.0   2.8 -0.01 in line
+  DISV    -1.3   3.0 -0.42 in line
+  AVIV    -2.0   2.4 -0.85 in line
+  DFIV    -3.0   2.6 -1.17 normal error
+  VWO     -2.8   3.7 -0.75 in line
+  AVEM    +3.3   3.3 +0.99 in line  <- verdict differs
+  AVES    -2.1   4.1 -0.52 in line
+  DFEV    +6.0   3.7 +1.64 normal error
+  VT      +1.0   1.2 +0.84 in line
+  AVGE    +1.8   2.0 +0.90 in line
+  AVGV    +0.6   3.0 +0.21 not graded
+
+OTHER WINDOWS, standard errors
+  36 months: VTI=+2.00 AVUV=+2.21 DFSVX=+2.24 VBR=+0.83 AVLV=+2.64 DFUV=+1.75 DFAC=+1.42 VLUE=+3.89 MTUM=-0.69 QUAL=+1.47 VEA=+1.84 AVDV=-0.53 DISV=-0.75 AVIV=-0.65 DFIV=-1.63 VWO=-0.27 AVEM=+0.77 AVES=+0.06 DFEV=+1.24 VT=+1.39 AVGE=+1.11
+  48 months: VTI=+2.08 AVUV=+1.27 DFSVX=+1.49 VBR=+0.44 AVLV=+2.03 DFUV=+1.56 DFAC=+1.45 VLUE=+4.20 MTUM=-0.13 QUAL=+1.40 VEA=+1.83 AVDV=-0.05 DISV=-0.40 AVIV=-0.78 DFIV=-1.03 VWO=-0.34 AVEM=+0.84 AVES=-0.55 DFEV=+1.62 VT=+0.97 AVGE=+0.92
+  60 months: VTI=+2.31 AVUV=+1.25 DFSVX=+1.54 VBR=+0.58 AVLV=+2.06 DFUV=+1.56 DFAC=+1.38 VLUE=+4.00 MTUM=-0.07 QUAL=+1.53 VEA=+2.01 AVDV=-0.11 DISV=-0.40 AVIV=-0.74 DFIV=-1.00 VWO=-0.54 AVEM=+1.07 AVES=-0.49 DFEV=+1.62 VT=+0.74 AVGE=+0.92
+
+AGAINST A MARKET FUND {"AVUV vs VTI": {"gap": 3.8151, "z": 0.8837}, "DFSVX vs VTI": {"gap": 3.8581, "z": 1.1251}, "VBR vs VTI": {"gap": 0.4918, "z": 0.1532}, "AVLV vs VTI": {"gap": 7.3141, "z": 1.7415}, "DFUV vs VTI": {"gap": 5.3577, "z": 1.3725}, "DFAC vs VTI": {"gap": 0.7377, "z": 0.5811}, "VLUE vs VTI": {"gap": 25.1695, "z": 4.1508}, "MTUM vs VTI": {"gap": -1.1605, "z": -0.1826}, "QUAL vs VTI": {"gap": 3.1047, "z": 1.1608}, "AVDV vs VEA": {"gap": -3.745, "z": -1.3821}, "DISV vs VEA": {"gap": -5.2104, "z": -1.9189}, "AVIV vs VEA": {"gap": -5.6391, "z": -2.7552}, "DFIV vs VEA": {"gap": -6.9976, "z": -3.1157}, "VEA vs IDEV": {"gap": 3.0119, "z": 3.1018}, "AVDV vs IDEV": {"gap": -0.7153, "z": -0.266}, "DISV vs IDEV": {"gap": -1.7581, "z": -0.6764}, "AVIV vs IDEV": {"gap": -2.2934, "z": -1.1424}, "DFIV vs IDEV": {"gap": -3.4736, "z": -1.6806}}
+VTI MINUS FRENCH'S MARKET {"2013": -1.727, "2014": 0.8025, "2015": 0.1173, "2016": -0.7353, "2017": -1.1056, "2018": -0.198, "2019": 0.0917, "2020": -3.0625, "2021": 1.6869, "2022": 0.2942, "2023": -0.6657, "2024": -1.3317, "2025": -0.4816}
 
 RERUN WITH VALUE SPLIT BY SIZE (after the fact)
-  VTI   hml_large=0.02 hml_small=-0.01 implied=10.77 actual=11.78 gap=0.95 se=0.45 z=2.11
-  AVUV  hml_large=0.26 hml_small=0.30 implied=16.49 actual=22.19 gap=4.85 se=3.79 z=1.28
-  DFSVX hml_large=0.25 hml_small=0.25 implied=15.69 actual=21.19 gap=4.70 se=3.11 z=1.51
-  VBR   hml_large=0.30 hml_small=0.02 implied=16.11 actual=16.65 gap=0.45 se=2.83 z=0.16
-  AVLV  hml_large=0.29 hml_small=-0.01 implied=17.26 actual=25.19 gap=6.64 se=3.54 z=1.87
-  DFUV  hml_large=0.44 hml_small=-0.02 implied=18.12 actual=23.19 gap=4.18 se=3.07 z=1.36
-  DFAC  hml_large=0.11 hml_small=-0.01 implied=12.79 actual=14.20 gap=1.22 se=1.13 z=1.08
-  VLUE  hml_large=0.24 hml_small=0.16 implied=18.25 actual=43.96 gap=22.70 se=4.91 z=4.62
-  MTUM  hml_large=0.20 hml_small=-0.28 implied=17.39 actual=13.95 gap=-0.87 se=5.61 z=-0.16
-  QUAL  hml_large=0.04 hml_small=-0.07 implied=8.56 actual=12.70 gap=3.64 se=2.82 z=1.29
+  VTI   hml_large=0.02 hml_small=-0.01 implied=10.77 actual=11.78 gap=1.02 se=0.50 z=2.05
+  AVUV  hml_large=0.26 hml_small=0.30 implied=16.49 actual=22.19 gap=5.71 se=4.51 z=1.27
+  DFSVX hml_large=0.25 hml_small=0.25 implied=15.69 actual=21.19 gap=5.51 se=3.64 z=1.51
+  VBR   hml_large=0.30 hml_small=0.02 implied=16.11 actual=16.65 gap=0.54 se=3.26 z=0.16
+  AVLV  hml_large=0.29 hml_small=-0.01 implied=17.26 actual=25.19 gap=7.93 se=4.32 z=1.83
+  DFUV  hml_large=0.44 hml_small=-0.02 implied=18.12 actual=23.19 gap=5.07 se=3.72 z=1.36
+  DFAC  hml_large=0.11 hml_small=-0.01 implied=12.79 actual=14.20 gap=1.40 se=1.27 z=1.11
+  VLUE  hml_large=0.24 hml_small=0.16 implied=18.25 actual=43.96 gap=25.71 se=6.72 z=3.83
+  MTUM  hml_large=0.20 hml_small=-0.28 implied=17.39 actual=13.95 gap=-3.44 se=6.63 z=-0.52
+  QUAL  hml_large=0.04 hml_small=-0.07 implied=8.56 actual=12.70 gap=4.14 se=3.11 z=1.33
 
 OUTLIER CHECKS (after the fact)
-  micron_check {"VLUE": {"days": 209, "slope_on_mu_minus_vti": 0.1501, "slope_se": 0.0079, "r2": 0.6352, "mu_minus_vti_sum": 130.3222, "slope_times_sum": 19.5671, "fund_minus_vti_sum": 26.5142}, "AVLV": {"days": 209, "slope_on_mu_minus_vti": -0.0065, "slope_se": 0.0071, "r2": 0.004, "mu_minus_vti_sum": 130.3222, "slope_times_sum": -0.8423, "fund_minus_vti_sum": 11.1785}, "DFUV": {"days": 209, "slope_on_mu_minus_vti": -0.0118, "slope_se": 0.0071, "r2": 0.0132, "mu_minus_vti_sum": 130.3222, "slope_times_sum": -1.5396, "fund_minus_vti_sum": 9.521}, "MU_ytd_factors": 210.2318}
+  micron_check {"VLUE": {"days": 209, "slope_on_mu_minus_vti": 0.1501, "slope_se": 0.0079, "r2": 0.6352, "mu_minus_vti_sum": 130.3222, "slope_times_sum": 19.5671, "fund_minus_vti_sum": 26.5142}, "AVLV": {"days": 209, "slope_on_mu_minus_vti": -0.0065, "slope_se": 0.0071, "r2": 0.004, "mu_minus_vti_sum": 130.3222, "slope_times_sum": -0.8423, "fund_minus_vti_sum": 11.1785}, "DFUV": {"days": 209, "slope_on_mu_minus_vti": -0.0118, "slope_se": 0.0071, "r2": 0.0132, "mu_minus_vti_sum": 130.3222, "slope_times_sum": -1.5396, "fund_minus_vti_sum": 9.521}, "MU_ytd_factors": 210.2318, "MU_gap_summed": 140.9479, "share_of_VLUE_gap": 91.603}
   korea_check {"vea_korea_sep30": 9.2, "vea_korea_start_estimate": 5.5836, "ewy_ytd_factors": 57.2619, "contribution_estimate": 3.1973, "vea_ytd_factors": 12.2123, "vea_without_korea_estimate": 9.5482}
+  em_check {"stocks_usd": {"SK hynix": 134.087, "Samsung Electronics": 101.6719}, "funds": {"AVEM": {"korea_sep30": 20.54, "avg_cap_bn": 443.0, "korea_start_estimate": 13.5129, "without_korea_estimate": 6.2718, "two_chip_makers_points": 6.3192}, "DFEV": {"korea_sep30": 21.16, "avg_cap_bn": 146.6, "two_chip_makers_points": 4.7653}, "AVES": {"korea_sep30": 20.65, "avg_cap_bn": 18.1}}}
 
-CALIBRATION {"misses_by_year": {"2020": 7, "2021": 1, "2022": 1, "2023": 1, "2025": 1}, "fund_years_2020": 16, "fund_years": 142, "funds": 24, "within_1": 61.9718, "within_2": 92.2535, "median_abs_gap": 2.5217, "by_year_within_2": {"2018": 100.0, "2019": 100.0, "2020": 56.25, "2021": 93.75, "2022": 93.75, "2023": 94.7368, "2024": 100.0, "2025": 95.8333}}
+CALIBRATION, SAME MONTHS {"months": 10, "fund_years": 142, "funds": 24, "within_1": 63.3803, "within_2": 93.662, "median_abs_gap": 2.0849, "largest_abs_z": 5.6833, "outside_by_year": {"2018": 0, "2019": 0, "2020": 7, "2021": 0, "2022": 1, "2023": 0, "2024": 0, "2025": 1}, "graded_by_year": {"2018": 16, "2019": 16, "2020": 16, "2021": 16, "2022": 16, "2023": 19, "2024": 19, "2025": 24}}
+FULL YEARS {"months": 12, "fund_years": 142, "funds": 24, "within_1": 61.2676, "within_2": 92.9577, "median_abs_gap": 2.6691, "largest_abs_z": 4.9429, "outside_by_year": {"2018": 0, "2019": 0, "2020": 7, "2021": 1, "2022": 0, "2023": 1, "2024": 0, "2025": 1}, "graded_by_year": {"2018": 16, "2019": 16, "2020": 16, "2021": 16, "2022": 16, "2023": 19, "2024": 19, "2025": 24}}
+CHANCE {"count": 4, "normal": 11.9275, "normal_widened_by": 1.1067, "blocks": 4.075, "block_months_available": 39}
 
 STACKED
-  RSST {"core": "SPY", "core_name": "U.S. stocks", "layer": "Trend following", "ytd_nov": 14.321, "core_ytd_nov": 8.3194, "ytd_latest": 16.6138, "core_ytd_latest": 8.454, "issuer_nav_ytd_nov": 14.37, "first_full_month": "2023-10", "by_year": {"2023": {"fund": 3.6809, "core": 11.6404, "months": 3}, "2024": {"fund": 18.3727, "core": 24.8854, "months": 12}, "2025": {"fund": 19.9349, "core": 17.715, "months": 12}, "2026": {"fund": 14.321, "core": 8.3194, "months": 11}}, "layer_ref": "DBMF", "layer_corr": 0.8295, "layer_months": 38}
-  RSSB {"core": "VT", "core_name": "Global stocks", "layer": "Treasury futures", "ytd_nov": 2.8627, "core_ytd_nov": 7.9065, "ytd_latest": 2.027, "core_ytd_latest": 7.5866, "issuer_nav_ytd_nov": 3.03, "first_full_month": "2024-01", "by_year": {"2024": {"fund": 10.7376, "core": 16.4913, "months": 12}, "2025": {"fund": 25.044, "core": 22.4287, "months": 12}, "2026": {"fund": 2.8627, "core": 7.9065, "months": 11}}, "layer_ref": "IEF", "layer_corr": 0.9785, "layer_months": 35}
-  RSSY {"core": "SPY", "core_name": "U.S. stocks", "layer": "Futures carry", "ytd_nov": 29.6354, "core_ytd_nov": 8.3194, "ytd_latest": 32.4479, "core_ytd_latest": 8.454, "issuer_nav_ytd_nov": 28.53, "first_full_month": "2024-06", "by_year": {"2024": {"fund": 1.146, "core": 12.2061, "months": 7}, "2025": {"fund": -3.5338, "core": 17.715, "months": 12}, "2026": {"fund": 29.6354, "core": 8.3194, "months": 11}}}
-  RSSX {"core": "SPY", "core_name": "U.S. stocks", "layer": "Gold and bitcoin", "ytd_nov": -18.8605, "core_ytd_nov": 8.3194, "ytd_latest": -25.9725, "core_ytd_latest": 8.454, "issuer_nav_ytd_nov": -18.88, "first_full_month": "2025-07", "by_year": {"2025": {"fund": 23.4523, "core": 10.9984, "months": 6}, "2026": {"fund": -18.8605, "core": 8.3194, "months": 11}}}
+  RSST {"core": "SPY", "core_name": "U.S. stocks", "layer": "Trend following", "ytd_nov": 14.321, "core_ytd_nov": 8.3194, "ytd_latest": 16.6138, "core_ytd_latest": 8.454, "issuer_nav_ytd_nov": 14.37, "first_full_month": "2023-10", "by_year": {"2023": {"fund": 3.6809, "core": 11.6404, "months": 3}, "2024": {"fund": 18.3727, "core": 24.8854, "months": 12}, "2025": {"fund": 19.9349, "core": 17.715, "months": 12}, "2026": {"fund": 14.321, "core": 8.3194, "months": 11}}, "layer_ref": "DBMF", "layer_corr": 0.8295, "layer_months": 38, "homemade": {"SPY+DBMF": {"2024": 26.4581, "2025": 27.592, "2026": 20.0582, "autumn": -16.671}, "SPY+KMLM": {"2024": 16.6814, "2025": 9.3383, "2026": 18.0624, "autumn": -19.8306}, "SPY+CTA": {"2024": 47.5848, "2025": 13.7521, "2026": 4.1153, "autumn": -26.2898}}, "layer_return_2026": {"RSST": 9.627, "RSBT": 9.9871}, "autumn_drop": {"fund": -15.4778, "core": -11.6187}}
+  RSSB {"core": "VT", "core_name": "Global stocks", "layer": "Treasury futures", "ytd_nov": 2.8627, "core_ytd_nov": 7.9065, "ytd_latest": 2.027, "core_ytd_latest": 7.5866, "issuer_nav_ytd_nov": 3.03, "first_full_month": "2024-01", "by_year": {"2024": {"fund": 10.7376, "core": 16.4913, "months": 12}, "2025": {"fund": 25.044, "core": 22.4287, "months": 12}, "2026": {"fund": 2.8627, "core": 7.9065, "months": 11}}, "layer_ref": "IEF", "layer_corr": 0.9785, "layer_months": 35, "homemade": {"VT+IEF": {"2024": 9.905, "2025": 27.0556, "2026": 2.6669, "autumn": -8.0064}}, "autumn_drop": {"fund": -8.7028, "core": -11.0703}}
+  RSSY {"core": "SPY", "core_name": "U.S. stocks", "layer": "Futures carry", "ytd_nov": 29.6354, "core_ytd_nov": 8.3194, "ytd_latest": 32.4479, "core_ytd_latest": 8.454, "issuer_nav_ytd_nov": 28.53, "first_full_month": "2024-06", "by_year": {"2024": {"fund": 1.146, "core": 12.2061, "months": 7}, "2025": {"fund": -3.5338, "core": 17.715, "months": 12}, "2026": {"fund": 29.6354, "core": 8.3194, "months": 11}}, "layer_return_2026": {"RSSY": 22.59, "RSBY": 21.8363}, "autumn_drop": {"fund": -12.8757, "core": -11.6187}}
+  RSSX {"core": "SPY", "core_name": "U.S. stocks", "layer": "Gold and bitcoin", "ytd_nov": -18.8605, "core_ytd_nov": 8.3194, "ytd_latest": -25.9725, "core_ytd_latest": 8.454, "issuer_nav_ytd_nov": -18.88, "first_full_month": "2025-06", "by_year": {"2025": {"fund": 29.8943, "core": 16.703, "months": 7}, "2026": {"fund": -18.8605, "core": 8.3194, "months": 11}}, "autumn_drop": {"fund": -34.8013, "core": -11.6187}}
 
 ASSETS
   VT   World stocks                  7.91    7.59
@@ -126,3 +161,5 @@ ISSUER CHECK (Yahoo market price vs. issuer NAV, YTD Nov 30)
   RSSY    29.64   28.53  +1.11
   RSSX   -18.86  -18.88  +0.02
   DBMF    14.94   14.77  +0.17
+  KMLM    12.22   12.15  +0.07
+  CTA     -1.91   -1.97  +0.06
