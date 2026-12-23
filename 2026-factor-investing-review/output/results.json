@@ -1,0 +1,2027 @@
+{
+ "meta": {
+  "latest_close": "2026-12-21",
+  "factor_months": 10,
+  "factor_through": "2026-10",
+  "vintages": {
+   "us": "202610",
+   "dev": "202610",
+   "devx": "202610",
+   "em": "202610"
+  },
+  "hist_start": 1991,
+  "distributions_added": [
+   "AVUV 2026-12-16 $0.5969",
+   "AVDV 2026-12-16 $0.9047",
+   "AVES 2026-12-16 $0.3686",
+   "AVLV 2026-12-16 $0.3604",
+   "AVGV 2026-12-18 $0.42",
+   "AVGE 2026-12-18 $0.4546",
+   "AVIV 2026-12-16 $0.4025",
+   "AVEM 2026-12-16 $0.5605",
+   "DFAC 2026-12-10 $0.1296",
+   "DFSVX 2026-12-15 $0.29037",
+   "VT 2026-12-18 $1.1642",
+   "VEA 2026-12-18 $1.2198",
+   "VWO 2026-12-18 $1.0648",
+   "BND 2026-12-17 $0.264"
+  ]
+ },
+ "factors": {
+  "us": {
+   "Mkt-RF": {
+    "ytd": 7.4326,
+    "pct": 51.4286,
+    "years": 35,
+    "monthly": [
+     1.12,
+     -1.1,
+     -5.18,
+     10.09,
+     4.97,
+     -0.89,
+     -1.61,
+     2.91,
+     -0.95,
+     -1.37
+    ]
+   },
+   "SMB": {
+    "ytd": 2.52,
+    "pct": 71.4286,
+    "years": 35,
+    "monthly": [
+     2.83,
+     0.69,
+     0.41,
+     0.09,
+     -2.99,
+     4.42,
+     0.32,
+     -0.76,
+     -4.42,
+     2.21
+    ]
+   },
+   "HML": {
+    "ytd": 10.6227,
+    "pct": 82.8571,
+    "years": 35,
+    "monthly": [
+     3.84,
+     2.09,
+     3.36,
+     -1.48,
+     -1.99,
+     3.18,
+     2.54,
+     -3.07,
+     -1.76,
+     3.78
+    ]
+   },
+   "RMW": {
+    "ytd": -11.0999,
+    "pct": 5.7143,
+    "years": 35,
+    "monthly": [
+     0.88,
+     2.2,
+     -2.12,
+     -5.37,
+     -9.28,
+     -5.54,
+     10.65,
+     -4.14,
+     -3.14,
+     5.74
+    ]
+   },
+   "CMA": {
+    "ytd": 12.8234,
+    "pct": 91.4286,
+    "years": 35,
+    "monthly": [
+     2.18,
+     5.13,
+     -0.03,
+     -3.88,
+     -1.06,
+     3.97,
+     2.01,
+     -1.95,
+     0.99,
+     5.19
+    ]
+   },
+   "MOM": {
+    "ytd": 3.7823,
+    "pct": 45.7143,
+    "years": 35,
+    "monthly": [
+     4.94,
+     1.31,
+     1.25,
+     9.55,
+     1.35,
+     5.09,
+     -12.28,
+     -5.94,
+     6.72,
+     -6.16
+    ]
+   }
+  },
+  "dev": {
+   "Mkt-RF": {
+    "ytd": 6.6968,
+    "pct": 48.5714,
+    "years": 35,
+    "monthly": [
+     2.12,
+     1.05,
+     -6.74,
+     8.82,
+     4.12,
+     -0.98,
+     -0.51,
+     2.48,
+     -1.94,
+     -1.16
+    ]
+   },
+   "SMB": {
+    "ytd": 4.4244,
+    "pct": 77.1429,
+    "years": 35,
+    "monthly": [
+     2.95,
+     2.29,
+     -1.98,
+     0.84,
+     -0.69,
+     0.1,
+     1.98,
+     1.11,
+     -2.76,
+     0.65
+    ]
+   },
+   "HML": {
+    "ytd": 11.2749,
+    "pct": 85.7143,
+    "years": 35,
+    "monthly": [
+     5.03,
+     5.55,
+     1.87,
+     -4.12,
+     -1.49,
+     2.07,
+     3.38,
+     -1.9,
+     -0.17,
+     0.95
+    ]
+   },
+   "RMW": {
+    "ytd": -4.279,
+    "pct": 8.5714,
+    "years": 35,
+    "monthly": [
+     -0.99,
+     0.07,
+     -0.42,
+     -1.9,
+     -3.19,
+     -3.59,
+     4.76,
+     -1.34,
+     -0.9,
+     3.45
+    ]
+   },
+   "CMA": {
+    "ytd": 14.1879,
+    "pct": 85.7143,
+    "years": 35,
+    "monthly": [
+     2.88,
+     5.16,
+     0.13,
+     -2.71,
+     -0.62,
+     4.51,
+     1.87,
+     -2.54,
+     -0.2,
+     5.28
+    ]
+   },
+   "MOM": {
+    "ytd": 2.0165,
+    "pct": 31.4286,
+    "years": 35,
+    "monthly": [
+     4.59,
+     2.63,
+     -0.83,
+     10.28,
+     2.06,
+     2.62,
+     -11.9,
+     -2.31,
+     5.63,
+     -8.73
+    ]
+   }
+  },
+  "devx": {
+   "Mkt-RF": {
+    "ytd": 5.7168,
+    "pct": 54.2857,
+    "years": 35,
+    "monthly": [
+     3.88,
+     4.88,
+     -9.54,
+     6.66,
+     2.89,
+     -1.39,
+     2.02,
+     1.91,
+     -3.67,
+     -1.03
+    ]
+   },
+   "SMB": {
+    "ytd": -1.3222,
+    "pct": 34.2857,
+    "years": 35,
+    "monthly": [
+     1.08,
+     0.04,
+     -0.71,
+     0.66,
+     -0.61,
+     -4.2,
+     1.09,
+     2.76,
+     0.79,
+     -2.06
+    ]
+   },
+   "HML": {
+    "ytd": 13.4757,
+    "pct": 85.7143,
+    "years": 35,
+    "monthly": [
+     4.42,
+     3.37,
+     1.84,
+     -1.38,
+     -0.11,
+     -0.8,
+     6.13,
+     -1.43,
+     1.19,
+     -0.21
+    ]
+   },
+   "RMW": {
+    "ytd": -0.4372,
+    "pct": 25.7143,
+    "years": 35,
+    "monthly": [
+     -1.07,
+     0.02,
+     0.31,
+     -2.05,
+     -1.97,
+     2.17,
+     -0.49,
+     -0.62,
+     -0.23,
+     3.63
+    ]
+   },
+   "CMA": {
+    "ytd": 4.7624,
+    "pct": 71.4286,
+    "years": 35,
+    "monthly": [
+     0.75,
+     1.22,
+     1.85,
+     -0.57,
+     -1.16,
+     -0.27,
+     1.7,
+     -1.32,
+     0.74,
+     1.79
+    ]
+   },
+   "MOM": {
+    "ytd": 4.801,
+    "pct": 42.8571,
+    "years": 35,
+    "monthly": [
+     6.84,
+     4.56,
+     -2.63,
+     6.86,
+     1.5,
+     0.4,
+     -10.14,
+     1.42,
+     5.34,
+     -7.84
+    ]
+   }
+  },
+  "em": {
+   "Mkt-RF": {
+    "ytd": 6.8454,
+    "pct": 57.1429,
+    "years": 35,
+    "monthly": [
+     7.43,
+     4.91,
+     -12.36,
+     13.63,
+     7.44,
+     -1.98,
+     -4.22,
+     4.37,
+     -1.38,
+     -8.31
+    ]
+   },
+   "SMB": {
+    "ytd": -12.6639,
+    "pct": 0.0,
+    "years": 35,
+    "monthly": [
+     -3.9,
+     -1.76,
+     1.96,
+     -2.16,
+     -8.07,
+     -0.88,
+     -1.9,
+     4.58,
+     0.8,
+     -1.59
+    ]
+   },
+   "HML": {
+    "ytd": 9.7114,
+    "pct": 65.7143,
+    "years": 35,
+    "monthly": [
+     -0.31,
+     1.54,
+     -0.67,
+     -4.33,
+     1.77,
+     1.37,
+     6.7,
+     -3.27,
+     1.1,
+     5.95
+    ]
+   },
+   "RMW": {
+    "ytd": 8.4554,
+    "pct": 85.2941,
+    "years": 34,
+    "monthly": [
+     0.75,
+     1.72,
+     -0.59,
+     2.73,
+     4.7,
+     2.07,
+     -0.54,
+     -2.45,
+     0.82,
+     -0.87
+    ]
+   },
+   "CMA": {
+    "ytd": -0.4584,
+    "pct": 27.2727,
+    "years": 33,
+    "monthly": [
+     -0.24,
+     -2.35,
+     1.55,
+     -4.31,
+     -3.4,
+     -2.9,
+     7.01,
+     -0.78,
+     0.32,
+     5.25
+    ]
+   },
+   "MOM": {
+    "ytd": 22.0288,
+    "pct": 91.4286,
+    "years": 35,
+    "monthly": [
+     8.02,
+     5.53,
+     -5.03,
+     12.84,
+     9.58,
+     0.36,
+     -16.84,
+     8.02,
+     6.07,
+     -4.67
+    ]
+   }
+  }
+ },
+ "value_by_size": {
+  "us": {
+   "large_value": 27.448,
+   "large_growth": 5.3556,
+   "small_value": 19.4438,
+   "small_growth": 16.6003,
+   "large_gap": 22.0923,
+   "small_gap": 2.8435,
+   "years": 62,
+   "first_year": 1964,
+   "years_with_wider_tilt_to_large": 1
+  },
+  "devx": {
+   "large_value": 17.1817,
+   "large_growth": 1.9884,
+   "small_value": 12.6014,
+   "small_growth": -0.1552,
+   "large_gap": 15.1932,
+   "small_gap": 12.7566,
+   "years": 35,
+   "first_year": 1991,
+   "years_with_wider_tilt_to_large": 7
+  },
+  "em": {
+   "large_value": 13.8549,
+   "large_growth": 5.5458,
+   "small_value": -0.4537,
+   "small_growth": -14.4165,
+   "large_gap": 8.3091,
+   "small_gap": 13.9628,
+   "years": 35,
+   "first_year": 1991,
+   "years_with_wider_tilt_to_large": 14
+  }
+ },
+ "mom_july": {
+  "us": {
+   "ret": -12.28,
+   "worse_months_since_1991": 6,
+   "months": 430
+  },
+  "dev": {
+   "ret": -11.9,
+   "worse_months_since_1991": 3,
+   "months": 430
+  },
+  "devx": {
+   "ret": -10.14,
+   "worse_months_since_1991": 4,
+   "months": 430
+  },
+  "em": {
+   "ret": -16.84,
+   "worse_months_since_1991": 0,
+   "months": 430
+  }
+ },
+ "persistence": {
+  "pairs": 61,
+  "best_repeats": 10,
+  "best_next_avg_rank": 3.0328,
+  "positive_1964": {
+   "SMB": [
+    32,
+    62
+   ],
+   "HML": [
+    35,
+    62
+   ],
+   "RMW": [
+    42,
+    62
+   ],
+   "CMA": [
+    33,
+    62
+   ],
+   "MOM": [
+    44,
+    62
+   ]
+  },
+  "positive_2007": {
+   "SMB": [
+    6,
+    19
+   ],
+   "HML": [
+    7,
+    19
+   ],
+   "RMW": [
+    13,
+    19
+   ],
+   "CMA": [
+    7,
+    19
+   ],
+   "MOM": [
+    11,
+    19
+   ]
+  },
+  "all_five_positive": 4
+ },
+ "funds": {
+  "VTI": {
+   "family": "Vanguard",
+   "holds": "Total U.S. market",
+   "region": "us",
+   "ytd_factors": 11.7844,
+   "ytd_nov": 8.6286,
+   "ytd_latest": 8.8783,
+   "grade": {
+    "z_crediting_constant": 2.683,
+    "months": 60,
+    "r2": 0.9991,
+    "loadings": {
+     "Mkt-RF": 0.9969,
+     "SMB": -0.0005,
+     "HML": 0.0137,
+     "RMW": 0.0297,
+     "CMA": 0.0088,
+     "MOM": -0.0138
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0043,
+     "SMB": 0.0075,
+     "HML": 0.0068,
+     "RMW": 0.0077,
+     "CMA": 0.0091,
+     "MOM": 0.0056
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 7.965,
+     "SMB": -0.0015,
+     "HML": 0.1442,
+     "RMW": -0.3001,
+     "CMA": 0.1108,
+     "MOM": -0.0804
+    },
+    "implied_sum": 10.8881,
+    "actual_sum": 11.9628,
+    "implied": 10.6338,
+    "actual": 11.7844,
+    "gap": 1.0747,
+    "se": 0.453,
+    "z": 2.3725,
+    "verdict": "outside"
+   }
+  },
+  "AVUV": {
+   "family": "Avantis",
+   "holds": "U.S. small value",
+   "region": "us",
+   "ytd_factors": 22.193,
+   "ytd_nov": 17.9559,
+   "ytd_latest": 11.2693,
+   "grade": {
+    "z_crediting_constant": 1.1258,
+    "months": 60,
+    "r2": 0.9715,
+    "loadings": {
+     "Mkt-RF": 1.0434,
+     "SMB": 0.8681,
+     "HML": 0.5513,
+     "RMW": 0.2133,
+     "CMA": -0.0665,
+     "MOM": -0.0348
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0355,
+     "SMB": 0.0617,
+     "HML": 0.0553,
+     "RMW": 0.063,
+     "CMA": 0.0748,
+     "MOM": 0.0462
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 8.3371,
+     "SMB": 2.4307,
+     "HML": 5.7831,
+     "RMW": -2.1584,
+     "CMA": -0.8344,
+     "MOM": -0.2029
+    },
+    "implied_sum": 16.4053,
+    "actual_sum": 21.0825,
+    "implied": 16.6598,
+    "actual": 22.193,
+    "gap": 4.6772,
+    "se": 3.7099,
+    "z": 1.2607,
+    "verdict": "normal error"
+   }
+  },
+  "DFSVX": {
+   "family": "Dimensional",
+   "holds": "U.S. small value",
+   "region": "us",
+   "ytd_factors": 21.1943,
+   "ytd_nov": 17.1226,
+   "ytd_latest": 10.098,
+   "grade": {
+    "z_crediting_constant": 1.4419,
+    "months": 60,
+    "r2": 0.9782,
+    "loadings": {
+     "Mkt-RF": 0.991,
+     "SMB": 0.8201,
+     "HML": 0.5069,
+     "RMW": 0.2403,
+     "CMA": -0.045,
+     "MOM": -0.0182
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0291,
+     "SMB": 0.0506,
+     "HML": 0.0454,
+     "RMW": 0.0517,
+     "CMA": 0.0613,
+     "MOM": 0.0379
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 7.9182,
+     "SMB": 2.2962,
+     "HML": 5.317,
+     "RMW": -2.4317,
+     "CMA": -0.5645,
+     "MOM": -0.1063
+    },
+    "implied_sum": 15.4789,
+    "actual_sum": 20.1748,
+    "implied": 15.687,
+    "actual": 21.1943,
+    "gap": 4.6959,
+    "se": 3.0418,
+    "z": 1.5438,
+    "verdict": "normal error"
+   }
+  },
+  "VBR": {
+   "family": "Vanguard",
+   "holds": "U.S. small value index",
+   "region": "us",
+   "ytd_factors": 16.6456,
+   "ytd_nov": 16.291,
+   "ytd_latest": 12.247,
+   "grade": {
+    "z_crediting_constant": 1.3601,
+    "months": 60,
+    "r2": 0.9733,
+    "loadings": {
+     "Mkt-RF": 1.0016,
+     "SMB": 0.5707,
+     "HML": 0.3833,
+     "RMW": 0.1479,
+     "CMA": -0.0516,
+     "MOM": -0.0215
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0291,
+     "SMB": 0.0505,
+     "HML": 0.0453,
+     "RMW": 0.0516,
+     "CMA": 0.0612,
+     "MOM": 0.0378
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 8.0025,
+     "SMB": 1.598,
+     "HML": 4.021,
+     "RMW": -1.4968,
+     "CMA": -0.6481,
+     "MOM": -0.1254
+    },
+    "implied_sum": 14.4012,
+    "actual_sum": 16.314,
+    "implied": 14.6395,
+    "actual": 16.6456,
+    "gap": 1.9128,
+    "se": 3.0372,
+    "z": 0.6298,
+    "verdict": "in line"
+   }
+  },
+  "AVLV": {
+   "family": "Avantis",
+   "holds": "U.S. large value",
+   "region": "us",
+   "ytd_factors": 25.1926,
+   "ytd_nov": 22.0914,
+   "ytd_latest": 19.8615,
+   "grade": {
+    "z_crediting_constant": 2.1194,
+    "months": 51,
+    "r2": 0.956,
+    "loadings": {
+     "Mkt-RF": 1.0115,
+     "SMB": 0.1294,
+     "HML": 0.3218,
+     "RMW": 0.0774,
+     "CMA": 0.1182,
+     "MOM": -0.0089
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0359,
+     "SMB": 0.067,
+     "HML": 0.066,
+     "RMW": 0.0665,
+     "CMA": 0.0852,
+     "MOM": 0.0487
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 8.0817,
+     "SMB": 0.3622,
+     "HML": 3.3759,
+     "RMW": -0.7831,
+     "CMA": 1.484,
+     "MOM": -0.0519
+    },
+    "implied_sum": 15.5189,
+    "actual_sum": 23.3334,
+    "implied": 16.0453,
+    "actual": 25.1926,
+    "gap": 7.8145,
+    "se": 3.6819,
+    "z": 2.1224,
+    "verdict": "outside"
+   }
+  },
+  "DFUV": {
+   "family": "Dimensional",
+   "holds": "U.S. large value",
+   "region": "us",
+   "ytd_factors": 23.1896,
+   "ytd_nov": 20.1522,
+   "ytd_latest": 18.3307,
+   "grade": {
+    "z_crediting_constant": 1.7985,
+    "months": 43,
+    "r2": 0.9593,
+    "loadings": {
+     "Mkt-RF": 0.8883,
+     "SMB": 0.1298,
+     "HML": 0.5087,
+     "RMW": 0.0671,
+     "CMA": 0.0804,
+     "MOM": -0.073
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0381,
+     "SMB": 0.0758,
+     "HML": 0.0776,
+     "RMW": 0.0756,
+     "CMA": 0.0931,
+     "MOM": 0.0518
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 7.0978,
+     "SMB": 0.3635,
+     "HML": 5.3361,
+     "RMW": -0.6793,
+     "CMA": 1.0087,
+     "MOM": -0.4257
+    },
+    "implied_sum": 15.751,
+    "actual_sum": 21.5809,
+    "implied": 16.497,
+    "actual": 23.1896,
+    "gap": 5.8299,
+    "se": 3.6004,
+    "z": 1.6193,
+    "verdict": "normal error"
+   }
+  },
+  "DFAC": {
+   "family": "Dimensional",
+   "holds": "U.S. core, mild tilt",
+   "region": "us",
+   "ytd_factors": 14.1983,
+   "ytd_nov": 11.0947,
+   "ytd_latest": 10.0599,
+   "grade": {
+    "z_crediting_constant": 1.6911,
+    "months": 54,
+    "r2": 0.9945,
+    "loadings": {
+     "Mkt-RF": 0.9899,
+     "SMB": 0.181,
+     "HML": 0.1147,
+     "RMW": 0.103,
+     "CMA": 0.0515,
+     "MOM": 0.0025
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0117,
+     "SMB": 0.0218,
+     "HML": 0.0215,
+     "RMW": 0.0212,
+     "CMA": 0.0278,
+     "MOM": 0.0158
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 7.9095,
+     "SMB": 0.5068,
+     "HML": 1.2033,
+     "RMW": -1.0419,
+     "CMA": 0.6465,
+     "MOM": 0.0143
+    },
+    "implied_sum": 12.2884,
+    "actual_sum": 13.9617,
+    "implied": 12.3328,
+    "actual": 14.1983,
+    "gap": 1.6733,
+    "se": 1.208,
+    "z": 1.3851,
+    "verdict": "normal error"
+   }
+  },
+  "VLUE": {
+   "family": "iShares",
+   "holds": "U.S. value index",
+   "region": "us",
+   "ytd_factors": 43.956,
+   "ytd_nov": 35.1064,
+   "ytd_latest": 36.769,
+   "grade": {
+    "z_crediting_constant": 4.9103,
+    "months": 60,
+    "r2": 0.9209,
+    "loadings": {
+     "Mkt-RF": 0.9788,
+     "SMB": 0.0713,
+     "HML": 0.4146,
+     "RMW": -0.0384,
+     "CMA": 0.1623,
+     "MOM": -0.1502
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0461,
+     "SMB": 0.08,
+     "HML": 0.0718,
+     "RMW": 0.0818,
+     "CMA": 0.0971,
+     "MOM": 0.0599
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 7.8203,
+     "SMB": 0.1996,
+     "HML": 4.349,
+     "RMW": 0.3881,
+     "CMA": 2.0375,
+     "MOM": -0.876
+    },
+    "implied_sum": 16.9685,
+    "actual_sum": 40.0709,
+    "implied": 17.8174,
+    "actual": 43.956,
+    "gap": 23.1024,
+    "se": 4.8152,
+    "z": 4.7978,
+    "verdict": "outside"
+   }
+  },
+  "MTUM": {
+   "family": "iShares",
+   "holds": "U.S. momentum index",
+   "region": "us",
+   "ytd_factors": 13.9512,
+   "ytd_nov": 4.381,
+   "ytd_latest": 8.4453,
+   "grade": {
+    "z_crediting_constant": 0.7888,
+    "months": 60,
+    "r2": 0.885,
+    "loadings": {
+     "Mkt-RF": 1.0837,
+     "SMB": -0.0769,
+     "HML": 0.0276,
+     "RMW": -0.0863,
+     "CMA": 0.0095,
+     "MOM": 0.5012
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0563,
+     "SMB": 0.0978,
+     "HML": 0.0877,
+     "RMW": 0.0999,
+     "CMA": 0.1186,
+     "MOM": 0.0732
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 8.6586,
+     "SMB": -0.2152,
+     "HML": 0.2894,
+     "RMW": 0.8735,
+     "CMA": 0.1188,
+     "MOM": 2.922
+    },
+    "implied_sum": 15.6972,
+    "actual_sum": 17.2878,
+    "implied": 14.4378,
+    "actual": 13.9512,
+    "gap": 1.5906,
+    "se": 5.8845,
+    "z": 0.2703,
+    "verdict": "in line"
+   }
+  },
+  "QUAL": {
+   "family": "iShares",
+   "holds": "U.S. quality index",
+   "region": "us",
+   "ytd_factors": 12.6978,
+   "ytd_nov": 10.5653,
+   "ytd_latest": 9.4628,
+   "grade": {
+    "z_crediting_constant": 1.952,
+    "months": 60,
+    "r2": 0.9698,
+    "loadings": {
+     "Mkt-RF": 1.0278,
+     "SMB": -0.1155,
+     "HML": -0.0097,
+     "RMW": 0.2211,
+     "CMA": -0.0005,
+     "MOM": -0.029
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0267,
+     "SMB": 0.0464,
+     "HML": 0.0416,
+     "RMW": 0.0474,
+     "CMA": 0.0563,
+     "MOM": 0.0347
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 8.2121,
+     "SMB": -0.3235,
+     "HML": -0.1021,
+     "RMW": -2.2377,
+     "CMA": -0.0062,
+     "MOM": -0.169
+    },
+    "implied_sum": 8.4235,
+    "actual_sum": 12.5936,
+    "implied": 8.0092,
+    "actual": 12.6978,
+    "gap": 4.1701,
+    "se": 2.7925,
+    "z": 1.4933,
+    "verdict": "normal error"
+   }
+  },
+  "VEA": {
+   "family": "Vanguard",
+   "holds": "Developed ex-U.S. market",
+   "region": "devx",
+   "ytd_factors": 12.2123,
+   "ytd_nov": 8.3179,
+   "ytd_latest": 7.562,
+   "grade": {
+    "z_crediting_constant": 1.9761,
+    "months": 60,
+    "r2": 0.9895,
+    "loadings": {
+     "Mkt-RF": 1.0271,
+     "SMB": -0.2154,
+     "HML": -0.0368,
+     "RMW": -0.1099,
+     "CMA": 0.0062,
+     "MOM": -0.0419
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0199,
+     "SMB": 0.0493,
+     "HML": 0.045,
+     "RMW": 0.0708,
+     "CMA": 0.0774,
+     "MOM": 0.0337
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 6.7892,
+     "SMB": 0.2498,
+     "HML": -0.4793,
+     "RMW": 0.033,
+     "CMA": 0.0293,
+     "MOM": -0.2645
+    },
+    "implied_sum": 9.4074,
+    "actual_sum": 12.7289,
+    "implied": 8.6963,
+    "actual": 12.2123,
+    "gap": 3.3215,
+    "se": 1.5777,
+    "z": 2.1053,
+    "verdict": "outside"
+   }
+  },
+  "AVDV": {
+   "family": "Avantis",
+   "holds": "Developed ex-U.S. small value",
+   "region": "devx",
+   "ytd_factors": 14.0154,
+   "ytd_nov": 8.5701,
+   "ytd_latest": 9.3816,
+   "grade": {
+    "z_crediting_constant": -0.3812,
+    "months": 60,
+    "r2": 0.9692,
+    "loadings": {
+     "Mkt-RF": 1.1454,
+     "SMB": 0.5383,
+     "HML": 0.3784,
+     "RMW": 0.2529,
+     "CMA": 0.0494,
+     "MOM": -0.0064
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0358,
+     "SMB": 0.0885,
+     "HML": 0.0807,
+     "RMW": 0.127,
+     "CMA": 0.1389,
+     "MOM": 0.0605
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 7.5709,
+     "SMB": -0.6244,
+     "HML": 4.9264,
+     "RMW": -0.0759,
+     "CMA": 0.2338,
+     "MOM": -0.0406
+    },
+    "implied_sum": 15.0402,
+    "actual_sum": 15.0012,
+    "implied": 14.3801,
+    "actual": 14.0154,
+    "gap": -0.039,
+    "se": 2.8294,
+    "z": -0.0138,
+    "verdict": "in line"
+   }
+  },
+  "DISV": {
+   "family": "Dimensional",
+   "holds": "Developed ex-U.S. small value",
+   "region": "devx",
+   "ytd_factors": 14.1428,
+   "ytd_nov": 8.8201,
+   "ytd_latest": 7.7636,
+   "grade": {
+    "z_crediting_constant": -0.3244,
+    "months": 45,
+    "r2": 0.9739,
+    "loadings": {
+     "Mkt-RF": 1.152,
+     "SMB": 0.2833,
+     "HML": 0.4612,
+     "RMW": 0.0987,
+     "CMA": 0.1193,
+     "MOM": -0.1527
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0444,
+     "SMB": 0.1038,
+     "HML": 0.0971,
+     "RMW": 0.1634,
+     "CMA": 0.1718,
+     "MOM": 0.0793
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 7.6145,
+     "SMB": -0.3287,
+     "HML": 6.0046,
+     "RMW": -0.0296,
+     "CMA": 0.5643,
+     "MOM": -0.9636
+    },
+    "implied_sum": 15.9114,
+    "actual_sum": 14.6491,
+    "implied": 15.4918,
+    "actual": 14.1428,
+    "gap": -1.2623,
+    "se": 2.9873,
+    "z": -0.4226,
+    "verdict": "in line"
+   }
+  },
+  "AVIV": {
+   "family": "Avantis",
+   "holds": "Developed ex-U.S. large value",
+   "region": "devx",
+   "ytd_factors": 13.0745,
+   "ytd_nov": 9.7085,
+   "ytd_latest": 8.2905,
+   "grade": {
+    "z_crediting_constant": 0.1584,
+    "months": 50,
+    "r2": 0.98,
+    "loadings": {
+     "Mkt-RF": 1.0611,
+     "SMB": -0.2671,
+     "HML": 0.5034,
+     "RMW": -0.0346,
+     "CMA": -0.2119,
+     "MOM": -0.1064
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0317,
+     "SMB": 0.0781,
+     "HML": 0.0747,
+     "RMW": 0.1204,
+     "CMA": 0.1241,
+     "MOM": 0.0571
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 7.0136,
+     "SMB": 0.3098,
+     "HML": 6.5548,
+     "RMW": 0.0104,
+     "CMA": -1.0021,
+     "MOM": -0.6712
+    },
+    "implied_sum": 15.2654,
+    "actual_sum": 13.2563,
+    "implied": 15.0438,
+    "actual": 13.0745,
+    "gap": -2.009,
+    "se": 2.4266,
+    "z": -0.8279,
+    "verdict": "in line"
+   }
+  },
+  "DFIV": {
+   "family": "Dimensional",
+   "holds": "Developed ex-U.S. large value",
+   "region": "devx",
+   "ytd_factors": 15.3917,
+   "ytd_nov": 11.8081,
+   "ytd_latest": 9.837,
+   "grade": {
+    "z_crediting_constant": 0.1774,
+    "months": 51,
+    "r2": 0.9759,
+    "loadings": {
+     "Mkt-RF": 1.0659,
+     "SMB": -0.2916,
+     "HML": 0.6673,
+     "RMW": -0.0129,
+     "CMA": -0.1375,
+     "MOM": -0.0399
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0337,
+     "SMB": 0.0831,
+     "HML": 0.0797,
+     "RMW": 0.1289,
+     "CMA": 0.1322,
+     "MOM": 0.0603
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 7.0454,
+     "SMB": 0.3382,
+     "HML": 8.6881,
+     "RMW": 0.0039,
+     "CMA": -0.6502,
+     "MOM": -0.2519
+    },
+    "implied_sum": 18.2234,
+    "actual_sum": 15.1809,
+    "implied": 18.3575,
+    "actual": 15.3917,
+    "gap": -3.0425,
+    "se": 2.5972,
+    "z": -1.1714,
+    "verdict": "normal error"
+   }
+  },
+  "VWO": {
+   "family": "Vanguard",
+   "holds": "Emerging market",
+   "region": "em",
+   "ytd_factors": 3.5722,
+   "ytd_nov": 2.6953,
+   "ytd_latest": 0.737,
+   "grade": {
+    "z_crediting_constant": -1.4616,
+    "months": 60,
+    "r2": 0.9461,
+    "loadings": {
+     "Mkt-RF": 0.9154,
+     "SMB": -0.0713,
+     "HML": -0.1374,
+     "RMW": -0.0245,
+     "CMA": 0.0326,
+     "MOM": -0.1578
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0415,
+     "SMB": 0.091,
+     "HML": 0.0741,
+     "RMW": 0.1118,
+     "CMA": 0.1103,
+     "MOM": 0.0533
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 8.7239,
+     "SMB": 0.9206,
+     "HML": -1.3531,
+     "RMW": -0.2043,
+     "CMA": 0.0049,
+     "MOM": -3.7687
+    },
+    "implied_sum": 7.3733,
+    "actual_sum": 4.6144,
+    "implied": 5.6094,
+    "actual": 3.5722,
+    "gap": -2.7589,
+    "se": 3.693,
+    "z": -0.7471,
+    "verdict": "in line"
+   }
+  },
+  "AVEM": {
+   "family": "Avantis",
+   "holds": "Emerging core, mild tilt",
+   "region": "em",
+   "ytd_factors": 13.1621,
+   "ytd_nov": 9.518,
+   "ytd_latest": 7.6456,
+   "grade": {
+    "z_crediting_constant": 0.5577,
+    "months": 60,
+    "r2": 0.9635,
+    "loadings": {
+     "Mkt-RF": 1.0851,
+     "SMB": 0.0837,
+     "HML": 0.0168,
+     "RMW": 0.2331,
+     "CMA": 0.0547,
+     "MOM": -0.1107
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0371,
+     "SMB": 0.0813,
+     "HML": 0.0662,
+     "RMW": 0.1,
+     "CMA": 0.0986,
+     "MOM": 0.0476
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 10.3412,
+     "SMB": -1.081,
+     "HML": 0.165,
+     "RMW": 1.9438,
+     "CMA": 0.0082,
+     "MOM": -2.6437
+    },
+    "implied_sum": 11.7835,
+    "actual_sum": 15.0626,
+    "implied": 9.3484,
+    "actual": 13.1621,
+    "gap": 3.2792,
+    "se": 3.3004,
+    "z": 0.9936,
+    "verdict": "in line"
+   }
+  },
+  "AVES": {
+   "family": "Avantis",
+   "holds": "Emerging value",
+   "region": "em",
+   "ytd_factors": 5.3216,
+   "ytd_nov": 2.2686,
+   "ytd_latest": 0.6435,
+   "grade": {
+    "z_crediting_constant": -0.5612,
+    "months": 50,
+    "r2": 0.9495,
+    "loadings": {
+     "Mkt-RF": 1.1558,
+     "SMB": 0.3627,
+     "HML": 0.2173,
+     "RMW": 0.2553,
+     "CMA": 0.3078,
+     "MOM": -0.1837
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0491,
+     "SMB": 0.1198,
+     "HML": 0.0883,
+     "RMW": 0.1387,
+     "CMA": 0.133,
+     "MOM": 0.072
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 11.0145,
+     "SMB": -4.6861,
+     "HML": 2.1408,
+     "RMW": 2.1292,
+     "CMA": 0.0462,
+     "MOM": -4.3866
+    },
+    "implied_sum": 9.3079,
+    "actual_sum": 7.1592,
+    "implied": 7.4564,
+    "actual": 5.3216,
+    "gap": -2.1487,
+    "se": 4.1495,
+    "z": -0.5178,
+    "verdict": "in line"
+   }
+  },
+  "DFEV": {
+   "family": "Dimensional",
+   "holds": "Emerging value",
+   "region": "em",
+   "ytd_factors": 19.5385,
+   "ytd_nov": 14.0556,
+   "ytd_latest": 12.4359,
+   "grade": {
+    "z_crediting_constant": 1.7785,
+    "months": 44,
+    "r2": 0.9574,
+    "loadings": {
+     "Mkt-RF": 1.0467,
+     "SMB": 0.0497,
+     "HML": 0.2314,
+     "RMW": 0.2081,
+     "CMA": 0.2212,
+     "MOM": -0.0847
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0469,
+     "SMB": 0.1169,
+     "HML": 0.0884,
+     "RMW": 0.1507,
+     "CMA": 0.1346,
+     "MOM": 0.0671
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 9.9749,
+     "SMB": -0.6416,
+     "HML": 2.2797,
+     "RMW": 1.7355,
+     "CMA": 0.0332,
+     "MOM": -2.0224
+    },
+    "implied_sum": 14.4093,
+    "actual_sum": 20.4078,
+    "implied": 12.8382,
+    "actual": 19.5385,
+    "gap": 5.9985,
+    "se": 3.6609,
+    "z": 1.6385,
+    "verdict": "normal error"
+   }
+  },
+  "VT": {
+   "family": "Vanguard",
+   "holds": "Total world market",
+   "region": "dev",
+   "ytd_factors": 11.0596,
+   "ytd_nov": 7.9065,
+   "ytd_latest": 7.5866,
+   "grade": {
+    "z_crediting_constant": 0.9903,
+    "months": 60,
+    "r2": 0.9931,
+    "loadings": {
+     "Mkt-RF": 0.9863,
+     "SMB": -0.0691,
+     "HML": -0.0337,
+     "RMW": -0.0585,
+     "CMA": 0.0551,
+     "MOM": -0.0503
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0131,
+     "SMB": 0.0322,
+     "HML": 0.0314,
+     "RMW": 0.0379,
+     "CMA": 0.0411,
+     "MOM": 0.0208
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 7.1604,
+     "SMB": -0.3103,
+     "HML": -0.3764,
+     "RMW": 0.237,
+     "CMA": 0.7581,
+     "MOM": -0.2032
+    },
+    "implied_sum": 10.3155,
+    "actual_sum": 11.3328,
+    "implied": 10.0681,
+    "actual": 11.0596,
+    "gap": 1.0173,
+    "se": 1.2064,
+    "z": 0.8432,
+    "verdict": "in line"
+   }
+  },
+  "AVGE": {
+   "family": "Avantis",
+   "holds": "Global core, mild tilt",
+   "region": "dev",
+   "ytd_factors": 15.6651,
+   "ytd_nov": 12.3137,
+   "ytd_latest": 10.7702,
+   "grade": {
+    "z_crediting_constant": 2.4062,
+    "months": 39,
+    "r2": 0.9843,
+    "loadings": {
+     "Mkt-RF": 1.0906,
+     "SMB": -0.0171,
+     "HML": 0.3337,
+     "RMW": -0.0824,
+     "CMA": -0.0862,
+     "MOM": -0.0462
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0268,
+     "SMB": 0.0667,
+     "HML": 0.0599,
+     "RMW": 0.0888,
+     "CMA": 0.0863,
+     "MOM": 0.0406
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 7.9175,
+     "SMB": -0.0768,
+     "HML": 3.727,
+     "RMW": 0.3336,
+     "CMA": -1.1862,
+     "MOM": -0.1866
+    },
+    "implied_sum": 13.5784,
+    "actual_sum": 15.3545,
+    "implied": 13.6071,
+    "actual": 15.6651,
+    "gap": 1.7761,
+    "se": 1.9767,
+    "z": 0.8985,
+    "verdict": "in line"
+   }
+  },
+  "AVGV": {
+   "family": "Avantis",
+   "holds": "Global value",
+   "region": "dev",
+   "ytd_factors": 18.3113,
+   "ytd_nov": 14.9243,
+   "ytd_latest": 12.2454,
+   "grade": {
+    "z_crediting_constant": 1.294,
+    "months": 30,
+    "r2": 0.9727,
+    "loadings": {
+     "Mkt-RF": 1.0677,
+     "SMB": 0.1887,
+     "HML": 0.5315,
+     "RMW": -0.0518,
+     "CMA": -0.0565,
+     "MOM": 0.0134
+    },
+    "loading_se": {
+     "Mkt-RF": 0.0515,
+     "SMB": 0.106,
+     "HML": 0.086,
+     "RMW": 0.1251,
+     "CMA": 0.1402,
+     "MOM": 0.0935
+    },
+    "parts": {
+     "RF": 3.05,
+     "Mkt-RF": 7.7518,
+     "SMB": 0.8471,
+     "HML": 5.9367,
+     "RMW": 0.2096,
+     "CMA": -0.7769,
+     "MOM": 0.0543
+    },
+    "implied_sum": 17.0726,
+    "actual_sum": 17.7057,
+    "implied": 17.5327,
+    "actual": 18.3113,
+    "gap": 0.6331,
+    "se": 2.9545,
+    "z": 0.2143,
+    "verdict": null
+   }
+  }
+ },
+ "split_value_rerun": {
+  "VTI": {
+   "hml_large": 0.0165,
+   "hml_small": -0.0079,
+   "implied": 10.7684,
+   "actual": 11.7844,
+   "gap": 0.9498,
+   "se": 0.4499,
+   "z": 2.111
+  },
+  "AVUV": {
+   "hml_large": 0.2617,
+   "hml_small": 0.297,
+   "implied": 16.4868,
+   "actual": 22.193,
+   "gap": 4.8527,
+   "se": 3.7901,
+   "z": 1.2804
+  },
+  "DFSVX": {
+   "hml_large": 0.2529,
+   "hml_small": 0.254,
+   "implied": 15.6869,
+   "actual": 21.1943,
+   "gap": 4.6967,
+   "se": 3.1106,
+   "z": 1.5099
+  },
+  "VBR": {
+   "hml_large": 0.3041,
+   "hml_small": 0.0183,
+   "implied": 16.1106,
+   "actual": 16.6456,
+   "gap": 0.4484,
+   "se": 2.8263,
+   "z": 0.1586
+  },
+  "AVLV": {
+   "hml_large": 0.2854,
+   "hml_small": -0.0107,
+   "implied": 17.2579,
+   "actual": 25.1926,
+   "gap": 6.6424,
+   "se": 3.5446,
+   "z": 1.8739
+  },
+  "DFUV": {
+   "hml_large": 0.4399,
+   "hml_small": -0.0155,
+   "implied": 18.1242,
+   "actual": 23.1896,
+   "gap": 4.1818,
+   "se": 3.0748,
+   "z": 1.36
+  },
+  "DFAC": {
+   "hml_large": 0.1075,
+   "hml_small": -0.0105,
+   "implied": 12.7947,
+   "actual": 14.1983,
+   "gap": 1.2234,
+   "se": 1.1285,
+   "z": 1.0841
+  },
+  "VLUE": {
+   "hml_large": 0.2376,
+   "hml_small": 0.1604,
+   "implied": 18.2506,
+   "actual": 43.956,
+   "gap": 22.7042,
+   "se": 4.911,
+   "z": 4.6231
+  },
+  "MTUM": {
+   "hml_large": 0.2034,
+   "hml_small": -0.278,
+   "implied": 17.3904,
+   "actual": 13.9512,
+   "gap": -0.8704,
+   "se": 5.6127,
+   "z": -0.1551
+  },
+  "QUAL": {
+   "hml_large": 0.036,
+   "hml_small": -0.0679,
+   "implied": 8.5564,
+   "actual": 12.6978,
+   "gap": 3.6389,
+   "se": 2.8163,
+   "z": 1.2921
+  }
+ },
+ "micron_check": {
+  "VLUE": {
+   "days": 209,
+   "slope_on_mu_minus_vti": 0.1501,
+   "slope_se": 0.0079,
+   "r2": 0.6352,
+   "mu_minus_vti_sum": 130.3222,
+   "slope_times_sum": 19.5671,
+   "fund_minus_vti_sum": 26.5142
+  },
+  "AVLV": {
+   "days": 209,
+   "slope_on_mu_minus_vti": -0.0065,
+   "slope_se": 0.0071,
+   "r2": 0.004,
+   "mu_minus_vti_sum": 130.3222,
+   "slope_times_sum": -0.8423,
+   "fund_minus_vti_sum": 11.1785
+  },
+  "DFUV": {
+   "days": 209,
+   "slope_on_mu_minus_vti": -0.0118,
+   "slope_se": 0.0071,
+   "r2": 0.0132,
+   "mu_minus_vti_sum": 130.3222,
+   "slope_times_sum": -1.5396,
+   "fund_minus_vti_sum": 9.521
+  },
+  "MU_ytd_factors": 210.2318
+ },
+ "korea_check": {
+  "vea_korea_sep30": 9.2,
+  "vea_korea_start_estimate": 5.5836,
+  "ewy_ytd_factors": 57.2619,
+  "contribution_estimate": 3.1973,
+  "vea_ytd_factors": 12.2123,
+  "vea_without_korea_estimate": 9.5482
+ },
+ "calibration": {
+  "misses_by_year": {
+   "2020": 7,
+   "2021": 1,
+   "2022": 1,
+   "2023": 1,
+   "2025": 1
+  },
+  "fund_years_2020": 16,
+  "fund_years": 142,
+  "funds": 24,
+  "within_1": 61.9718,
+  "within_2": 92.2535,
+  "median_abs_gap": 2.5217,
+  "by_year_within_2": {
+   "2018": 100.0,
+   "2019": 100.0,
+   "2020": 56.25,
+   "2021": 93.75,
+   "2022": 93.75,
+   "2023": 94.7368,
+   "2024": 100.0,
+   "2025": 95.8333
+  }
+ },
+ "stacked": {
+  "RSST": {
+   "core": "SPY",
+   "core_name": "U.S. stocks",
+   "layer": "Trend following",
+   "ytd_nov": 14.321,
+   "core_ytd_nov": 8.3194,
+   "ytd_latest": 16.6138,
+   "core_ytd_latest": 8.454,
+   "issuer_nav_ytd_nov": 14.37,
+   "first_full_month": "2023-10",
+   "by_year": {
+    "2023": {
+     "fund": 3.6809,
+     "core": 11.6404,
+     "months": 3
+    },
+    "2024": {
+     "fund": 18.3727,
+     "core": 24.8854,
+     "months": 12
+    },
+    "2025": {
+     "fund": 19.9349,
+     "core": 17.715,
+     "months": 12
+    },
+    "2026": {
+     "fund": 14.321,
+     "core": 8.3194,
+     "months": 11
+    }
+   },
+   "layer_ref": "DBMF",
+   "layer_corr": 0.8295,
+   "layer_months": 38
+  },
+  "RSSB": {
+   "core": "VT",
+   "core_name": "Global stocks",
+   "layer": "Treasury futures",
+   "ytd_nov": 2.8627,
+   "core_ytd_nov": 7.9065,
+   "ytd_latest": 2.027,
+   "core_ytd_latest": 7.5866,
+   "issuer_nav_ytd_nov": 3.03,
+   "first_full_month": "2024-01",
+   "by_year": {
+    "2024": {
+     "fund": 10.7376,
+     "core": 16.4913,
+     "months": 12
+    },
+    "2025": {
+     "fund": 25.044,
+     "core": 22.4287,
+     "months": 12
+    },
+    "2026": {
+     "fund": 2.8627,
+     "core": 7.9065,
+     "months": 11
+    }
+   },
+   "layer_ref": "IEF",
+   "layer_corr": 0.9785,
+   "layer_months": 35
+  },
+  "RSSY": {
+   "core": "SPY",
+   "core_name": "U.S. stocks",
+   "layer": "Futures carry",
+   "ytd_nov": 29.6354,
+   "core_ytd_nov": 8.3194,
+   "ytd_latest": 32.4479,
+   "core_ytd_latest": 8.454,
+   "issuer_nav_ytd_nov": 28.53,
+   "first_full_month": "2024-06",
+   "by_year": {
+    "2024": {
+     "fund": 1.146,
+     "core": 12.2061,
+     "months": 7
+    },
+    "2025": {
+     "fund": -3.5338,
+     "core": 17.715,
+     "months": 12
+    },
+    "2026": {
+     "fund": 29.6354,
+     "core": 8.3194,
+     "months": 11
+    }
+   }
+  },
+  "RSSX": {
+   "core": "SPY",
+   "core_name": "U.S. stocks",
+   "layer": "Gold and bitcoin",
+   "ytd_nov": -18.8605,
+   "core_ytd_nov": 8.3194,
+   "ytd_latest": -25.9725,
+   "core_ytd_latest": 8.454,
+   "issuer_nav_ytd_nov": -18.88,
+   "first_full_month": "2025-07",
+   "by_year": {
+    "2025": {
+     "fund": 23.4523,
+     "core": 10.9984,
+     "months": 6
+    },
+    "2026": {
+     "fund": -18.8605,
+     "core": 8.3194,
+     "months": 11
+    }
+   }
+  }
+ },
+ "rsst_since_launch": {
+  "2023-12-31": {
+   "RSST": 1.5488,
+   "SPY": 7.3336
+  },
+  "2026-09-30": {
+   "RSST": 80.275,
+   "SPY": 77.8456
+  },
+  "2026-11-30": {
+   "RSST": 64.8156,
+   "SPY": 70.9172
+  }
+ },
+ "assets": {
+  "VT": {
+   "name": "World stocks",
+   "ytd_nov": 7.9065,
+   "ytd_latest": 7.5866
+  },
+  "VTI": {
+   "name": "U.S. stocks",
+   "ytd_nov": 8.6286,
+   "ytd_latest": 8.8783
+  },
+  "VXUS": {
+   "name": "International stocks",
+   "ytd_nov": 6.9309,
+   "ytd_latest": 5.6654
+  },
+  "BND": {
+   "name": "U.S. bonds",
+   "ytd_nov": -0.3225,
+   "ytd_latest": -0.5056
+  },
+  "SGOV": {
+   "name": "Treasury bills",
+   "ytd_nov": 3.3795,
+   "ytd_latest": 3.6338
+  },
+  "GLD": {
+   "name": "Gold",
+   "ytd_nov": -16.1893,
+   "ytd_latest": -16.4063
+  },
+  "BCI": {
+   "name": "Commodities (broad)",
+   "ytd_nov": 19.6109,
+   "ytd_latest": 19.7645
+  },
+  "DBC": {
+   "name": "Commodities (oil-heavy)",
+   "ytd_nov": 31.3506,
+   "ytd_latest": 27.2809
+  },
+  "IBIT": {
+   "name": "Bitcoin",
+   "ytd_nov": -33.6959,
+   "ytd_latest": -49.1037
+  },
+  "EWY": {
+   "name": "South Korea",
+   "ytd_nov": 48.8891,
+   "ytd_latest": 48.7167
+  },
+  "EWT": {
+   "name": "Taiwan",
+   "ytd_nov": 43.0978,
+   "ytd_latest": 37.6605
+  },
+  "EWJ": {
+   "name": "Japan",
+   "ytd_nov": 11.9755,
+   "ytd_latest": 11.8226
+  },
+  "EWU": {
+   "name": "United Kingdom",
+   "ytd_nov": 7.5766,
+   "ytd_latest": 5.7732
+  },
+  "EWG": {
+   "name": "Germany",
+   "ytd_nov": -3.4829,
+   "ytd_latest": -4.1068
+  },
+  "INDA": {
+   "name": "India",
+   "ytd_nov": -1.1471,
+   "ytd_latest": -2.6087
+  },
+  "MCHI": {
+   "name": "China",
+   "ytd_nov": -19.987,
+   "ytd_latest": -20.5944
+  },
+  "EIDO": {
+   "name": "Indonesia",
+   "ytd_nov": -40.9922,
+   "ytd_latest": -43.8177
+  }
+ },
+ "sp500": {
+  "level": 7349.1602,
+  "ytd_price": 7.3575,
+  "ytd_total": 8.5851,
+  "ytd_total_nov": 8.4103,
+  "max_drawdown": -11.8363,
+  "peak": "2026-10-06",
+  "trough": "2026-12-15",
+  "spring_drawdown": -9.0975,
+  "spring_trough": "2026-03-30",
+  "below_peak_now": -6.0081
+ },
+ "december": {
+  "AVUV": -5.6687,
+  "DFSVX": -5.9976,
+  "VBR": -3.4775,
+  "IWN": -4.3368,
+  "IWO": 0.6431,
+  "KRE": -11.8813,
+  "VTI": 0.2299,
+  "AVLV": -1.8264,
+  "AVGV": -2.331,
+  "VT": -0.2965
+ },
+ "issuer_check": {
+  "AVUV": {
+   "yahoo": 17.9559,
+   "issuer_nav": 17.96
+  },
+  "AVDV": {
+   "yahoo": 8.5701,
+   "issuer_nav": 8.74
+  },
+  "AVES": {
+   "yahoo": 2.2686,
+   "issuer_nav": 2.51
+  },
+  "AVLV": {
+   "yahoo": 22.0914,
+   "issuer_nav": 22.2
+  },
+  "AVGV": {
+   "yahoo": 14.9243,
+   "issuer_nav": 14.88
+  },
+  "AVGE": {
+   "yahoo": 12.3137,
+   "issuer_nav": 12.27
+  },
+  "VT": {
+   "yahoo": 7.9065,
+   "issuer_nav": 8.01
+  },
+  "VXUS": {
+   "yahoo": 6.9309,
+   "issuer_nav": 7.06
+  },
+  "BND": {
+   "yahoo": -0.3225,
+   "issuer_nav": -0.35
+  },
+  "RSST": {
+   "yahoo": 14.321,
+   "issuer_nav": 14.37
+  },
+  "RSSB": {
+   "yahoo": 2.8627,
+   "issuer_nav": 3.03
+  },
+  "RSSY": {
+   "yahoo": 29.6354,
+   "issuer_nav": 28.53
+  },
+  "RSSX": {
+   "yahoo": -18.8605,
+   "issuer_nav": -18.88
+  },
+  "DBMF": {
+   "yahoo": 14.9352,
+   "issuer_nav": 14.77
+  }
+ }
+}

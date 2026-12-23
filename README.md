@@ -19,6 +19,7 @@ numpy, pandas, openpyxl and yfinance, and downloads its AQR and Yahoo inputs;
 `gaussian-copula-2008-financial-crisis` need numpy and scipy;
 `overnight-stock-returns` needs numpy and pandas and downloads Yahoo prices;
 `most-important-number-in-the-economy` needs numpy and pandas;
+`2026-factor-investing-review` needs numpy, pandas and yfinance;
 `r-squared-trap`, `most-stocks-lose-to-tbills` and `dividends-are-not-free-money`
 need numpy and matplotlib, and `safe-withdrawal-rate` and `tals-leverage-simulator`
 also need pandas; these five render Shorts and need ffmpeg for the video, and
@@ -78,6 +79,7 @@ python3 <folder>/<script>.py
 | `credit-card-interest-rate-cap` | [What a 10% Credit Card Interest Rate Cap Would Do, by Credit Score](https://summitward.com/learn/credit-card-interest-rate-cap) | The yield a card lender needs per FICO band from the New York Fed's Staff Report 1143 cost data, against 10%, 15% and 18% caps under six assumptions, and quarterly fed funds plus card charge-offs since 1985 from Fed bulk files |
 | `vt-foreign-tax-credit` | [VT or VTI + VXUS? The Foreign Tax Credit Math Behind Jason Furman's Change](https://summitward.com/learn/vt-foreign-tax-credit) | What VXUS's foreign tax credit is worth after the tax on the gross-up, plus the fee gap, against VT from Vanguard's 2021-2025 credit tables and current prospectuses; break-even years for selling VT by embedded gain; and VT's 2008-2018 pass-through history from its annual reports |
 | `investing-under-uncertainty` | [How to Invest When Nobody Can Predict the Future](https://summitward.com/learn/investing-under-uncertainty) | What perfect foresight of US GDP growth or NBER recession dates was worth against holding stocks, 1948-2025, before and after tax, with alternative GDP and recession-date conventions; real returns of six stock/bond mixes by decade, 1930-2025; five firms' US stock forecasts; and the savings, years or spending needed if returns come in at 2% instead of 4% (needs numpy) |
+| `2026-factor-investing-review` | [2026 Factor Investing Year in Review](https://summitward.com/learn/2026-factor-investing-review) | Five Fama-French factors plus momentum by region for January to October 2026 with percentiles since 1991; what 22 Avantis, Dimensional, Vanguard and iShares funds should have returned given exposures measured through 2025, the gap and its standard error; the same test on 142 earlier fund-years; and four Return Stacked funds against the stock funds they contain (needs numpy, pandas and yfinance) |
 
 ## Data sources
 
