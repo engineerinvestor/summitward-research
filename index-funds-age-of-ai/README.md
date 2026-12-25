@@ -32,7 +32,17 @@ Code and data behind <https://summitward.com/learn/index-funds-age-of-ai>.
   not in the data, so they say nothing about what index investors missed before an IPO.
 - Each version of the leading-industry rule is reported next to the odds for a random pick
   from the same industries in the same months.
-- "Cautious" means log utility: halving wealth hurts as much as doubling it helps.
+- "Cautious" means log utility (relative risk aversion of 1): halving wealth hurts as much
+  as doubling it helps. "More cautious" means a relative risk aversion of 2: halving hurts
+  twice as much as doubling helps.
+- Averages and percentiles across windows are of ending wealth divided by the market's, so
+  a few very large wins count in full.
+- The market return includes the technology stocks it is compared with, and French's
+  technology portfolio changes its members over time.
+- The most an all-AI or all-tech portfolio can gain on the market (one divided by its
+  share) assumes the same proportions as the fund, no trading, and a fund whose list of
+  companies stays the same. Funds sell a little of everything to buy new listings, which
+  can move the limit.
 - The calculator's starting returns are placeholders chosen by us. They are not forecasts.
 - The companies in the rank table were selected to show both kinds of leader.
 

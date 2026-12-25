@@ -54,6 +54,9 @@
         "count": 965,
         "beatPct": 61,
         "median": 1.14,
+        "mean": 1.2,
+        "p10": 0.57,
+        "p90": 2.05,
         "worst": {
           "start": 197001,
           "ratio": 0.36
@@ -69,6 +72,9 @@
         "count": 563,
         "beatPct": 43,
         "median": 0.91,
+        "mean": 0.98,
+        "p10": 0.51,
+        "p90": 1.56,
         "worst": {
           "start": 197001,
           "ratio": 0.36
@@ -84,6 +90,9 @@
         "count": 1085,
         "beatPct": 56,
         "median": 1.09,
+        "mean": 1.13,
+        "p10": 0.7,
+        "p90": 1.7,
         "worst": {
           "start": 198303,
           "ratio": 0.43
@@ -99,6 +108,9 @@
         "count": 683,
         "beatPct": 51,
         "median": 1.01,
+        "mean": 1.07,
+        "p10": 0.55,
+        "p90": 1.6,
         "worst": {
           "start": 198303,
           "ratio": 0.43
@@ -455,7 +467,8 @@
         "months": 1049,
         "beatPct": 30,
         "randomBeatPct": 50,
-        "median": 0.76
+        "median": 0.76,
+        "mean": 0.86
       },
       {
         "minShare": 0,
@@ -463,7 +476,8 @@
         "months": 1025,
         "beatPct": 23,
         "randomBeatPct": 49,
-        "median": 0.76
+        "median": 0.76,
+        "mean": 0.83
       },
       {
         "minShare": 0,
@@ -471,7 +485,8 @@
         "months": 965,
         "beatPct": 24,
         "randomBeatPct": 49,
-        "median": 0.72
+        "median": 0.72,
+        "mean": 0.77
       },
       {
         "minShare": 0.01,
@@ -479,7 +494,8 @@
         "months": 1049,
         "beatPct": 33,
         "randomBeatPct": 49,
-        "median": 0.84
+        "median": 0.84,
+        "mean": 0.95
       },
       {
         "minShare": 0.01,
@@ -487,7 +503,8 @@
         "months": 1025,
         "beatPct": 29,
         "randomBeatPct": 49,
-        "median": 0.82
+        "median": 0.82,
+        "mean": 0.93
       },
       {
         "minShare": 0.01,
@@ -495,7 +512,8 @@
         "months": 965,
         "beatPct": 29,
         "randomBeatPct": 49,
-        "median": 0.79
+        "median": 0.79,
+        "mean": 0.96
       },
       {
         "minShare": 0.02,
@@ -503,7 +521,8 @@
         "months": 1049,
         "beatPct": 35,
         "randomBeatPct": 49,
-        "median": 0.85
+        "median": 0.85,
+        "mean": 0.96
       },
       {
         "minShare": 0.02,
@@ -511,7 +530,8 @@
         "months": 1025,
         "beatPct": 32,
         "randomBeatPct": 49,
-        "median": 0.79
+        "median": 0.79,
+        "mean": 0.91
       },
       {
         "minShare": 0.02,
@@ -519,7 +539,8 @@
         "months": 965,
         "beatPct": 27,
         "randomBeatPct": 49,
-        "median": 0.79
+        "median": 0.79,
+        "mean": 0.89
       },
       {
         "minShare": 0.03,
@@ -527,7 +548,8 @@
         "months": 1049,
         "beatPct": 33,
         "randomBeatPct": 48,
-        "median": 0.83
+        "median": 0.83,
+        "mean": 0.94
       },
       {
         "minShare": 0.03,
@@ -535,7 +557,8 @@
         "months": 1025,
         "beatPct": 26,
         "randomBeatPct": 48,
-        "median": 0.76
+        "median": 0.76,
+        "mean": 0.86
       },
       {
         "minShare": 0.03,
@@ -543,7 +566,8 @@
         "months": 965,
         "beatPct": 27,
         "randomBeatPct": 48,
-        "median": 0.82
+        "median": 0.82,
+        "mean": 0.86
       },
       {
         "minShare": 0.05,
@@ -551,7 +575,8 @@
         "months": 1049,
         "beatPct": 35,
         "randomBeatPct": 45,
-        "median": 0.83
+        "median": 0.83,
+        "mean": 0.93
       },
       {
         "minShare": 0.05,
@@ -559,7 +584,8 @@
         "months": 1025,
         "beatPct": 30,
         "randomBeatPct": 45,
-        "median": 0.79
+        "median": 0.79,
+        "mean": 0.86
       },
       {
         "minShare": 0.05,
@@ -567,7 +593,8 @@
         "months": 965,
         "beatPct": 29,
         "randomBeatPct": 45,
-        "median": 0.84
+        "median": 0.84,
+        "mean": 0.84
       }
     ],
     "beatPctRange": [
@@ -577,6 +604,10 @@
     "medianRange": [
       0.72,
       0.85
+    ],
+    "meanRange": [
+      0.77,
+      0.96
     ],
     "leaderNow": {
       "3": "Chips",
@@ -788,72 +819,88 @@
       {
         "share": 0.37,
         "moved": 0.1,
+        "shareAfter": 0.433,
         "winRatio": 1.0789,
         "loseRatio": 0.9346,
         "sureCautious": 0.4711,
+        "sureMoreCautious": 0.7552,
         "sureAverage": 0.2045,
         "ceiling": 2.7027
       },
       {
         "share": 0.37,
         "moved": 0.25,
+        "shareAfter": 0.5275,
         "winRatio": 1.1972,
         "loseRatio": 0.8365,
         "sureCautious": 0.4979,
+        "sureMoreCautious": 0.7927,
         "sureAverage": 0.2045,
         "ceiling": 2.7027
       },
       {
         "share": 0.37,
         "moved": 0.5,
+        "shareAfter": 0.685,
         "winRatio": 1.3945,
         "loseRatio": 0.673,
         "sureCautious": 0.5436,
+        "sureMoreCautious": 0.847,
         "sureAverage": 0.2045,
         "ceiling": 2.7027
       },
       {
         "share": 0.37,
         "moved": 1.0,
+        "shareAfter": 1.0,
         "winRatio": 1.7889,
         "loseRatio": 0.346,
         "sureCautious": 0.646,
+        "sureMoreCautious": 0.9325,
         "sureAverage": 0.2045,
         "ceiling": 2.7027
       },
       {
         "share": 0.3,
         "moved": 0.1,
+        "shareAfter": 0.37,
         "winRatio": 1.0961,
         "loseRatio": 0.9323,
         "sureCautious": 0.4333,
+        "sureMoreCautious": 0.6945,
         "sureAverage": 0.2045,
         "ceiling": 3.3333
       },
       {
         "share": 0.3,
         "moved": 0.25,
+        "shareAfter": 0.475,
         "winRatio": 1.2402,
         "loseRatio": 0.8306,
         "sureCautious": 0.4629,
+        "sureMoreCautious": 0.7427,
         "sureAverage": 0.2045,
         "ceiling": 3.3333
       },
       {
         "share": 0.3,
         "moved": 0.5,
+        "shareAfter": 0.65,
         "winRatio": 1.4804,
         "loseRatio": 0.6613,
         "sureCautious": 0.5132,
+        "sureMoreCautious": 0.8123,
         "sureAverage": 0.2045,
         "ceiling": 3.3333
       },
       {
         "share": 0.3,
         "moved": 1.0,
+        "shareAfter": 1.0,
         "winRatio": 1.9608,
         "loseRatio": 0.3226,
         "sureCautious": 0.6269,
+        "sureMoreCautious": 0.9216,
         "sureAverage": 0.2045,
         "ceiling": 3.3333
       }

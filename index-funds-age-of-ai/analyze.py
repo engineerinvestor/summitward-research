@@ -164,6 +164,11 @@ def tech_study() -> dict:
             "count": len(rel),
             "beatPct": round(100 * float((rel > 0).mean())),
             "median": round(math.exp(float(np.median(rel))), 2),
+            # Averages and percentiles of ending wealth over the market's, not of logs,
+            # so a few very large wins count in full.
+            "mean": round(float(np.exp(rel).mean()), 2),
+            "p10": round(float(np.percentile(np.exp(rel), 10)), 2),
+            "p90": round(float(np.percentile(np.exp(rel), 90)), 2),
             "worst": {"start": ms[s0 + lo], "ratio": round(math.exp(rel[lo]), 2)},
             "best": {"start": ms[s0 + hi], "ratio": round(math.exp(rel[hi]), 2)},
         }
@@ -244,6 +249,8 @@ def leader_study() -> dict:
                     "beatPct": round(100 * float((o > 0).mean())),
                     "randomBeatPct": round(100 * float((q[~np.isnan(q)] > 0).mean())),
                     "median": round(math.exp(float(np.median(o))), 2),
+                    # Average ending wealth over the market's, so big wins count in full.
+                    "mean": round(float(np.exp(o).mean()), 2),
                 }
             )
     # What the largest-industry version of the rule (5% floor) points to now.
@@ -273,6 +280,10 @@ def leader_study() -> dict:
         "medianRange": [
             min(v["median"] for v in variants),
             max(v["median"] for v in variants),
+        ],
+        "meanRange": [
+            min(v["mean"] for v in variants),
+            max(v["mean"] for v in variants),
         ],
         "leaderNow": now,
         "anyIndustryBeatPct": round(100 * float((every > 0).mean())),
@@ -419,13 +430,19 @@ def tilt(share: float, moved: float) -> dict:
     lose = share * c["aiLose"] + (1 - share) * c["restLose"]
     pwin = (1 - moved) * win + moved * c["aiWin"]
     plose = (1 - moved) * lose + moved * c["aiLose"]
+    # Log utility: halving wealth hurts as much as doubling it helps.
     up, down = math.log(pwin / win), math.log(lose / plose)
+    # Relative risk aversion of 2, utility -1/wealth: halving hurts twice as much as
+    # doubling helps.
+    up2, down2 = 1 / win - 1 / pwin, 1 / plose - 1 / lose
     return {
         "share": share,
         "moved": moved,
+        "shareAfter": round((1 - moved) * share + moved, 4),
         "winRatio": round(pwin / win, 4),
         "loseRatio": round(plose / lose, 4),
         "sureCautious": round(down / (up + down), 4),
+        "sureMoreCautious": round(down2 / (up2 + down2), 4),
         "sureAverage": round((lose - plose) / ((pwin - win) + (lose - plose)), 4),
         "ceiling": round(1 / share, 4),
     }
