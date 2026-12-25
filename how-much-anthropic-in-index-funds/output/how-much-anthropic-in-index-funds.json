@@ -1,0 +1,309 @@
+{
+  "asOf": {
+    "holdings": "2026-11-30",
+    "prices": "2026-12-24"
+  },
+  "antPrice": {
+    "then": 106.45,
+    "now": 157.05
+  },
+  "sharesPer100k": {
+    "VOO": {
+      "direct": 0.0,
+      "amazon": 2.74192,
+      "alphabet": 2.39194,
+      "others": 0.4579,
+      "notes": 2.19144
+    },
+    "VTI": {
+      "direct": 1.59482,
+      "amazon": 2.43808,
+      "alphabet": 2.13932,
+      "others": 0.46421,
+      "notes": 1.94859
+    },
+    "VXUS": {
+      "direct": 0.0,
+      "amazon": 0.0,
+      "alphabet": 0.0,
+      "others": 0.03778,
+      "notes": 0.0
+    },
+    "VT": {
+      "direct": 0.94496,
+      "amazon": 1.55759,
+      "alphabet": 1.36951,
+      "others": 0.31488,
+      "notes": 1.24488
+    }
+  },
+  "table": {
+    "VOO": {
+      "direct": 0.0,
+      "amazon": 430.6,
+      "alphabet": 375.7,
+      "others": 71.9,
+      "notes": 344.2,
+      "total": 878.2,
+      "withNotes": 1222.4
+    },
+    "VTI": {
+      "direct": 250.5,
+      "amazon": 382.9,
+      "alphabet": 336.0,
+      "others": 72.9,
+      "notes": 306.0,
+      "total": 1042.3,
+      "withNotes": 1348.3
+    },
+    "VXUS": {
+      "direct": 0.0,
+      "amazon": 0.0,
+      "alphabet": 0.0,
+      "others": 5.9,
+      "notes": 0.0,
+      "total": 5.9,
+      "withNotes": 5.9
+    },
+    "VT": {
+      "direct": 148.4,
+      "amazon": 244.6,
+      "alphabet": 215.1,
+      "others": 49.5,
+      "notes": 195.5,
+      "total": 657.6,
+      "withNotes": 853.1
+    },
+    "60/40": {
+      "direct": 150.3,
+      "amazon": 229.7,
+      "alphabet": 201.6,
+      "others": 46.1,
+      "notes": 183.6,
+      "total": 627.7,
+      "withNotes": 811.3
+    }
+  },
+  "tableNov30": {
+    "VOO": {
+      "direct": 0.0,
+      "amazon": 295.3,
+      "alphabet": 257.6,
+      "others": 49.3,
+      "notes": 236.0,
+      "total": 602.2,
+      "withNotes": 838.2
+    },
+    "VTI": {
+      "direct": 171.5,
+      "amazon": 262.1,
+      "alphabet": 230.0,
+      "others": 49.9,
+      "notes": 209.5,
+      "total": 713.6,
+      "withNotes": 923.1
+    },
+    "VT": {
+      "direct": 64.7,
+      "amazon": 165.8,
+      "alphabet": 145.8,
+      "others": 33.5,
+      "notes": 132.5,
+      "total": 409.8,
+      "withNotes": 542.3
+    },
+    "VXUS": {
+      "direct": 0.0,
+      "amazon": 0.0,
+      "alphabet": 0.0,
+      "others": 3.9,
+      "notes": 0.0,
+      "total": 3.9,
+      "withNotes": 3.9
+    },
+    "60/40": {
+      "direct": 102.9,
+      "amazon": 157.3,
+      "alphabet": 138.0,
+      "others": 31.5,
+      "notes": 125.7,
+      "total": 429.7,
+      "withNotes": 555.4
+    }
+  },
+  "vtRange": {
+    "direct": [
+      138.1,
+      158.8
+    ],
+    "total": [
+      647.2,
+      667.9
+    ],
+    "shares": [
+      886062,
+      1018971
+    ],
+    "nov30Shares": 612620.0
+  },
+  "ifFloatRises": {
+    "vtiFittedFactorPct": 15.0,
+    "VTI": {
+      "direct": 334.0,
+      "amazon": 382.9,
+      "alphabet": 336.0,
+      "others": 72.9,
+      "notes": 306.0,
+      "total": 1125.8,
+      "withNotes": 1431.8
+    },
+    "60/40": {
+      "direct": 200.4,
+      "amazon": 229.7,
+      "alphabet": 201.6,
+      "others": 46.1,
+      "notes": 183.6,
+      "total": 677.8,
+      "withNotes": 861.5
+    },
+    "VT": {
+      "direct": 203.1,
+      "amazon": 244.6,
+      "alphabet": 215.1,
+      "others": 49.5,
+      "notes": 195.5,
+      "total": 712.3,
+      "withNotes": 907.8
+    }
+  },
+  "company": {
+    "outstanding": 13366642276,
+    "ownSubsidiary": 846840960,
+    "heldByOthers": 12519801316,
+    "marketValueTrillion": 1.97,
+    "ipoPct": 9.0,
+    "amazonPct": 15.5,
+    "alphabetPct": 14.2,
+    "otherListedPct": 3.1,
+    "outOfReachPct": 58.3
+  },
+  "vtiOwns": {
+    "microsoftPct": 2.51,
+    "ipoSharesPct": 2.53,
+    "allAnthropicPct": 0.23,
+    "reachPctOfFull": 38,
+    "fullWeightPct": 2.76
+  },
+  "stakes": [
+    {
+      "holder": "Amazon",
+      "ticker": "AMZN",
+      "shares": 1936452353,
+      "evidence": "filing",
+      "outstanding": 10813138306,
+      "valueBillion": 304.1
+    },
+    {
+      "holder": "Alphabet",
+      "ticker": "GOOG",
+      "shares": 1774959745,
+      "evidence": "filing",
+      "outstanding": 12294000000,
+      "valueBillion": 278.8
+    },
+    {
+      "holder": "NVIDIA",
+      "ticker": "NVDA",
+      "shares": 120481927,
+      "evidence": "minimum",
+      "outstanding": 24000000000,
+      "valueBillion": 18.9
+    },
+    {
+      "holder": "Salesforce",
+      "ticker": "CRM",
+      "shares": 86587436,
+      "evidence": "derived",
+      "outstanding": 796000000,
+      "valueBillion": 13.6
+    },
+    {
+      "holder": "Zoom",
+      "ticker": "ZM",
+      "shares": 52862445,
+      "evidence": "derived",
+      "outstanding": 289587390,
+      "valueBillion": 8.3
+    },
+    {
+      "holder": "SK Telecom",
+      "ticker": "SKM",
+      "shares": 38603300,
+      "evidence": "press",
+      "outstanding": 213058972,
+      "valueBillion": 6.1
+    },
+    {
+      "holder": "AMD",
+      "ticker": "AMD",
+      "shares": 30120481,
+      "evidence": "placement",
+      "outstanding": 1640087251,
+      "valueBillion": 4.7
+    },
+    {
+      "holder": "Micron",
+      "ticker": "MU",
+      "shares": 28998678,
+      "evidence": "derived",
+      "outstanding": 1130655076,
+      "valueBillion": 4.6
+    },
+    {
+      "holder": "Microsoft",
+      "ticker": "MSFT",
+      "shares": 12048192,
+      "evidence": "minimum",
+      "outstanding": 7426194552,
+      "valueBillion": 1.9
+    },
+    {
+      "holder": "Broadcom",
+      "ticker": "AVGO",
+      "shares": 12048192,
+      "evidence": "placement",
+      "outstanding": 4783976303,
+      "valueBillion": 1.9
+    },
+    {
+      "holder": "TSMC",
+      "ticker": "TSM",
+      "shares": 6024096,
+      "evidence": "placement",
+      "outstanding": 25932524521,
+      "valueBillion": 0.9
+    }
+  ],
+  "notes": {
+    "shares": 1547676309,
+    "valueBillion": 243,
+    "gainBillion": 140.3,
+    "taxBillion": 34.6,
+    "taxPct": 25
+  },
+  "sensitivity": {
+    "nvidiaPer100MShares": {
+      "VOO": 24.7,
+      "VTI": 21.0,
+      "VT": 13.7
+    },
+    "nvidiaMicrosoftCeiling": {
+      "VOO": 142.6,
+      "VTI": 123.6,
+      "VT": 80.0
+    },
+    "vtiMinusVoo": 164.1,
+    "vtiIndirectAt25PctOff": 844.3,
+    "switchTax": 6000
+  }
+}

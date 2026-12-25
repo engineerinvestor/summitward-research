@@ -1,0 +1,12 @@
+holder,ticker,anthropic_shares,evidence,holder_shares_outstanding,holder_shares_date,stake_source,holder_shares_source
+Amazon,AMZN,1936452353,filing,10813138306,2026-10-21,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm
+Alphabet,GOOG,1774959745,filing,12294000000,2026-10-21,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm
+NVIDIA,NVDA,120481927,minimum,24000000000,2026-12-07,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
+Salesforce,CRM,86587436,derived,796000000,2026-11-27,https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm,https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm
+Zoom,ZM,52862445,derived,289587390,2026-11-13,https://www.sec.gov/Archives/edgar/data/1585521/000158552126000173/zm-20261031.htm,https://www.sec.gov/Archives/edgar/data/1585521/000158552126000173/zm-20261031.htm
+SK Telecom,SKM,38603300,press,213058972,2026-09-30,https://news.bizwatch.co.kr/article/mobile/2026/08/21/0025,company filing
+AMD,AMD,30120481,placement,1640087251,2026-10-28,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,company filing
+Micron,MU,28998678,derived,1130655076,2026-12-10,https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm,https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm
+Microsoft,MSFT,12048192,minimum,7426194552,2026-10-22,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm
+Broadcom,AVGO,12048192,placement,4783976303,2026-11-27,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,company filing
+TSMC,TSM,6024096,placement,25932524521,2025-12-31,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,company filing
