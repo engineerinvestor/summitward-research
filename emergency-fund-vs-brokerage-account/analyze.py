@@ -16,9 +16,12 @@ The test. "Today" is the start of any month in the sample. The job loss comes 0 
 2. The same by month of job loss, for the chart.
 3. The same total wealth split between stocks and T-bills.
 4. How much of the stock a year (or two) without pay uses up.
-5. What a cash reserve did to wealth over the following years.
-6. Whether people lose jobs when stocks are down.
-7. Test cases for the calculator on the page.
+5. What a cash reserve did to wealth over the following years, and what it changed in
+   the year without pay when total wealth is held the same.
+6. Whether people lose jobs when stocks are down, then and up to a year later.
+7. How long the money lasts if stocks fall and stay down (arithmetic, no history).
+8. How much yearly data understates the worst case, using US returns.
+9. Test cases for the calculator on the page.
 
 Standard library only. Writes output/emergency-fund-vs-brokerage-account.json and
 output/income-loss-returns.json, identical to the files in web/src/data/ in the site
@@ -148,8 +151,9 @@ def spell(
     delay: int,
     out: int,
     tax: float,
-) -> tuple[float, bool]:
-    """Share of the stock sold during the spell, and whether the money ran out.
+) -> tuple[float, float, bool]:
+    """Share of the stock sold during the spell, months of spending left at the end
+    (stock and cash, before tax), and whether the money ran out.
 
     Cash is spent first. Shares are counted, so a price fall alone sells nothing.
     """
@@ -163,12 +167,12 @@ def spell(
         sale = (1.0 - use) / (1 - tax)
         if sale > 1e-12:
             if sale > e + 1e-9:
-                return 1.0, True
+                return 1.0, 0.0, True
             kept *= 1 - sale / e if e > 0 else 0
             e -= sale
         e *= gs[t + i + 1] / gs[t + i]
         c *= gb[t + i + 1] / gb[t + i]
-    return 1 - kept, False
+    return 1 - kept, e + c, False
 
 
 def history(
@@ -177,13 +181,14 @@ def history(
     """Run one household through every start month and every delay."""
     start = next(i for i, m in enumerate(months) if m >= first)
     n = len(gs) - 1
-    shares, ran_out, bad_starts = [], 0, []
+    shares, left, ran_out, bad_starts = [], [], 0, []
     total = 0
     for s in range(start, n - MAX_DELAY - out + 1):
         fails = 0
         for h in range(MAX_DELAY + 1):
-            x, short = spell(stock, cash, gs, gb, s, h, out, tax)
+            x, y, short = spell(stock, cash, gs, gb, s, h, out, tax)
             shares.append(x)
+            left.append(y)
             fails += short
         total += 1
         if fails:
@@ -197,6 +202,8 @@ def history(
         "soldMedian": round(median(shares), 4),
         "soldP95": round(quantile(shares, 0.95), 4),
         "soldWorst": round(max(shares), 4),
+        "leftMedian": round(median(left), 2),
+        "leftWorst": round(min(left), 2),
     }
 
 
@@ -224,7 +231,7 @@ def split_test(gs, gb, months) -> list[dict]:
             for cash in (0, 3, 6, 12):
 
                 def short(s: int, h: int, cash=cash) -> bool:
-                    return spell(total - cash, cash, gs, gb, s, h, out, 0.0)[1]
+                    return spell(total - cash, cash, gs, gb, s, h, out, 0.0)[2]
 
                 today = [short(s, 0) for s in range(n - out + 1)]
                 later = [
@@ -241,6 +248,62 @@ def split_test(gs, gb, months) -> list[dict]:
             row["startsToday"], row["startsLater"] = len(today), len(later)
             rows.append(row)
     return rows
+
+
+def same_wealth_row(key: tuple[int, int]) -> dict:
+    """The same total wealth with `cash` months of it in T-bills, after tax on sales.
+    `soldToday` is the worst share of stock sold if the job is lost on day one."""
+    total, cash = key
+    months, _, stock, bill = factor_file("F-F_Research_Data_Factors.csv")
+    gs, gb = growth(stock), growth(bill)
+    row: dict = {"total": total, "cash": cash}
+    for label, first in (("since1926", 0), ("since1946", POSTWAR)):
+        year = history(total - cash, cash, gs, gb, months, 12, TAX_SHARE, first)
+        two = history(total - cash, cash, gs, gb, months, 24, TAX_SHARE, first)
+        k = next(i for i, m in enumerate(months) if m >= first)
+        today = max(
+            spell(total - cash, cash, gs, gb, s, 0, 12, TAX_SHARE)[0]
+            for s in range(k, len(stock) - 12 + 1)
+        )
+        row[label] = {
+            "soldWorst": year["soldWorst"],
+            "soldToday": round(today, 4),
+            "leftWorst": year["leftWorst"],
+            "leftMedian": year["leftMedian"],
+            "ranOut": year["ranOut"],
+            "starts": year["starts"],
+            "ranOut24": two["ranOut"],
+            "starts24": two["starts"],
+        }
+    return row
+
+
+def lasts(years: int, cash: int, fall: float) -> float:
+    """Months of spending covered if stocks fall by `fall` at once and never recover."""
+    return round(cash + years * 12 * (1 - fall) * (1 - TAX_SHARE), 2)
+
+
+def yearly_check(months: list[int], r: list[float]) -> dict:
+    """The one-year test on US returns, monthly and with each calendar year's return
+    spread evenly over its months, as the 16-country check has to do."""
+    years: dict[int, list[float]] = {}
+    for m, x in zip(months, r):
+        years.setdefault(m // 100, []).append(x)
+    out = {}
+    for first in (1927, 1950):
+        ms, flat, actual = [], [], []
+        for y, xs in years.items():
+            if y < first or len(xs) < 12:
+                continue
+            total = growth(xs)[-1]
+            ms += [y * 100 + i + 1 for i in range(12)]
+            flat += [total ** (1 / 12) - 1] * 12
+            actual += xs
+        out[f"since{first}"] = {
+            "yearly": worst_need(ms, flat, 12)["need"],
+            "monthly": worst_need(ms, actual, 12)["need"],
+        }
+    return out
 
 
 def reserve_cost(
@@ -306,6 +369,7 @@ def layoffs(months: list[int], nominal: list[float]) -> dict:
         level *= 1 + r
         peak = max(peak, level)
         dd[m] = level / peak - 1
+    pos = {m: i for i, m in enumerate(months)}
     out = {}
     for key, series, name in (
         ("new", "LNS13008396", "unemployed less than five weeks"),
@@ -330,8 +394,35 @@ def layoffs(months: list[int], nominal: list[float]) -> dict:
                     "shareOfInflow": round(sum(low) / sum(idx), 4),
                     "vsOther": round(mean(low) / mean(high) - 1, 4),
                 }
+            # the same comparison with stocks as they stood `lag` months earlier
+            res["lag20"] = {}
+            for lag in (0, 3, 6, 9, 12, 18):
+                past = [dd[months[pos[m] - lag]] for m in use]
+                low = [x for x, d in zip(idx, past) if d <= -0.20]
+                high = [x for x, d in zip(idx, past) if d > -0.20]
+                res["lag20"][lag] = round(mean(low) / mean(high) - 1, 4)
+            # head counts, not adjusted for the trend
+            res["rawShare20"] = round(
+                sum(num[m] for m in use if dd[m] <= -0.20) / sum(num[m] for m in use),
+                4,
+            )
+            res["crashes20"] = crashes(months, dd, use[0], skip)
             out[f"{key}_{label}"] = res
     return out
+
+
+def crashes(months: list[int], dd: dict[int, float], first: int, skip: set) -> list:
+    """Separate falls of 20% or more, high to recovery. Returns the first month of each
+    that is 20% down."""
+    found, inside = [], False
+    for m in months:
+        if dd[m] == 0:
+            inside = False
+        elif dd[m] <= -0.20 and not inside:
+            inside = True
+            if m >= first and m not in skip:
+                found.append(m)
+    return found
 
 
 def main() -> None:
@@ -465,15 +556,28 @@ def main() -> None:
         for before in (0, 60)
     ]
 
+    with ProcessPoolExecutor() as pool:
+        keys = [(total, cash) for total in (36, 60, 120) for cash in (0, 1, 3, 6, 12)]
+        result["sameWealth"] = list(pool.map(same_wealth_row, keys))
+
     # 6
     result["layoffs"] = layoffs(months, nominal)
+
+    # 7. stock in years of spending, cash in months on top
+    result["crash"] = [
+        {"years": y, "cash": c, "months": {f: lasts(y, c, f / 100) for f in (50, 70)}}
+        for y, c in ((2, 3), (5, 1), (10, 1))
+    ]
+
+    # 8
+    result["yearlyData"] = yearly_check(months, stock)
 
     # other countries, annual data
     jst = OUT / "jst.json"
     if jst.exists():
         result["countries"] = json.loads(jst.read_text())
 
-    # 7. calculator cases: monthly dollars in, compared by the site's tests
+    # 9. calculator cases: monthly dollars in, compared by the site's tests
     cases = []
     for ess, other, cash, stk, out, tax in (
         (5000, 0, 15000, 300000, 12, 0.075),
@@ -572,6 +676,16 @@ def report(x: dict) -> None:
             f" (5th {r['p5']:.1%}, 95th {r['p95']:.1%}), cash ahead {r['cashAhead']:.0%};"
             f" poor-case wealth {r['lowPlain']:.0%} vs {r['lowHeld']:.0%}"
         )
+    print(
+        "\n   Same total wealth, months of it in T-bills, after tax (one year without pay)"
+    )
+    for r in x["sameWealth"]:
+        for k in ("since1926", "since1946"):
+            a = r[k]
+            print(
+                f"  {r['total']} total, {r['cash']:2d} cash, {k}: worst sold {a['soldWorst']:.0%} (lost today {a['soldToday']:.0%}),"
+                f" left worst {a['leftWorst']:.1f} median {a['leftMedian']:.1f}; two years ran out {a['ranOut24']}/{a['starts24']}"
+            )
     print("\n6. New unemployment when stocks were below their high")
     for k, r in x["layoffs"].items():
         cells = "  ".join(
@@ -579,6 +693,13 @@ def report(x: dict) -> None:
             for c in (10, 20, 30)
         )
         print(f"  {k:15s} {r['first']}-{r['last']}  {cells}")
+        print(
+            f"  {'':15s} lags at -20%: {r['lag20']}; head count {r['rawShare20']:.1%}; crashes {r['crashes20']}"
+        )
+    print("\n7. Months covered if stocks fall 50% or 70% and stay there")
+    for r in x["crash"]:
+        print(f"  {r['years']}y stock, {r['cash']} months cash: {r['months']}")
+    print(f"\n8. US worst need, yearly and monthly data: {x['yearlyData']}")
     if "countries" in x:
         c = x["countries"]
         print("\n   16 countries, annual data: worst need for 12 months out")
@@ -586,7 +707,7 @@ def report(x: dict) -> None:
             print(
                 f"  {r['country']:12s} since 1950 {r['since1950']:6.1f} ({r['since1950Start']})  all years {r['all']} ({r['allStart']})"
             )
-    print("\n7. Calculator cases")
+    print("\n9. Calculator cases")
     for c in x["calculator"]:
         print(
             f"  {c['essentials']}-{c['otherIncome']} cash {c['cash']} stock {c['stock']} {c['monthsOut']}m tax {c['tax']}: {c['since1926']}"

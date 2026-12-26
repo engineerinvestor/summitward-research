@@ -1306,7 +1306,9 @@
     "lastBad": 202309,
     "soldMedian": 0.9712,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 0.4,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 935,
@@ -1315,7 +1317,9 @@
     "lastBad": 202309,
     "soldMedian": 0.9691,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 0.43,
+    "leftWorst": 0.0
    }
   },
   {
@@ -1329,7 +1333,9 @@
     "lastBad": 202208,
     "soldMedian": 0.886,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 1.6,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 935,
@@ -1338,7 +1344,9 @@
     "lastBad": 202208,
     "soldMedian": 0.884,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 1.63,
+    "leftWorst": 0.0
    }
   },
   {
@@ -1352,7 +1360,9 @@
     "lastBad": 202201,
     "soldMedian": 0.7182,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 3.94,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 935,
@@ -1361,7 +1371,9 @@
     "lastBad": 202201,
     "soldMedian": 0.7162,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 3.98,
+    "leftWorst": 0.0
    }
   },
   {
@@ -1375,7 +1387,9 @@
     "lastBad": 197304,
     "soldMedian": 0.4718,
     "soldP95": 0.772,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 7.41,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 935,
@@ -1384,7 +1398,9 @@
     "lastBad": 197304,
     "soldMedian": 0.4703,
     "soldP95": 0.7228,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 7.47,
+    "leftWorst": 0.0
    }
   },
   {
@@ -1398,7 +1414,9 @@
     "lastBad": 202211,
     "soldMedian": 1.0,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 0.0,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 923,
@@ -1407,7 +1425,9 @@
     "lastBad": 202211,
     "soldMedian": 1.0,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 0.0,
+    "leftWorst": 0.0
    }
   },
   {
@@ -1421,7 +1441,9 @@
     "lastBad": 202211,
     "soldMedian": 1.0,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 0.0,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 923,
@@ -1430,7 +1452,9 @@
     "lastBad": 202211,
     "soldMedian": 1.0,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 0.0,
+    "leftWorst": 0.0
    }
   },
   {
@@ -1444,7 +1468,9 @@
     "lastBad": 202211,
     "soldMedian": 1.0,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 0.0,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 923,
@@ -1453,7 +1479,9 @@
     "lastBad": 202211,
     "soldMedian": 1.0,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 0.0,
+    "leftWorst": 0.0
    }
   },
   {
@@ -1467,7 +1495,9 @@
     "lastBad": 202211,
     "soldMedian": 1.0,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 0.0,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 923,
@@ -1476,7 +1506,9 @@
     "lastBad": 202211,
     "soldMedian": 1.0,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 0.0,
+    "leftWorst": 0.0
    }
   },
   {
@@ -1490,7 +1522,9 @@
     "lastBad": 193107,
     "soldMedian": 0.4856,
     "soldP95": 0.7422,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 14.43,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 935,
@@ -1499,7 +1533,9 @@
     "lastBad": null,
     "soldMedian": 0.4846,
     "soldP95": 0.7014,
-    "soldWorst": 0.9967
+    "soldWorst": 0.9967,
+    "leftMedian": 14.53,
+    "leftWorst": 0.05
    }
   },
   {
@@ -1513,7 +1549,9 @@
     "lastBad": 193104,
     "soldMedian": 0.443,
     "soldP95": 0.683,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 15.63,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 935,
@@ -1522,7 +1560,9 @@
     "lastBad": null,
     "soldMedian": 0.442,
     "soldP95": 0.6466,
-    "soldWorst": 0.9283
+    "soldWorst": 0.9283,
+    "leftMedian": 15.73,
+    "leftWorst": 1.1
    }
   },
   {
@@ -1536,7 +1576,9 @@
     "lastBad": 193006,
     "soldMedian": 0.3591,
     "soldP95": 0.568,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 17.99,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 935,
@@ -1545,7 +1587,9 @@
     "lastBad": null,
     "soldMedian": 0.3581,
     "soldP95": 0.5347,
-    "soldWorst": 0.7863
+    "soldWorst": 0.7863,
+    "leftMedian": 18.11,
+    "leftWorst": 3.07
    }
   },
   {
@@ -1559,7 +1603,9 @@
     "lastBad": null,
     "soldMedian": 0.2359,
     "soldP95": 0.386,
-    "soldWorst": 0.8486
+    "soldWorst": 0.8486,
+    "leftMedian": 21.46,
+    "leftWorst": 1.11
    },
    "since1946": {
     "starts": 935,
@@ -1568,7 +1614,9 @@
     "lastBad": null,
     "soldMedian": 0.2351,
     "soldP95": 0.3614,
-    "soldWorst": 0.5592
+    "soldWorst": 0.5592,
+    "leftMedian": 21.61,
+    "leftWorst": 5.38
    }
   },
   {
@@ -1582,7 +1630,9 @@
     "lastBad": 202208,
     "soldMedian": 0.9358,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 1.92,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 923,
@@ -1591,7 +1641,9 @@
     "lastBad": 202208,
     "soldMedian": 0.9314,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 2.08,
+    "leftWorst": 0.0
    }
   },
   {
@@ -1605,7 +1657,9 @@
     "lastBad": 202206,
     "soldMedian": 0.893,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 3.21,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 923,
@@ -1614,7 +1668,9 @@
     "lastBad": 202206,
     "soldMedian": 0.8888,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 3.36,
+    "leftWorst": 0.0
    }
   },
   {
@@ -1628,7 +1684,9 @@
     "lastBad": 202204,
     "soldMedian": 0.8088,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 5.76,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 923,
@@ -1637,7 +1695,9 @@
     "lastBad": 202204,
     "soldMedian": 0.8045,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 5.94,
+    "leftWorst": 0.0
    }
   },
   {
@@ -1651,7 +1711,9 @@
     "lastBad": 202201,
     "soldMedian": 0.6849,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 9.46,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 923,
@@ -1660,7 +1722,9 @@
     "lastBad": 202201,
     "soldMedian": 0.6811,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 9.72,
+    "leftWorst": 0.0
    }
   },
   {
@@ -1674,7 +1738,9 @@
     "lastBad": 193004,
     "soldMedian": 0.3237,
     "soldP95": 0.4948,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 28.48,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 935,
@@ -1683,7 +1749,9 @@
     "lastBad": null,
     "soldMedian": 0.323,
     "soldP95": 0.4676,
-    "soldWorst": 0.6644
+    "soldWorst": 0.6644,
+    "leftMedian": 28.66,
+    "leftWorst": 6.82
    }
   },
   {
@@ -1697,7 +1765,9 @@
     "lastBad": 192910,
     "soldMedian": 0.2953,
     "soldP95": 0.4553,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 29.68,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 935,
@@ -1706,7 +1776,9 @@
     "lastBad": null,
     "soldMedian": 0.2947,
     "soldP95": 0.4311,
-    "soldWorst": 0.6188
+    "soldWorst": 0.6188,
+    "leftMedian": 29.85,
+    "leftWorst": 7.5
    }
   },
   {
@@ -1720,7 +1792,9 @@
     "lastBad": null,
     "soldMedian": 0.2394,
     "soldP95": 0.3786,
-    "soldWorst": 0.9111
+    "soldWorst": 0.9111,
+    "leftMedian": 32.05,
+    "leftWorst": 1.16
    },
    "since1946": {
     "starts": 935,
@@ -1729,7 +1803,9 @@
     "lastBad": null,
     "soldMedian": 0.2387,
     "soldP95": 0.3565,
-    "soldWorst": 0.5242
+    "soldWorst": 0.5242,
+    "leftMedian": 32.24,
+    "leftWorst": 8.88
    }
   },
   {
@@ -1743,7 +1819,9 @@
     "lastBad": null,
     "soldMedian": 0.1573,
     "soldP95": 0.2573,
-    "soldWorst": 0.5657
+    "soldWorst": 0.5657,
+    "leftMedian": 35.52,
+    "leftWorst": 3.68
    },
    "since1946": {
     "starts": 935,
@@ -1752,7 +1830,9 @@
     "lastBad": null,
     "soldMedian": 0.1568,
     "soldP95": 0.2409,
-    "soldWorst": 0.3728
+    "soldWorst": 0.3728,
+    "leftMedian": 35.74,
+    "leftWorst": 11.1
    }
   },
   {
@@ -1766,7 +1846,9 @@
     "lastBad": 200801,
     "soldMedian": 0.6238,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 17.0,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 923,
@@ -1775,7 +1857,9 @@
     "lastBad": 200801,
     "soldMedian": 0.6209,
     "soldP95": 0.953,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 17.34,
+    "leftWorst": 0.0
    }
   },
   {
@@ -1789,7 +1873,9 @@
     "lastBad": 200712,
     "soldMedian": 0.5953,
     "soldP95": 0.9701,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 18.29,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 923,
@@ -1798,7 +1884,9 @@
     "lastBad": 200712,
     "soldMedian": 0.5925,
     "soldP95": 0.9179,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 18.66,
+    "leftWorst": 0.0
    }
   },
   {
@@ -1812,7 +1900,9 @@
     "lastBad": 200009,
     "soldMedian": 0.5392,
     "soldP95": 0.8935,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 20.81,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 923,
@@ -1821,7 +1911,9 @@
     "lastBad": 200009,
     "soldMedian": 0.5363,
     "soldP95": 0.8463,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 21.24,
+    "leftWorst": 0.0
    }
   },
   {
@@ -1835,7 +1927,9 @@
     "lastBad": 193104,
     "soldMedian": 0.4566,
     "soldP95": 0.7747,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 24.53,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 923,
@@ -1844,7 +1938,9 @@
     "lastBad": null,
     "soldMedian": 0.454,
     "soldP95": 0.7341,
-    "soldWorst": 0.9636
+    "soldWorst": 0.9636,
+    "leftMedian": 25.02,
+    "leftWorst": 0.83
    }
   },
   {
@@ -1858,7 +1954,9 @@
     "lastBad": null,
     "soldMedian": 0.1942,
     "soldP95": 0.2969,
-    "soldWorst": 0.7069
+    "soldWorst": 0.7069,
+    "leftMedian": 56.62,
+    "leftWorst": 4.7
    },
    "since1946": {
     "starts": 935,
@@ -1867,7 +1965,9 @@
     "lastBad": null,
     "soldMedian": 0.1938,
     "soldP95": 0.2806,
-    "soldWorst": 0.3987
+    "soldWorst": 0.3987,
+    "leftMedian": 56.96,
+    "leftWorst": 18.27
    }
   },
   {
@@ -1881,7 +1981,9 @@
     "lastBad": null,
     "soldMedian": 0.1772,
     "soldP95": 0.2732,
-    "soldWorst": 0.6619
+    "soldWorst": 0.6619,
+    "leftMedian": 57.83,
+    "leftWorst": 5.19
    },
    "since1946": {
     "starts": 935,
@@ -1890,7 +1992,9 @@
     "lastBad": null,
     "soldMedian": 0.1768,
     "soldP95": 0.2587,
-    "soldWorst": 0.3713
+    "soldWorst": 0.3713,
+    "leftMedian": 58.16,
+    "leftWorst": 18.95
    }
   },
   {
@@ -1904,7 +2008,9 @@
     "lastBad": null,
     "soldMedian": 0.1436,
     "soldP95": 0.2272,
-    "soldWorst": 0.5467
+    "soldWorst": 0.5467,
+    "leftMedian": 60.16,
+    "leftWorst": 6.35
    },
    "since1946": {
     "starts": 935,
@@ -1913,7 +2019,9 @@
     "lastBad": null,
     "soldMedian": 0.1432,
     "soldP95": 0.2139,
-    "soldWorst": 0.3145
+    "soldWorst": 0.3145,
+    "leftMedian": 60.54,
+    "leftWorst": 20.18
    }
   },
   {
@@ -1927,7 +2035,9 @@
     "lastBad": null,
     "soldMedian": 0.0944,
     "soldP95": 0.1544,
-    "soldWorst": 0.3394
+    "soldWorst": 0.3394,
+    "leftMedian": 63.66,
+    "leftWorst": 8.67
    },
    "since1946": {
     "starts": 935,
@@ -1936,7 +2046,9 @@
     "lastBad": null,
     "soldMedian": 0.0941,
     "soldP95": 0.1446,
-    "soldWorst": 0.2237
+    "soldWorst": 0.2237,
+    "leftMedian": 64.03,
+    "leftWorst": 22.11
    }
   },
   {
@@ -1950,7 +2062,9 @@
     "lastBad": 193006,
     "soldMedian": 0.3743,
     "soldP95": 0.6048,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 47.14,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 923,
@@ -1959,7 +2073,9 @@
     "lastBad": null,
     "soldMedian": 0.3726,
     "soldP95": 0.5718,
-    "soldWorst": 0.7349
+    "soldWorst": 0.7349,
+    "leftMedian": 47.96,
+    "leftWorst": 10.1
    }
   },
   {
@@ -1973,7 +2089,9 @@
     "lastBad": 193004,
     "soldMedian": 0.3572,
     "soldP95": 0.5821,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 48.43,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 923,
@@ -1982,7 +2100,9 @@
     "lastBad": null,
     "soldMedian": 0.3555,
     "soldP95": 0.5507,
-    "soldWorst": 0.7102
+    "soldWorst": 0.7102,
+    "leftMedian": 49.25,
+    "leftWorst": 10.98
    }
   },
   {
@@ -1996,7 +2116,9 @@
     "lastBad": 192910,
     "soldMedian": 0.3235,
     "soldP95": 0.5361,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 50.99,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 923,
@@ -2005,7 +2127,9 @@
     "lastBad": null,
     "soldMedian": 0.3218,
     "soldP95": 0.5078,
-    "soldWorst": 0.6594
+    "soldWorst": 0.6594,
+    "leftMedian": 51.8,
+    "leftWorst": 12.59
    }
   },
   {
@@ -2019,7 +2143,9 @@
     "lastBad": 192909,
     "soldMedian": 0.274,
     "soldP95": 0.4648,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 54.7,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 923,
@@ -2028,7 +2154,9 @@
     "lastBad": null,
     "soldMedian": 0.2724,
     "soldP95": 0.4405,
-    "soldWorst": 0.5782
+    "soldWorst": 0.5782,
+    "leftMedian": 55.62,
+    "leftWorst": 14.47
    }
   },
   {
@@ -2042,7 +2170,9 @@
     "lastBad": null,
     "soldMedian": 0.1387,
     "soldP95": 0.212,
-    "soldWorst": 0.5049
+    "soldWorst": 0.5049,
+    "leftMedian": 84.76,
+    "leftWorst": 9.69
    },
    "since1946": {
     "starts": 935,
@@ -2051,7 +2181,9 @@
     "lastBad": null,
     "soldMedian": 0.1384,
     "soldP95": 0.2004,
-    "soldWorst": 0.2848
+    "soldWorst": 0.2848,
+    "leftMedian": 85.26,
+    "leftWorst": 29.19
    }
   },
   {
@@ -2065,7 +2197,9 @@
     "lastBad": null,
     "soldMedian": 0.1266,
     "soldP95": 0.1951,
-    "soldWorst": 0.4728
+    "soldWorst": 0.4728,
+    "leftMedian": 85.96,
+    "leftWorst": 10.19
    },
    "since1946": {
     "starts": 935,
@@ -2074,7 +2208,9 @@
     "lastBad": null,
     "soldMedian": 0.1263,
     "soldP95": 0.1848,
-    "soldWorst": 0.2652
+    "soldWorst": 0.2652,
+    "leftMedian": 86.45,
+    "leftWorst": 29.75
    }
   },
   {
@@ -2088,7 +2224,9 @@
     "lastBad": null,
     "soldMedian": 0.1026,
     "soldP95": 0.1623,
-    "soldWorst": 0.3905
+    "soldWorst": 0.3905,
+    "leftMedian": 88.32,
+    "leftWorst": 11.34
    },
    "since1946": {
     "starts": 935,
@@ -2097,7 +2235,9 @@
     "lastBad": null,
     "soldMedian": 0.1023,
     "soldP95": 0.1528,
-    "soldWorst": 0.2247
+    "soldWorst": 0.2247,
+    "leftMedian": 88.82,
+    "leftWorst": 30.96
    }
   },
   {
@@ -2111,7 +2251,9 @@
     "lastBad": null,
     "soldMedian": 0.0674,
     "soldP95": 0.1103,
-    "soldWorst": 0.2424
+    "soldWorst": 0.2424,
+    "leftMedian": 91.8,
+    "leftWorst": 13.66
    },
    "since1946": {
     "starts": 935,
@@ -2120,7 +2262,9 @@
     "lastBad": null,
     "soldMedian": 0.0672,
     "soldP95": 0.1033,
-    "soldWorst": 0.1598
+    "soldWorst": 0.1598,
+    "leftMedian": 92.31,
+    "leftWorst": 32.9
    }
   },
   {
@@ -2134,7 +2278,9 @@
     "lastBad": null,
     "soldMedian": 0.2674,
     "soldP95": 0.432,
-    "soldWorst": 0.9242
+    "soldWorst": 0.9242,
+    "leftMedian": 77.37,
+    "leftWorst": 2.62
    },
    "since1946": {
     "starts": 923,
@@ -2143,7 +2289,9 @@
     "lastBad": null,
     "soldMedian": 0.2661,
     "soldP95": 0.4084,
-    "soldWorst": 0.525
+    "soldWorst": 0.525,
+    "leftMedian": 78.57,
+    "leftWorst": 22.52
    }
   },
   {
@@ -2157,7 +2305,9 @@
     "lastBad": null,
     "soldMedian": 0.2551,
     "soldP95": 0.4158,
-    "soldWorst": 0.8938
+    "soldWorst": 0.8938,
+    "leftMedian": 78.65,
+    "leftWorst": 3.27
    },
    "since1946": {
     "starts": 923,
@@ -2166,7 +2316,9 @@
     "lastBad": null,
     "soldMedian": 0.2539,
     "soldP95": 0.3934,
-    "soldWorst": 0.5073
+    "soldWorst": 0.5073,
+    "leftMedian": 79.85,
+    "leftWorst": 23.03
    }
   },
   {
@@ -2180,7 +2332,9 @@
     "lastBad": null,
     "soldMedian": 0.2311,
     "soldP95": 0.3829,
-    "soldWorst": 0.8337
+    "soldWorst": 0.8337,
+    "leftMedian": 81.15,
+    "leftWorst": 4.78
    },
    "since1946": {
     "starts": 923,
@@ -2189,7 +2343,9 @@
     "lastBad": null,
     "soldMedian": 0.2298,
     "soldP95": 0.3627,
-    "soldWorst": 0.471
+    "soldWorst": 0.471,
+    "leftMedian": 82.45,
+    "leftWorst": 24.13
    }
   },
   {
@@ -2203,7 +2359,9 @@
     "lastBad": null,
     "soldMedian": 0.1957,
     "soldP95": 0.332,
-    "soldWorst": 0.7191
+    "soldWorst": 0.7191,
+    "leftMedian": 84.92,
+    "leftWorst": 7.24
    },
    "since1946": {
     "starts": 923,
@@ -2212,7 +2370,9 @@
     "lastBad": null,
     "soldMedian": 0.1946,
     "soldP95": 0.3146,
-    "soldWorst": 0.413
+    "soldWorst": 0.413,
+    "leftMedian": 86.23,
+    "leftWorst": 25.92
    }
   },
   {
@@ -2226,7 +2386,9 @@
     "lastBad": null,
     "soldMedian": 0.0971,
     "soldP95": 0.1484,
-    "soldWorst": 0.3534
+    "soldWorst": 0.3534,
+    "leftMedian": 126.96,
+    "leftWorst": 17.17
    },
    "since1946": {
     "starts": 935,
@@ -2235,7 +2397,9 @@
     "lastBad": null,
     "soldMedian": 0.0969,
     "soldP95": 0.1403,
-    "soldWorst": 0.1993
+    "soldWorst": 0.1993,
+    "leftMedian": 127.7,
+    "leftWorst": 45.36
    }
   },
   {
@@ -2249,7 +2413,9 @@
     "lastBad": null,
     "soldMedian": 0.0886,
     "soldP95": 0.1366,
-    "soldWorst": 0.331
+    "soldWorst": 0.331,
+    "leftMedian": 128.16,
+    "leftWorst": 17.67
    },
    "since1946": {
     "starts": 935,
@@ -2258,7 +2424,9 @@
     "lastBad": null,
     "soldMedian": 0.0884,
     "soldP95": 0.1293,
-    "soldWorst": 0.1857
+    "soldWorst": 0.1857,
+    "leftMedian": 128.89,
+    "leftWorst": 45.92
    }
   },
   {
@@ -2272,7 +2440,9 @@
     "lastBad": null,
     "soldMedian": 0.0718,
     "soldP95": 0.1136,
-    "soldWorst": 0.2733
+    "soldWorst": 0.2733,
+    "leftMedian": 130.51,
+    "leftWorst": 18.83
    },
    "since1946": {
     "starts": 935,
@@ -2281,7 +2451,9 @@
     "lastBad": null,
     "soldMedian": 0.0716,
     "soldP95": 0.1069,
-    "soldWorst": 0.1573
+    "soldWorst": 0.1573,
+    "leftMedian": 131.27,
+    "leftWorst": 47.13
    }
   },
   {
@@ -2295,7 +2467,9 @@
     "lastBad": null,
     "soldMedian": 0.0472,
     "soldP95": 0.0772,
-    "soldWorst": 0.1697
+    "soldWorst": 0.1697,
+    "leftMedian": 134.01,
+    "leftWorst": 21.15
    },
    "since1946": {
     "starts": 935,
@@ -2304,7 +2478,9 @@
     "lastBad": null,
     "soldMedian": 0.047,
     "soldP95": 0.0723,
-    "soldWorst": 0.1118
+    "soldWorst": 0.1118,
+    "leftMedian": 134.7,
+    "leftWorst": 49.07
    }
   },
   {
@@ -2318,7 +2494,9 @@
     "lastBad": null,
     "soldMedian": 0.1872,
     "soldP95": 0.3024,
-    "soldWorst": 0.647
+    "soldWorst": 0.647,
+    "leftMedian": 122.61,
+    "leftWorst": 12.57
    },
    "since1946": {
     "starts": 923,
@@ -2327,7 +2505,9 @@
     "lastBad": null,
     "soldMedian": 0.1863,
     "soldP95": 0.2859,
-    "soldWorst": 0.3675
+    "soldWorst": 0.3675,
+    "leftMedian": 124.59,
+    "leftWorst": 39.69
    }
   },
   {
@@ -2341,7 +2521,9 @@
     "lastBad": null,
     "soldMedian": 0.1786,
     "soldP95": 0.291,
-    "soldWorst": 0.6257
+    "soldWorst": 0.6257,
+    "leftMedian": 123.91,
+    "leftWorst": 12.92
    },
    "since1946": {
     "starts": 923,
@@ -2350,7 +2532,9 @@
     "lastBad": null,
     "soldMedian": 0.1778,
     "soldP95": 0.2754,
-    "soldWorst": 0.3551
+    "soldWorst": 0.3551,
+    "leftMedian": 125.87,
+    "leftWorst": 40.2
    }
   },
   {
@@ -2364,7 +2548,9 @@
     "lastBad": null,
     "soldMedian": 0.1618,
     "soldP95": 0.268,
-    "soldWorst": 0.5836
+    "soldWorst": 0.5836,
+    "leftMedian": 126.46,
+    "leftWorst": 13.62
    },
    "since1946": {
     "starts": 923,
@@ -2373,7 +2559,9 @@
     "lastBad": null,
     "soldMedian": 0.1609,
     "soldP95": 0.2539,
-    "soldWorst": 0.3297
+    "soldWorst": 0.3297,
+    "leftMedian": 128.45,
+    "leftWorst": 41.3
    }
   },
   {
@@ -2387,7 +2575,9 @@
     "lastBad": null,
     "soldMedian": 0.137,
     "soldP95": 0.2324,
-    "soldWorst": 0.5034
+    "soldWorst": 0.5034,
+    "leftMedian": 130.21,
+    "leftWorst": 14.93
    },
    "since1946": {
     "starts": 923,
@@ -2396,7 +2586,9 @@
     "lastBad": null,
     "soldMedian": 0.1362,
     "soldP95": 0.2202,
-    "soldWorst": 0.2891
+    "soldWorst": 0.2891,
+    "leftMedian": 132.25,
+    "leftWorst": 43.08
    }
   },
   {
@@ -2410,7 +2602,9 @@
     "lastBad": null,
     "soldMedian": 0.0647,
     "soldP95": 0.099,
-    "soldWorst": 0.2356
+    "soldWorst": 0.2356,
+    "leftMedian": 197.27,
+    "leftWorst": 29.65
    },
    "since1946": {
     "starts": 935,
@@ -2419,7 +2613,9 @@
     "lastBad": null,
     "soldMedian": 0.0646,
     "soldP95": 0.0935,
-    "soldWorst": 0.1329
+    "soldWorst": 0.1329,
+    "leftMedian": 198.41,
+    "leftWorst": 72.32
    }
   },
   {
@@ -2433,7 +2629,9 @@
     "lastBad": null,
     "soldMedian": 0.0591,
     "soldP95": 0.0911,
-    "soldWorst": 0.2206
+    "soldWorst": 0.2206,
+    "leftMedian": 198.47,
+    "leftWorst": 30.15
    },
    "since1946": {
     "starts": 935,
@@ -2442,7 +2640,9 @@
     "lastBad": null,
     "soldMedian": 0.0589,
     "soldP95": 0.0862,
-    "soldWorst": 0.1238
+    "soldWorst": 0.1238,
+    "leftMedian": 199.59,
+    "leftWorst": 72.88
    }
   },
   {
@@ -2456,7 +2656,9 @@
     "lastBad": null,
     "soldMedian": 0.0479,
     "soldP95": 0.0757,
-    "soldWorst": 0.1822
+    "soldWorst": 0.1822,
+    "leftMedian": 200.85,
+    "leftWorst": 31.31
    },
    "since1946": {
     "starts": 935,
@@ -2465,7 +2667,9 @@
     "lastBad": null,
     "soldMedian": 0.0477,
     "soldP95": 0.0713,
-    "soldWorst": 0.1048
+    "soldWorst": 0.1048,
+    "leftMedian": 201.91,
+    "leftWorst": 74.09
    }
   },
   {
@@ -2479,7 +2683,9 @@
     "lastBad": null,
     "soldMedian": 0.0315,
     "soldP95": 0.0515,
-    "soldWorst": 0.1131
+    "soldWorst": 0.1131,
+    "leftMedian": 204.34,
+    "leftWorst": 33.63
    },
    "since1946": {
     "starts": 935,
@@ -2488,7 +2694,9 @@
     "lastBad": null,
     "soldMedian": 0.0314,
     "soldP95": 0.0482,
-    "soldWorst": 0.0746
+    "soldWorst": 0.0746,
+    "leftMedian": 205.39,
+    "leftWorst": 76.02
    }
   },
   {
@@ -2502,7 +2710,9 @@
     "lastBad": null,
     "soldMedian": 0.1248,
     "soldP95": 0.2016,
-    "soldWorst": 0.4313
+    "soldWorst": 0.4313,
+    "leftMedian": 198.19,
+    "leftWorst": 25.04
    },
    "since1946": {
     "starts": 923,
@@ -2511,7 +2721,9 @@
     "lastBad": null,
     "soldMedian": 0.1242,
     "soldP95": 0.1906,
-    "soldWorst": 0.245
+    "soldWorst": 0.245,
+    "leftMedian": 201.15,
+    "leftWorst": 68.3
    }
   },
   {
@@ -2525,7 +2737,9 @@
     "lastBad": null,
     "soldMedian": 0.1191,
     "soldP95": 0.194,
-    "soldWorst": 0.4171
+    "soldWorst": 0.4171,
+    "leftMedian": 199.46,
+    "leftWorst": 25.4
    },
    "since1946": {
     "starts": 923,
@@ -2534,7 +2748,9 @@
     "lastBad": null,
     "soldMedian": 0.1185,
     "soldP95": 0.1836,
-    "soldWorst": 0.2367
+    "soldWorst": 0.2367,
+    "leftMedian": 202.48,
+    "leftWorst": 68.82
    }
   },
   {
@@ -2548,7 +2764,9 @@
     "lastBad": null,
     "soldMedian": 0.1078,
     "soldP95": 0.1787,
-    "soldWorst": 0.3891
+    "soldWorst": 0.3891,
+    "leftMedian": 201.94,
+    "leftWorst": 26.1
    },
    "since1946": {
     "starts": 923,
@@ -2557,7 +2775,9 @@
     "lastBad": null,
     "soldMedian": 0.1073,
     "soldP95": 0.1693,
-    "soldWorst": 0.2198
+    "soldWorst": 0.2198,
+    "leftMedian": 205.12,
+    "leftWorst": 69.91
    }
   },
   {
@@ -2571,7 +2791,9 @@
     "lastBad": null,
     "soldMedian": 0.0913,
     "soldP95": 0.1549,
-    "soldWorst": 0.3356
+    "soldWorst": 0.3356,
+    "leftMedian": 205.7,
+    "leftWorst": 27.4
    },
    "since1946": {
     "starts": 923,
@@ -2580,7 +2802,9 @@
     "lastBad": null,
     "soldMedian": 0.0908,
     "soldP95": 0.1468,
-    "soldWorst": 0.1927
+    "soldWorst": 0.1927,
+    "leftMedian": 208.91,
+    "leftWorst": 71.7
    }
   },
   {
@@ -2594,7 +2818,9 @@
     "lastBad": null,
     "soldMedian": 0.0388,
     "soldP95": 0.0594,
-    "soldWorst": 0.1414
+    "soldWorst": 0.1414,
+    "leftMedian": 337.91,
+    "leftWorst": 54.6
    },
    "since1946": {
     "starts": 935,
@@ -2603,7 +2829,9 @@
     "lastBad": null,
     "soldMedian": 0.0388,
     "soldP95": 0.0561,
-    "soldWorst": 0.0797
+    "soldWorst": 0.0797,
+    "leftMedian": 339.75,
+    "leftWorst": 126.22
    }
   },
   {
@@ -2617,7 +2845,9 @@
     "lastBad": null,
     "soldMedian": 0.0354,
     "soldP95": 0.0546,
-    "soldWorst": 0.1324
+    "soldWorst": 0.1324,
+    "leftMedian": 339.18,
+    "leftWorst": 55.1
    },
    "since1946": {
     "starts": 935,
@@ -2626,7 +2856,9 @@
     "lastBad": null,
     "soldMedian": 0.0354,
     "soldP95": 0.0517,
-    "soldWorst": 0.0743
+    "soldWorst": 0.0743,
+    "leftMedian": 340.92,
+    "leftWorst": 126.78
    }
   },
   {
@@ -2640,7 +2872,9 @@
     "lastBad": null,
     "soldMedian": 0.0287,
     "soldP95": 0.0454,
-    "soldWorst": 0.1093
+    "soldWorst": 0.1093,
+    "leftMedian": 341.51,
+    "leftWorst": 56.26
    },
    "since1946": {
     "starts": 935,
@@ -2649,7 +2883,9 @@
     "lastBad": null,
     "soldMedian": 0.0286,
     "soldP95": 0.0428,
-    "soldWorst": 0.0629
+    "soldWorst": 0.0629,
+    "leftMedian": 343.32,
+    "leftWorst": 127.99
    }
   },
   {
@@ -2663,7 +2899,9 @@
     "lastBad": null,
     "soldMedian": 0.0189,
     "soldP95": 0.0309,
-    "soldWorst": 0.0679
+    "soldWorst": 0.0679,
+    "leftMedian": 345.01,
+    "leftWorst": 58.58
    },
    "since1946": {
     "starts": 935,
@@ -2672,7 +2910,9 @@
     "lastBad": null,
     "soldMedian": 0.0188,
     "soldP95": 0.0289,
-    "soldWorst": 0.0447
+    "soldWorst": 0.0447,
+    "leftMedian": 346.76,
+    "leftWorst": 129.93
    }
   },
   {
@@ -2686,7 +2926,9 @@
     "lastBad": null,
     "soldMedian": 0.0749,
     "soldP95": 0.121,
-    "soldWorst": 0.2588
+    "soldWorst": 0.2588,
+    "leftMedian": 349.02,
+    "leftWorst": 50.0
    },
    "since1946": {
     "starts": 923,
@@ -2695,7 +2937,9 @@
     "lastBad": null,
     "soldMedian": 0.0745,
     "soldP95": 0.1144,
-    "soldWorst": 0.147
+    "soldWorst": 0.147,
+    "leftMedian": 354.36,
+    "leftWorst": 125.53
    }
   },
   {
@@ -2709,7 +2953,9 @@
     "lastBad": null,
     "soldMedian": 0.0714,
     "soldP95": 0.1164,
-    "soldWorst": 0.2503
+    "soldWorst": 0.2503,
+    "leftMedian": 350.28,
+    "leftWorst": 50.35
    },
    "since1946": {
     "starts": 923,
@@ -2718,7 +2964,9 @@
     "lastBad": null,
     "soldMedian": 0.0711,
     "soldP95": 0.1101,
-    "soldWorst": 0.142
+    "soldWorst": 0.142,
+    "leftMedian": 355.66,
+    "leftWorst": 126.05
    }
   },
   {
@@ -2732,7 +2980,9 @@
     "lastBad": null,
     "soldMedian": 0.0647,
     "soldP95": 0.1072,
-    "soldWorst": 0.2334
+    "soldWorst": 0.2334,
+    "leftMedian": 352.93,
+    "leftWorst": 51.05
    },
    "since1946": {
     "starts": 923,
@@ -2741,7 +2991,9 @@
     "lastBad": null,
     "soldMedian": 0.0644,
     "soldP95": 0.1016,
-    "soldWorst": 0.1319
+    "soldWorst": 0.1319,
+    "leftMedian": 358.38,
+    "leftWorst": 127.14
    }
   },
   {
@@ -2755,7 +3007,9 @@
     "lastBad": null,
     "soldMedian": 0.0548,
     "soldP95": 0.093,
-    "soldWorst": 0.2014
+    "soldWorst": 0.2014,
+    "leftMedian": 356.7,
+    "leftWorst": 52.36
    },
    "since1946": {
     "starts": 923,
@@ -2764,7 +3018,9 @@
     "lastBad": null,
     "soldMedian": 0.0545,
     "soldP95": 0.0881,
-    "soldWorst": 0.1156
+    "soldWorst": 0.1156,
+    "leftMedian": 362.24,
+    "leftWorst": 128.93
    }
   }
  ],
@@ -2874,6 +3130,368 @@
    "lowHeld": 0.8049
   }
  ],
+ "sameWealth": [
+  {
+   "total": 36,
+   "cash": 0,
+   "since1926": {
+    "soldWorst": 1.0,
+    "soldToday": 0.6043,
+    "leftWorst": 0.0,
+    "leftMedian": 28.48,
+    "ranOut": 4,
+    "starts": 1169,
+    "ranOut24": 102,
+    "starts24": 1157
+   },
+   "since1946": {
+    "soldWorst": 0.6644,
+    "soldToday": 0.4969,
+    "leftWorst": 6.82,
+    "leftMedian": 28.66,
+    "ranOut": 0,
+    "starts": 935,
+    "ranOut24": 57,
+    "starts24": 923
+   }
+  },
+  {
+   "total": 36,
+   "cash": 1,
+   "since1926": {
+    "soldWorst": 1.0,
+    "soldToday": 0.5907,
+    "leftWorst": 0.0,
+    "leftMedian": 28.51,
+    "ranOut": 3,
+    "starts": 1169,
+    "ranOut24": 97,
+    "starts24": 1157
+   },
+   "since1946": {
+    "soldWorst": 0.6365,
+    "soldToday": 0.4803,
+    "leftWorst": 7.03,
+    "leftMedian": 28.67,
+    "ranOut": 0,
+    "starts": 935,
+    "ranOut24": 54,
+    "starts24": 923
+   }
+  },
+  {
+   "total": 36,
+   "cash": 3,
+   "since1926": {
+    "soldWorst": 0.994,
+    "soldToday": 0.5379,
+    "leftWorst": 0.08,
+    "leftMedian": 28.54,
+    "ranOut": 0,
+    "starts": 1169,
+    "ranOut24": 88,
+    "starts24": 1157
+   },
+   "since1946": {
+    "soldWorst": 0.5719,
+    "soldToday": 0.4376,
+    "leftWorst": 7.45,
+    "leftMedian": 28.71,
+    "ranOut": 0,
+    "starts": 935,
+    "ranOut24": 45,
+    "starts24": 923
+   }
+  },
+  {
+   "total": 36,
+   "cash": 6,
+   "since1926": {
+    "soldWorst": 0.6788,
+    "soldToday": 0.4201,
+    "leftWorst": 2.43,
+    "leftMedian": 28.49,
+    "ranOut": 0,
+    "starts": 1169,
+    "ranOut24": 67,
+    "starts24": 1157
+   },
+   "since1946": {
+    "soldWorst": 0.4474,
+    "soldToday": 0.3476,
+    "leftWorst": 8.24,
+    "leftMedian": 28.67,
+    "ranOut": 0,
+    "starts": 935,
+    "ranOut24": 29,
+    "starts24": 923
+   }
+  },
+  {
+   "total": 36,
+   "cash": 12,
+   "since1926": {
+    "soldWorst": 0.184,
+    "soldToday": 0.0814,
+    "leftWorst": 8.09,
+    "leftMedian": 28.2,
+    "ranOut": 0,
+    "starts": 1169,
+    "ranOut24": 30,
+    "starts24": 1157
+   },
+   "since1946": {
+    "soldWorst": 0.184,
+    "soldToday": 0.0814,
+    "leftWorst": 10.49,
+    "leftMedian": 28.36,
+    "ranOut": 0,
+    "starts": 935,
+    "ranOut24": 2,
+    "starts24": 923
+   }
+  },
+  {
+   "total": 60,
+   "cash": 0,
+   "since1926": {
+    "soldWorst": 0.7069,
+    "soldToday": 0.3626,
+    "leftWorst": 4.7,
+    "leftMedian": 56.62,
+    "ranOut": 0,
+    "starts": 1169,
+    "ranOut24": 12,
+    "starts24": 1157
+   },
+   "since1946": {
+    "soldWorst": 0.3987,
+    "soldToday": 0.2982,
+    "leftWorst": 18.27,
+    "leftMedian": 56.96,
+    "ranOut": 0,
+    "starts": 935,
+    "ranOut24": 0,
+    "starts24": 923
+   }
+  },
+  {
+   "total": 60,
+   "cash": 1,
+   "since1926": {
+    "soldWorst": 0.6732,
+    "soldToday": 0.3504,
+    "leftWorst": 4.99,
+    "leftMedian": 56.66,
+    "ranOut": 0,
+    "starts": 1169,
+    "ranOut24": 12,
+    "starts24": 1157
+   },
+   "since1946": {
+    "soldWorst": 0.3776,
+    "soldToday": 0.2849,
+    "leftWorst": 18.47,
+    "leftMedian": 56.98,
+    "ranOut": 0,
+    "starts": 935,
+    "ranOut24": 0,
+    "starts24": 923
+   }
+  },
+  {
+   "total": 60,
+   "cash": 3,
+   "since1926": {
+    "soldWorst": 0.5755,
+    "soldToday": 0.3114,
+    "leftWorst": 5.73,
+    "leftMedian": 56.65,
+    "ranOut": 0,
+    "starts": 1169,
+    "ranOut24": 7,
+    "starts24": 1157
+   },
+   "since1946": {
+    "soldWorst": 0.3311,
+    "soldToday": 0.2533,
+    "leftWorst": 18.83,
+    "leftMedian": 57.0,
+    "ranOut": 0,
+    "starts": 935,
+    "ranOut24": 0,
+    "starts24": 923
+   }
+  },
+  {
+   "total": 60,
+   "cash": 6,
+   "since1926": {
+    "soldWorst": 0.3771,
+    "soldToday": 0.2334,
+    "leftWorst": 7.43,
+    "leftMedian": 56.63,
+    "ranOut": 0,
+    "starts": 1169,
+    "ranOut24": 3,
+    "starts24": 1157
+   },
+   "since1946": {
+    "soldWorst": 0.2485,
+    "soldToday": 0.1931,
+    "leftWorst": 19.42,
+    "leftMedian": 56.96,
+    "ranOut": 0,
+    "starts": 935,
+    "ranOut24": 0,
+    "starts24": 923
+   }
+  },
+  {
+   "total": 60,
+   "cash": 12,
+   "since1926": {
+    "soldWorst": 0.092,
+    "soldToday": 0.0407,
+    "leftWorst": 13.08,
+    "leftMedian": 56.32,
+    "ranOut": 0,
+    "starts": 1169,
+    "ranOut24": 0,
+    "starts24": 1157
+   },
+   "since1946": {
+    "soldWorst": 0.092,
+    "soldToday": 0.0407,
+    "leftWorst": 21.27,
+    "leftMedian": 56.64,
+    "ranOut": 0,
+    "starts": 935,
+    "ranOut24": 0,
+    "starts24": 923
+   }
+  },
+  {
+   "total": 120,
+   "cash": 0,
+   "since1926": {
+    "soldWorst": 0.3534,
+    "soldToday": 0.1813,
+    "leftWorst": 17.17,
+    "leftMedian": 126.96,
+    "ranOut": 0,
+    "starts": 1169,
+    "ranOut24": 0,
+    "starts24": 1157
+   },
+   "since1946": {
+    "soldWorst": 0.1993,
+    "soldToday": 0.1491,
+    "leftWorst": 45.36,
+    "leftMedian": 127.7,
+    "ranOut": 0,
+    "starts": 935,
+    "ranOut24": 0,
+    "starts24": 923
+   }
+  },
+  {
+   "total": 120,
+   "cash": 1,
+   "since1926": {
+    "soldWorst": 0.3337,
+    "soldToday": 0.1737,
+    "leftWorst": 17.46,
+    "leftMedian": 126.99,
+    "ranOut": 0,
+    "starts": 1169,
+    "ranOut24": 0,
+    "starts24": 1157
+   },
+   "since1946": {
+    "soldWorst": 0.1872,
+    "soldToday": 0.1413,
+    "leftWorst": 45.47,
+    "leftMedian": 127.71,
+    "ranOut": 0,
+    "starts": 935,
+    "ranOut24": 0,
+    "starts24": 923
+   }
+  },
+  {
+   "total": 120,
+   "cash": 3,
+   "since1926": {
+    "soldWorst": 0.2803,
+    "soldToday": 0.1517,
+    "leftWorst": 18.21,
+    "leftMedian": 127.01,
+    "ranOut": 0,
+    "starts": 1169,
+    "ranOut24": 0,
+    "starts24": 1157
+   },
+   "since1946": {
+    "soldWorst": 0.1613,
+    "soldToday": 0.1234,
+    "leftWorst": 45.78,
+    "leftMedian": 127.73,
+    "ranOut": 0,
+    "starts": 935,
+    "ranOut24": 0,
+    "starts24": 923
+   }
+  },
+  {
+   "total": 120,
+   "cash": 6,
+   "since1926": {
+    "soldWorst": 0.1786,
+    "soldToday": 0.1105,
+    "leftWorst": 19.9,
+    "leftMedian": 126.98,
+    "ranOut": 0,
+    "starts": 1169,
+    "ranOut24": 0,
+    "starts24": 1157
+   },
+   "since1946": {
+    "soldWorst": 0.1177,
+    "soldToday": 0.0915,
+    "leftWorst": 46.37,
+    "leftMedian": 127.64,
+    "ranOut": 0,
+    "starts": 935,
+    "ranOut24": 0,
+    "starts24": 923
+   }
+  },
+  {
+   "total": 120,
+   "cash": 12,
+   "since1926": {
+    "soldWorst": 0.0409,
+    "soldToday": 0.0181,
+    "leftWorst": 25.56,
+    "leftMedian": 126.64,
+    "ranOut": 0,
+    "starts": 1169,
+    "ranOut24": 0,
+    "starts24": 1157
+   },
+   "since1946": {
+    "soldWorst": 0.0409,
+    "soldToday": 0.0181,
+    "leftWorst": 48.22,
+    "leftMedian": 127.33,
+    "ranOut": 0,
+    "starts": 935,
+    "ranOut24": 0,
+    "starts24": 923
+   }
+  }
+ ],
  "layoffs": {
   "new_exCovid": {
    "series": "unemployed less than five weeks",
@@ -2897,7 +3515,25 @@
     "shareOfMonths": 0.0372,
     "shareOfInflow": 0.0414,
     "vsOther": 0.118
-   }
+   },
+   "lag20": {
+    "0": 0.0767,
+    "3": 0.0761,
+    "6": 0.0674,
+    "9": 0.051,
+    "12": 0.0379,
+    "18": 0.0197
+   },
+   "rawShare20": 0.1181,
+   "crashes20": [
+    196206,
+    197001,
+    197311,
+    198710,
+    200102,
+    200809,
+    202206
+   ]
   },
   "new_all": {
    "series": "unemployed less than five weeks",
@@ -2921,7 +3557,26 @@
     "shareOfMonths": 0.037,
     "shareOfInflow": 0.0412,
     "vsOther": 0.1184
-   }
+   },
+   "lag20": {
+    "0": 0.08,
+    "3": 0.0772,
+    "6": 0.0655,
+    "9": 0.0491,
+    "12": 0.0362,
+    "18": 0.0178
+   },
+   "rawShare20": 0.1183,
+   "crashes20": [
+    196206,
+    197001,
+    197311,
+    198710,
+    200102,
+    200809,
+    202003,
+    202206
+   ]
   },
   "losers_exCovid": {
    "series": "job losers, all durations",
@@ -2945,7 +3600,24 @@
     "shareOfMonths": 0.0491,
     "shareOfInflow": 0.0627,
     "vsOther": 0.2954
-   }
+   },
+   "lag20": {
+    "0": 0.278,
+    "3": 0.3496,
+    "6": 0.3995,
+    "9": 0.3979,
+    "12": 0.3605,
+    "18": 0.2338
+   },
+   "rawShare20": 0.1616,
+   "crashes20": [
+    197001,
+    197311,
+    198710,
+    200102,
+    200809,
+    202206
+   ]
   },
   "losers_all": {
    "series": "job losers, all durations",
@@ -2969,11 +3641,86 @@
     "shareOfMonths": 0.0488,
     "shareOfInflow": 0.0623,
     "vsOther": 0.2942
+   },
+   "lag20": {
+    "0": 0.2726,
+    "3": 0.3777,
+    "6": 0.3925,
+    "9": 0.3913,
+    "12": 0.3543,
+    "18": 0.2284
+   },
+   "rawShare20": 0.1598,
+   "crashes20": [
+    197001,
+    197311,
+    198710,
+    200102,
+    200809,
+    202003,
+    202206
+   ]
+  }
+ },
+ "crash": [
+  {
+   "years": 2,
+   "cash": 3,
+   "months": {
+    "50": 14.1,
+    "70": 9.66
    }
+  },
+  {
+   "years": 5,
+   "cash": 1,
+   "months": {
+    "50": 28.75,
+    "70": 17.65
+   }
+  },
+  {
+   "years": 10,
+   "cash": 1,
+   "months": {
+    "50": 56.5,
+    "70": 34.3
+   }
+  }
+ ],
+ "yearlyData": {
+  "since1927": {
+   "yearly": 25.9,
+   "monthly": 39.2
+  },
+  "since1950": {
+   "yearly": 23.2,
+   "monthly": 22.1
   }
  },
  "countries": {
   "source": "Jord\u00e0-Schularick-Taylor Macrohistory Database, Release 6",
+  "license": "CC BY-NC-SA 4.0",
+  "notes": {
+   "Germany": "1924 looks like a hyperinflation timing error; use since1925",
+   "Portugal": {
+    "interpolatedYears": [
+     1975,
+     1976,
+     1977
+    ]
+   },
+   "Japan": {
+    "missingYears": [
+     1946,
+     1947
+    ]
+   }
+  },
+  "kept1944to1945": {
+   "Italy": 0.1535,
+   "Japan": 0.0765
+  },
   "rows": [
    {
     "country": "Portugal",
@@ -2981,6 +3728,8 @@
     "since1950Start": 1975,
     "all": 86.3,
     "allStart": 1975,
+    "since1925": 86.3,
+    "since1925Start": 1975,
     "firstYear": 1871,
     "lastYear": 2020
    },
@@ -2990,6 +3739,8 @@
     "since1950Start": 1973,
     "all": 35.2,
     "allStart": 1973,
+    "since1925": 35.2,
+    "since1925Start": 1973,
     "firstYear": 1871,
     "lastYear": 2020
    },
@@ -2999,6 +3750,8 @@
     "since1950Start": 1976,
     "all": 32.6,
     "allStart": 1976,
+    "since1925": 32.6,
+    "since1925Start": 1976,
     "firstYear": 1900,
     "lastYear": 2020
    },
@@ -3008,6 +3761,8 @@
     "since1950Start": 2000,
     "all": 50.1,
     "allStart": 1917,
+    "since1925": 40.7,
+    "since1925Start": 1946,
     "firstYear": 1896,
     "lastYear": 2020
    },
@@ -3017,6 +3772,8 @@
     "since1950Start": 2007,
     "all": 37.8,
     "allStart": 1915,
+    "since1925": 29.5,
+    "since1925Start": 1929,
     "firstYear": 1871,
     "lastYear": 2020
    },
@@ -3026,6 +3783,8 @@
     "since1950Start": 1974,
     "all": 61.9,
     "allStart": 1944,
+    "since1925": 61.9,
+    "since1925Start": 1944,
     "firstYear": 1871,
     "lastYear": 2020
    },
@@ -3035,6 +3794,8 @@
     "since1950Start": 1973,
     "all": 25.3,
     "allStart": 1973,
+    "since1925": 25.3,
+    "since1925Start": 1973,
     "firstYear": 1871,
     "lastYear": 2020
    },
@@ -3044,6 +3805,8 @@
     "since1950Start": 1974,
     "all": 25.8,
     "allStart": 1918,
+    "since1925": 24.4,
+    "since1925Start": 1974,
     "firstYear": 1881,
     "lastYear": 2020
    },
@@ -3053,6 +3816,8 @@
     "since1950Start": 1973,
     "all": 24.4,
     "allStart": 1973,
+    "since1925": 24.4,
+    "since1925Start": 1973,
     "firstYear": 1900,
     "lastYear": 2020
    },
@@ -3062,6 +3827,8 @@
     "since1950Start": 2000,
     "all": 137.1,
     "allStart": 1924,
+    "since1925": 93.6,
+    "since1925Start": 1946,
     "firstYear": 1871,
     "lastYear": 2020
    },
@@ -3071,6 +3838,8 @@
     "since1950Start": 2000,
     "all": 23.6,
     "allStart": 2000,
+    "since1925": 23.6,
+    "since1925Start": 2000,
     "firstYear": 1900,
     "lastYear": 2020
    },
@@ -3080,6 +3849,8 @@
     "since1950Start": 2000,
     "all": 32.4,
     "allStart": 1918,
+    "since1925": 22.3,
+    "since1925Start": 2000,
     "firstYear": 1871,
     "lastYear": 2020
    },
@@ -3089,6 +3860,8 @@
     "since1950Start": 2008,
     "all": 21.6,
     "allStart": 2008,
+    "since1925": 21.6,
+    "since1925Start": 2008,
     "firstYear": 1873,
     "lastYear": 2020
    },
@@ -3098,6 +3871,8 @@
     "since1950Start": 2008,
     "all": 47.3,
     "allStart": 1943,
+    "since1925": 47.3,
+    "since1925Start": 1943,
     "firstYear": 1886,
     "lastYear": 2020
    },
@@ -3107,6 +3882,8 @@
     "since1950Start": 1973,
     "all": 23.6,
     "allStart": 1930,
+    "since1925": 23.6,
+    "since1925Start": 1930,
     "firstYear": 1872,
     "lastYear": 2020
    },
@@ -3116,6 +3893,8 @@
     "since1950Start": 2000,
     "all": 44.8,
     "allStart": 1947,
+    "since1925": 44.8,
+    "since1925Start": 1947,
     "firstYear": 1871,
     "lastYear": 2020
    }
@@ -3136,7 +3915,9 @@
     "lastBad": null,
     "soldMedian": 0.1436,
     "soldP95": 0.2272,
-    "soldWorst": 0.5467
+    "soldWorst": 0.5467,
+    "leftMedian": 60.16,
+    "leftWorst": 6.35
    },
    "since1946": {
     "starts": 935,
@@ -3145,7 +3926,9 @@
     "lastBad": null,
     "soldMedian": 0.1432,
     "soldP95": 0.2139,
-    "soldWorst": 0.3145
+    "soldWorst": 0.3145,
+    "leftMedian": 60.54,
+    "leftWorst": 20.18
    }
   },
   {
@@ -3162,7 +3945,9 @@
     "lastBad": 193107,
     "soldMedian": 0.4856,
     "soldP95": 0.7422,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 14.43,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 935,
@@ -3171,7 +3956,9 @@
     "lastBad": null,
     "soldMedian": 0.4846,
     "soldP95": 0.7014,
-    "soldWorst": 0.9967
+    "soldWorst": 0.9967,
+    "leftMedian": 14.53,
+    "leftWorst": 0.05
    }
   },
   {
@@ -3188,7 +3975,9 @@
     "lastBad": null,
     "soldMedian": 0.1468,
     "soldP95": 0.2469,
-    "soldWorst": 0.5372
+    "soldWorst": 0.5372,
+    "leftMedian": 128.71,
+    "leftWorst": 14.38
    },
    "since1946": {
     "starts": 923,
@@ -3197,7 +3986,9 @@
     "lastBad": null,
     "soldMedian": 0.146,
     "soldP95": 0.2341,
-    "soldWorst": 0.3058
+    "soldWorst": 0.3058,
+    "leftMedian": 130.71,
+    "leftWorst": 42.34
    }
   },
   {
@@ -3214,7 +4005,9 @@
     "lastBad": 200801,
     "soldMedian": 0.5237,
     "soldP95": 0.8569,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 5.56,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 935,
@@ -3223,7 +4016,9 @@
     "lastBad": 200801,
     "soldMedian": 0.522,
     "soldP95": 0.8023,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 5.62,
+    "leftWorst": 0.0
    }
   },
   {
@@ -3240,7 +4035,9 @@
     "lastBad": null,
     "soldMedian": 0.0585,
     "soldP95": 0.0935,
-    "soldWorst": 0.2128
+    "soldWorst": 0.2128,
+    "leftMedian": 344.24,
+    "leftWorst": 51.76
    },
    "since1946": {
     "starts": 929,
@@ -3249,7 +4046,9 @@
     "lastBad": null,
     "soldMedian": 0.0583,
     "soldP95": 0.0878,
-    "soldWorst": 0.1187
+    "soldWorst": 0.1187,
+    "leftMedian": 347.64,
+    "leftWorst": 122.28
    }
   },
   {
@@ -3266,7 +4065,9 @@
     "lastBad": 202301,
     "soldMedian": 0.0,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 0.07,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 935,
@@ -3275,7 +4076,9 @@
     "lastBad": 202301,
     "soldMedian": 0.0,
     "soldP95": 1.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 0.08,
+    "leftWorst": 0.0
    }
   },
   {
@@ -3292,7 +4095,9 @@
     "lastBad": 194607,
     "soldMedian": 0.0,
     "soldP95": 0.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 3.09,
+    "leftWorst": 0.0
    },
    "since1946": {
     "starts": 935,
@@ -3301,7 +4106,9 @@
     "lastBad": 194607,
     "soldMedian": 0.0,
     "soldP95": 0.0,
-    "soldWorst": 1.0
+    "soldWorst": 1.0,
+    "leftMedian": 3.12,
+    "leftWorst": 0.0
    }
   }
  ]

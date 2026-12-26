@@ -122,11 +122,54 @@ US monthly returns 192607 to 202610, after inflation
   25y wealth, 0y before + 1y out + 5y after: median -1.0% (5th -2.7%, 95th 0.5%), cash ahead 18%; poor-case wealth 70% vs 71%
   25y wealth, 5y before + 1y out + 5y after: median -2.2% (5th -6.2%, 95th 0.7%), cash ahead 16%; poor-case wealth 80% vs 80%
 
+   Same total wealth, months of it in T-bills, after tax (one year without pay)
+  36 total,  0 cash, since1926: worst sold 100% (lost today 60%), left worst 0.0 median 28.5; two years ran out 102/1157
+  36 total,  0 cash, since1946: worst sold 66% (lost today 50%), left worst 6.8 median 28.7; two years ran out 57/923
+  36 total,  1 cash, since1926: worst sold 100% (lost today 59%), left worst 0.0 median 28.5; two years ran out 97/1157
+  36 total,  1 cash, since1946: worst sold 64% (lost today 48%), left worst 7.0 median 28.7; two years ran out 54/923
+  36 total,  3 cash, since1926: worst sold 99% (lost today 54%), left worst 0.1 median 28.5; two years ran out 88/1157
+  36 total,  3 cash, since1946: worst sold 57% (lost today 44%), left worst 7.5 median 28.7; two years ran out 45/923
+  36 total,  6 cash, since1926: worst sold 68% (lost today 42%), left worst 2.4 median 28.5; two years ran out 67/1157
+  36 total,  6 cash, since1946: worst sold 45% (lost today 35%), left worst 8.2 median 28.7; two years ran out 29/923
+  36 total, 12 cash, since1926: worst sold 18% (lost today 8%), left worst 8.1 median 28.2; two years ran out 30/1157
+  36 total, 12 cash, since1946: worst sold 18% (lost today 8%), left worst 10.5 median 28.4; two years ran out 2/923
+  60 total,  0 cash, since1926: worst sold 71% (lost today 36%), left worst 4.7 median 56.6; two years ran out 12/1157
+  60 total,  0 cash, since1946: worst sold 40% (lost today 30%), left worst 18.3 median 57.0; two years ran out 0/923
+  60 total,  1 cash, since1926: worst sold 67% (lost today 35%), left worst 5.0 median 56.7; two years ran out 12/1157
+  60 total,  1 cash, since1946: worst sold 38% (lost today 28%), left worst 18.5 median 57.0; two years ran out 0/923
+  60 total,  3 cash, since1926: worst sold 58% (lost today 31%), left worst 5.7 median 56.6; two years ran out 7/1157
+  60 total,  3 cash, since1946: worst sold 33% (lost today 25%), left worst 18.8 median 57.0; two years ran out 0/923
+  60 total,  6 cash, since1926: worst sold 38% (lost today 23%), left worst 7.4 median 56.6; two years ran out 3/1157
+  60 total,  6 cash, since1946: worst sold 25% (lost today 19%), left worst 19.4 median 57.0; two years ran out 0/923
+  60 total, 12 cash, since1926: worst sold 9% (lost today 4%), left worst 13.1 median 56.3; two years ran out 0/1157
+  60 total, 12 cash, since1946: worst sold 9% (lost today 4%), left worst 21.3 median 56.6; two years ran out 0/923
+  120 total,  0 cash, since1926: worst sold 35% (lost today 18%), left worst 17.2 median 127.0; two years ran out 0/1157
+  120 total,  0 cash, since1946: worst sold 20% (lost today 15%), left worst 45.4 median 127.7; two years ran out 0/923
+  120 total,  1 cash, since1926: worst sold 33% (lost today 17%), left worst 17.5 median 127.0; two years ran out 0/1157
+  120 total,  1 cash, since1946: worst sold 19% (lost today 14%), left worst 45.5 median 127.7; two years ran out 0/923
+  120 total,  3 cash, since1926: worst sold 28% (lost today 15%), left worst 18.2 median 127.0; two years ran out 0/1157
+  120 total,  3 cash, since1946: worst sold 16% (lost today 12%), left worst 45.8 median 127.7; two years ran out 0/923
+  120 total,  6 cash, since1926: worst sold 18% (lost today 11%), left worst 19.9 median 127.0; two years ran out 0/1157
+  120 total,  6 cash, since1946: worst sold 12% (lost today 9%), left worst 46.4 median 127.6; two years ran out 0/923
+  120 total, 12 cash, since1926: worst sold 4% (lost today 2%), left worst 25.6 median 126.6; two years ran out 0/1157
+  120 total, 12 cash, since1946: worst sold 4% (lost today 2%), left worst 48.2 median 127.3; two years ran out 0/923
+
 6. New unemployment when stocks were below their high
   new_exCovid     194801-202610  -10%: 23.8% of months, 24.6% of inflow, +4%  -20%: 10.3% of months, 11.0% of inflow, +8%  -30%: 3.7% of months, 4.1% of inflow, +12%
+                  lags at -20%: {0: 0.0767, 3: 0.0761, 6: 0.0674, 9: 0.051, 12: 0.0379, 18: 0.0197}; head count 11.8%; crashes [196206, 197001, 197311, 198710, 200102, 200809, 202206]
   new_all         194801-202610  -10%: 23.8% of months, 24.5% of inflow, +4%  -20%: 10.4% of months, 11.1% of inflow, +8%  -30%: 3.7% of months, 4.1% of inflow, +12%
+                  lags at -20%: {0: 0.08, 3: 0.0772, 6: 0.0655, 9: 0.0491, 12: 0.0362, 18: 0.0178}; head count 11.8%; crashes [196206, 197001, 197311, 198710, 200102, 200809, 202003, 202206]
   losers_exCovid  196701-202610  -10%: 26.7% of months, 28.9% of inflow, +12%  -20%: 13.0% of months, 16.1% of inflow, +28%  -30%: 4.9% of months, 6.3% of inflow, +30%
+                  lags at -20%: {0: 0.278, 3: 0.3496, 6: 0.3995, 9: 0.3979, 12: 0.3605, 18: 0.2338}; head count 16.2%; crashes [197001, 197311, 198710, 200102, 200809, 202206]
   losers_all      196701-202610  -10%: 26.6% of months, 28.7% of inflow, +11%  -20%: 13.1% of months, 16.1% of inflow, +27%  -30%: 4.9% of months, 6.2% of inflow, +29%
+                  lags at -20%: {0: 0.2726, 3: 0.3777, 6: 0.3925, 9: 0.3913, 12: 0.3543, 18: 0.2284}; head count 16.0%; crashes [197001, 197311, 198710, 200102, 200809, 202003, 202206]
+
+7. Months covered if stocks fall 50% or 70% and stay there
+  2y stock, 3 months cash: {50: 14.1, 70: 9.66}
+  5y stock, 1 months cash: {50: 28.75, 70: 17.65}
+  10y stock, 1 months cash: {50: 56.5, 70: 34.3}
+
+8. US worst need, yearly and monthly data: {'since1927': {'yearly': 25.9, 'monthly': 39.2}, 'since1950': {'yearly': 23.2, 'monthly': 22.1}}
 
    16 countries, annual data: worst need for 12 months out
   Portugal     since 1950   86.3 (1975)  all years 86.3 (1975)
@@ -146,11 +189,11 @@ US monthly returns 192607 to 202610, after inflation
   USA          since 1950   21.1 (1973)  all years 23.6 (1930)
   France       since 1950   20.6 (2000)  all years 44.8 (1947)
 
-7. Calculator cases
-  5000-0 cash 15000 stock 300000 12m tax 0.075: {'starts': 1169, 'ranOut': 0, 'firstBad': None, 'lastBad': None, 'soldMedian': 0.1436, 'soldP95': 0.2272, 'soldWorst': 0.5467}
-  5000-0 cash 0 stock 120000 12m tax 0.075: {'starts': 1169, 'ranOut': 27, 'firstBad': 192903, 'lastBad': 193107, 'soldMedian': 0.4856, 'soldP95': 0.7422, 'soldWorst': 1.0}
-  8000-3000 cash 24000 stock 600000 24m tax 0.075: {'starts': 1157, 'ranOut': 0, 'firstBad': None, 'lastBad': None, 'soldMedian': 0.1468, 'soldP95': 0.2469, 'soldWorst': 0.5372}
-  6000-0 cash 36000 stock 60000 12m tax 0.0: {'starts': 1169, 'ranOut': 79, 'firstBad': 192902, 'lastBad': 200801, 'soldMedian': 0.5237, 'soldP95': 0.8569, 'soldWorst': 1.0}
-  10000-0 cash 10000 stock 3000000 18m tax 0.15: {'starts': 1163, 'ranOut': 0, 'firstBad': None, 'lastBad': None, 'soldMedian': 0.0585, 'soldP95': 0.0935, 'soldWorst': 0.2128}
-  4000-0 cash 48000 stock 0 12m tax 0.0: {'starts': 1169, 'ranOut': 608, 'firstBad': 193209, 'lastBad': 202301, 'soldMedian': 0.0, 'soldP95': 1.0, 'soldWorst': 1.0}
-  4000-0 cash 60000 stock 0 12m tax 0.0: {'starts': 1169, 'ranOut': 17, 'firstBad': 194503, 'lastBad': 194607, 'soldMedian': 0.0, 'soldP95': 0.0, 'soldWorst': 1.0}
+9. Calculator cases
+  5000-0 cash 15000 stock 300000 12m tax 0.075: {'starts': 1169, 'ranOut': 0, 'firstBad': None, 'lastBad': None, 'soldMedian': 0.1436, 'soldP95': 0.2272, 'soldWorst': 0.5467, 'leftMedian': 60.16, 'leftWorst': 6.35}
+  5000-0 cash 0 stock 120000 12m tax 0.075: {'starts': 1169, 'ranOut': 27, 'firstBad': 192903, 'lastBad': 193107, 'soldMedian': 0.4856, 'soldP95': 0.7422, 'soldWorst': 1.0, 'leftMedian': 14.43, 'leftWorst': 0.0}
+  8000-3000 cash 24000 stock 600000 24m tax 0.075: {'starts': 1157, 'ranOut': 0, 'firstBad': None, 'lastBad': None, 'soldMedian': 0.1468, 'soldP95': 0.2469, 'soldWorst': 0.5372, 'leftMedian': 128.71, 'leftWorst': 14.38}
+  6000-0 cash 36000 stock 60000 12m tax 0.0: {'starts': 1169, 'ranOut': 79, 'firstBad': 192902, 'lastBad': 200801, 'soldMedian': 0.5237, 'soldP95': 0.8569, 'soldWorst': 1.0, 'leftMedian': 5.56, 'leftWorst': 0.0}
+  10000-0 cash 10000 stock 3000000 18m tax 0.15: {'starts': 1163, 'ranOut': 0, 'firstBad': None, 'lastBad': None, 'soldMedian': 0.0585, 'soldP95': 0.0935, 'soldWorst': 0.2128, 'leftMedian': 344.24, 'leftWorst': 51.76}
+  4000-0 cash 48000 stock 0 12m tax 0.0: {'starts': 1169, 'ranOut': 608, 'firstBad': 193209, 'lastBad': 202301, 'soldMedian': 0.0, 'soldP95': 1.0, 'soldWorst': 1.0, 'leftMedian': 0.07, 'leftWorst': 0.0}
+  4000-0 cash 60000 stock 0 12m tax 0.0: {'starts': 1169, 'ranOut': 17, 'firstBad': 194503, 'lastBad': 194607, 'soldMedian': 0.0, 'soldP95': 0.0, 'soldWorst': 1.0, 'leftMedian': 3.09, 'leftWorst': 0.0}

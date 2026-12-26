@@ -1,5 +1,26 @@
 {
  "source": "Jordà-Schularick-Taylor Macrohistory Database, Release 6",
+ "license": "CC BY-NC-SA 4.0",
+ "notes": {
+  "Germany": "1924 looks like a hyperinflation timing error; use since1925",
+  "Portugal": {
+   "interpolatedYears": [
+    1975,
+    1976,
+    1977
+   ]
+  },
+  "Japan": {
+   "missingYears": [
+    1946,
+    1947
+   ]
+  }
+ },
+ "kept1944to1945": {
+  "Italy": 0.1535,
+  "Japan": 0.0765
+ },
  "rows": [
   {
    "country": "Portugal",
@@ -7,6 +28,8 @@
    "since1950Start": 1975,
    "all": 86.3,
    "allStart": 1975,
+   "since1925": 86.3,
+   "since1925Start": 1975,
    "firstYear": 1871,
    "lastYear": 2020
   },
@@ -16,6 +39,8 @@
    "since1950Start": 1973,
    "all": 35.2,
    "allStart": 1973,
+   "since1925": 35.2,
+   "since1925Start": 1973,
    "firstYear": 1871,
    "lastYear": 2020
   },
@@ -25,6 +50,8 @@
    "since1950Start": 1976,
    "all": 32.6,
    "allStart": 1976,
+   "since1925": 32.6,
+   "since1925Start": 1976,
    "firstYear": 1900,
    "lastYear": 2020
   },
@@ -34,6 +61,8 @@
    "since1950Start": 2000,
    "all": 50.1,
    "allStart": 1917,
+   "since1925": 40.7,
+   "since1925Start": 1946,
    "firstYear": 1896,
    "lastYear": 2020
   },
@@ -43,6 +72,8 @@
    "since1950Start": 2007,
    "all": 37.8,
    "allStart": 1915,
+   "since1925": 29.5,
+   "since1925Start": 1929,
    "firstYear": 1871,
    "lastYear": 2020
   },
@@ -52,6 +83,8 @@
    "since1950Start": 1974,
    "all": 61.9,
    "allStart": 1944,
+   "since1925": 61.9,
+   "since1925Start": 1944,
    "firstYear": 1871,
    "lastYear": 2020
   },
@@ -61,6 +94,8 @@
    "since1950Start": 1973,
    "all": 25.3,
    "allStart": 1973,
+   "since1925": 25.3,
+   "since1925Start": 1973,
    "firstYear": 1871,
    "lastYear": 2020
   },
@@ -70,6 +105,8 @@
    "since1950Start": 1974,
    "all": 25.8,
    "allStart": 1918,
+   "since1925": 24.4,
+   "since1925Start": 1974,
    "firstYear": 1881,
    "lastYear": 2020
   },
@@ -79,6 +116,8 @@
    "since1950Start": 1973,
    "all": 24.4,
    "allStart": 1973,
+   "since1925": 24.4,
+   "since1925Start": 1973,
    "firstYear": 1900,
    "lastYear": 2020
   },
@@ -88,6 +127,8 @@
    "since1950Start": 2000,
    "all": 137.1,
    "allStart": 1924,
+   "since1925": 93.6,
+   "since1925Start": 1946,
    "firstYear": 1871,
    "lastYear": 2020
   },
@@ -97,6 +138,8 @@
    "since1950Start": 2000,
    "all": 23.6,
    "allStart": 2000,
+   "since1925": 23.6,
+   "since1925Start": 2000,
    "firstYear": 1900,
    "lastYear": 2020
   },
@@ -106,6 +149,8 @@
    "since1950Start": 2000,
    "all": 32.4,
    "allStart": 1918,
+   "since1925": 22.3,
+   "since1925Start": 2000,
    "firstYear": 1871,
    "lastYear": 2020
   },
@@ -115,6 +160,8 @@
    "since1950Start": 2008,
    "all": 21.6,
    "allStart": 2008,
+   "since1925": 21.6,
+   "since1925Start": 2008,
    "firstYear": 1873,
    "lastYear": 2020
   },
@@ -124,6 +171,8 @@
    "since1950Start": 2008,
    "all": 47.3,
    "allStart": 1943,
+   "since1925": 47.3,
+   "since1925Start": 1943,
    "firstYear": 1886,
    "lastYear": 2020
   },
@@ -133,6 +182,8 @@
    "since1950Start": 1973,
    "all": 23.6,
    "allStart": 1930,
+   "since1925": 23.6,
+   "since1925Start": 1930,
    "firstYear": 1872,
    "lastYear": 2020
   },
@@ -142,6 +193,8 @@
    "since1950Start": 2000,
    "all": 44.8,
    "allStart": 1947,
+   "since1925": 44.8,
+   "since1925Start": 1947,
    "firstYear": 1871,
    "lastYear": 2020
   }

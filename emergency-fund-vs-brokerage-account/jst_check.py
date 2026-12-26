@@ -5,6 +5,15 @@ https://www.macrohistory.net/database/, CC BY-NC-SA 4.0), which is not copied he
 Annual total returns are spread evenly over each year's months, so a fall and rebound
 inside one year does not show. Local stocks, local inflation.
 
+Three results need care, and the script records why in `notes`:
+- Germany's worst start (1924) comes from consumer prices rising 8.3 times that year while
+  stocks rose 4%. The hyperinflation ended in November 1923, so this looks like yearly
+  average prices set against year-end stock prices. The article uses starts from 1925.
+- Portugal's returns for 1975 to 1977 are interpolated in the dataset. Share trading was
+  suspended after the April 1974 revolution and came back in 1977, so the article gives no
+  figure for it.
+- Japan has no stock returns for 1946 and 1947, so starts that need them are not tested.
+
 Needs pandas. Usage: python3 jst_check.py <path to JSTdatasetR6.dta>
 """
 
@@ -41,15 +50,26 @@ def worst(df: pd.DataFrame, out: int = 12) -> tuple[float, int]:
     return round(best[0], 1), best[1]
 
 
+def kept(d: pd.DataFrame, country: str, first: int, last: int) -> float:
+    """Real value left at the end of `last` from $1 at the start of `first`."""
+    x = d[(d.country == country) & d.year.between(first, last)].real
+    assert len(x) == last - first + 1
+    return round(float((1 + x).prod()), 4)
+
+
 def main() -> None:
-    d = pd.read_stata(sys.argv[1])[["year", "country", "eq_tr", "cpi"]].sort_values(
-        ["country", "year"]
-    )
+    d = pd.read_stata(sys.argv[1])[
+        ["year", "country", "eq_tr", "eq_tr_interp", "cpi"]
+    ].sort_values(["country", "year"])
     d["real"] = (1 + d.eq_tr) / (d.cpi / d.groupby("country").cpi.shift(1)) - 1
+    japan = d[(d.country == "Japan") & d.year.between(1940, 1955)]
+    gaps = [int(y) for y in japan[japan.eq_tr.isna()].year]
+    portugal = d[(d.country == "Portugal") & (d.eq_tr_interp == 1) & (d.year >= 1950)]
+    filled = [int(y) for y in portugal.year]
     d = d.dropna(subset=["real"])
     rows = []
     for country, g in d.groupby("country"):
-        a, b = worst(g[g.year >= 1950]), worst(g)
+        a, b, c = worst(g[g.year >= 1950]), worst(g), worst(g[g.year >= 1925])
         rows.append(
             {
                 "country": str(country),
@@ -57,6 +77,8 @@ def main() -> None:
                 "since1950Start": a[1],
                 "all": b[0],
                 "allStart": b[1],
+                "since1925": c[0],
+                "since1925Start": c[1],
                 "firstYear": int(g.year.min()),
                 "lastYear": int(g.year.max()),
             }
@@ -66,6 +88,15 @@ def main() -> None:
         json.dumps(
             {
                 "source": "Jordà-Schularick-Taylor Macrohistory Database, Release 6",
+                "license": "CC BY-NC-SA 4.0",
+                "notes": {
+                    "Germany": "1924 looks like a hyperinflation timing error; use since1925",
+                    "Portugal": {"interpolatedYears": filled},
+                    "Japan": {"missingYears": gaps},
+                },
+                "kept1944to1945": {
+                    c: kept(d, c, 1944, 1945) for c in ("Italy", "Japan")
+                },
                 "rows": rows,
             },
             indent=1,
