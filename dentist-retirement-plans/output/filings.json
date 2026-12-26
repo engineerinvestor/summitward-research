@@ -1,0 +1,151 @@
+{
+  "source": "DOL Form 5500-SF and Form 5500, plan year 2025, Latest files posted 2026-12-01",
+  "short_form_filings_all": 787922,
+  "dental_plans": 37894,
+  "dental_401k": {
+    "plans": 32844,
+    "safe_harbor": 0.9105,
+    "safe_harbor_of_answered": 0.9171,
+    "weighted": 0.4804,
+    "auto_enroll": 0.1947
+  },
+  "dental_401k_sponsors": 32814,
+  "dental_401k_dollars": {
+    "active": {
+      "p25": 5,
+      "p50": 8,
+      "p75": 12
+    },
+    "employer": {
+      "p25": 9625,
+      "p50": 20889,
+      "p75": 53702
+    },
+    "deferrals": {
+      "p25": 28137,
+      "p50": 48491,
+      "p75": 72331
+    },
+    "assets": {
+      "p25": 302333,
+      "p50": 873191,
+      "p75": 2006993
+    }
+  },
+  "dental_401k_by_size": [
+    {
+      "plans": 2148,
+      "safe_harbor": 0.8203,
+      "safe_harbor_of_answered": 0.8257,
+      "weighted": 0.4101,
+      "auto_enroll": 0.176,
+      "active": "0-2",
+      "also_pension": 0.0791
+    },
+    {
+      "plans": 7125,
+      "safe_harbor": 0.9248,
+      "safe_harbor_of_answered": 0.9324,
+      "weighted": 0.4609,
+      "auto_enroll": 0.177,
+      "active": "3-5",
+      "also_pension": 0.0884
+    },
+    {
+      "plans": 13067,
+      "safe_harbor": 0.9314,
+      "safe_harbor_of_answered": 0.9364,
+      "weighted": 0.4755,
+      "auto_enroll": 0.2023,
+      "active": "6-10",
+      "also_pension": 0.091
+    },
+    {
+      "plans": 8870,
+      "safe_harbor": 0.9134,
+      "safe_harbor_of_answered": 0.9208,
+      "weighted": 0.5194,
+      "auto_enroll": 0.2011,
+      "active": "11-25",
+      "also_pension": 0.1033
+    },
+    {
+      "plans": 1554,
+      "safe_harbor": 0.7973,
+      "safe_harbor_of_answered": 0.8087,
+      "weighted": 0.4903,
+      "auto_enroll": 0.2021,
+      "active": "26-99",
+      "also_pension": 0.092
+    },
+    {
+      "plans": 80,
+      "safe_harbor": 0.525,
+      "safe_harbor_of_answered": 0.5385,
+      "weighted": 0.3875,
+      "auto_enroll": 0.1875,
+      "active": "100+",
+      "also_pension": 0.0
+    }
+  ],
+  "dental_401k_3_to_25": {
+    "plans": 29062,
+    "safe_harbor": 0.9243,
+    "safe_harbor_of_answered": 0.9307,
+    "weighted": 0.4853,
+    "auto_enroll": 0.1957
+  },
+  "other_401k_3_to_25": {
+    "plans": 391156,
+    "safe_harbor": 0.7158,
+    "safe_harbor_of_answered": 0.7217,
+    "weighted": 0.3259,
+    "auto_enroll": 0.388
+  },
+  "peers_401k_3_to_25": {
+    "physicians": {
+      "plans": 22383,
+      "safe_harbor": 0.8663,
+      "safe_harbor_of_answered": 0.8754,
+      "weighted": 0.5331,
+      "auto_enroll": 0.1841
+    },
+    "lawyers": {
+      "plans": 22282,
+      "safe_harbor": 0.861,
+      "safe_harbor_of_answered": 0.8681,
+      "weighted": 0.4654,
+      "auto_enroll": 0.2129
+    },
+    "veterinarians": {
+      "plans": 3569,
+      "safe_harbor": 0.8647,
+      "safe_harbor_of_answered": 0.871,
+      "weighted": 0.4164,
+      "auto_enroll": 0.3614
+    }
+  },
+  "dental_pension": {
+    "plans": 3547,
+    "cash_balance": 2826,
+    "cash_balance_not_frozen": 2612,
+    "sponsors_with_both": 3040,
+    "share_of_401k_sponsors": 0.0926,
+    "cash_balance_active": {
+      "p25": 5,
+      "p50": 8,
+      "p75": 11
+    },
+    "cash_balance_employer": {
+      "p25": 75000,
+      "p50": 125755,
+      "p75": 198719
+    },
+    "cash_balance_zero_contribution": 0.1202
+  },
+  "dental_long_form": {
+    "filings": 1108,
+    "k401": 811,
+    "weighted": 310
+  }
+}

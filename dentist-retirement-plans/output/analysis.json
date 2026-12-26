@@ -1,0 +1,4165 @@
+{
+ "assumptions": {
+  "return_": 0.07,
+  "dividend": 0.015,
+  "plan_cost": 2500,
+  "cases": {
+   "typical": {
+    "year": 2027,
+    "entity": "scorp",
+    "pay": 150000,
+    "profit": 50000,
+    "age": 45,
+    "staff": 5,
+    "payroll": 210000,
+    "later": 0.22,
+    "years": 20,
+    "gains_tax": 0.15
+   },
+   "high": {
+    "year": 2027,
+    "entity": "scorp",
+    "pay": 200000,
+    "profit": 300000,
+    "age": 45,
+    "staff": 6,
+    "payroll": 300000,
+    "later": 0.24,
+    "years": 20,
+    "gains_tax": 0.188
+   }
+  }
+ },
+ "typical": {
+  "max": {
+   "simple": {
+    "deferral": 19100,
+    "employer": 4500.0,
+    "owner": 23600.0,
+    "staff": 6300.0,
+    "per_dollar": 0.2669,
+    "roth": true,
+    "year1": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": 1071.0,
+     "net": 2005.0,
+     "profit_used": 10800.0,
+     "credit": 5000
+    },
+    "year2": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": 1071.0,
+     "net": 2005.0,
+     "profit_used": 10800.0,
+     "credit": 5000
+    },
+    "year3": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": 1298.0,
+     "net": 1779.0,
+     "profit_used": 10800.0,
+     "credit": 4725
+    },
+    "year4": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": 2596.0,
+     "net": 481.0,
+     "profit_used": 10800.0,
+     "credit": 3150
+    },
+    "year5": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": 3893.0,
+     "net": -817.0,
+     "profit_used": 10800.0,
+     "credit": 1575
+    },
+    "year6": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": 5191.0,
+     "net": -2115.0,
+     "profit_used": 10800.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.407
+   },
+   "safe": {
+    "deferral": 25500,
+    "employer": 4500.0,
+    "owner": 30000.0,
+    "staff": 6300.0,
+    "per_dollar": 0.21,
+    "roth": true,
+    "year1": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 2101.0,
+     "net": 1902.0,
+     "profit_used": 13300.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 2101.0,
+     "net": 1902.0,
+     "profit_used": 13300.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 2328.0,
+     "net": 1676.0,
+     "profit_used": 13300.0,
+     "credit": 5975
+    },
+    "year4": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 4656.0,
+     "net": -652.0,
+     "profit_used": 13300.0,
+     "credit": 3150
+    },
+    "year5": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 5953.0,
+     "net": -1950.0,
+     "profit_used": 13300.0,
+     "credit": 1575
+    },
+    "year6": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 7251.0,
+     "net": -3248.0,
+     "profit_used": 13300.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.626
+   },
+   "match": {
+    "deferral": 25500,
+    "employer": 6000.0,
+    "owner": 31500.0,
+    "staff": 8400.0,
+    "per_dollar": 0.2667,
+    "roth": true,
+    "year1": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 3832.0,
+     "net": 275.0,
+     "profit_used": 16900.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 3832.0,
+     "net": 275.0,
+     "profit_used": 16900.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 3832.0,
+     "net": 275.0,
+     "profit_used": 16900.0,
+     "credit": 6250
+    },
+    "year4": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 5521.0,
+     "net": -1414.0,
+     "profit_used": 16900.0,
+     "credit": 4200
+    },
+    "year5": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 7251.0,
+     "net": -3144.0,
+     "profit_used": 16900.0,
+     "credit": 2100
+    },
+    "year6": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 8982.0,
+     "net": -4875.0,
+     "profit_used": 16900.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.704
+   },
+   "flat": {
+    "deferral": 25500,
+    "employer": 37500.0,
+    "owner": 63000.0,
+    "staff": 52500.0,
+    "per_dollar": 0.8333,
+    "roth": true,
+    "year1": {
+     "rate": 0.1672,
+     "tax_break": 6280.0,
+     "cost": 40925.0,
+     "net": -34645.0,
+     "profit_used": 92500.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.1672,
+     "tax_break": 6280.0,
+     "cost": 40925.0,
+     "net": -34645.0,
+     "profit_used": 92500.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.1672,
+     "tax_break": 6280.0,
+     "cost": 40925.0,
+     "net": -34645.0,
+     "profit_used": 92500.0,
+     "credit": 6250
+    },
+    "year4": {
+     "rate": 0.1666,
+     "tax_break": 6280.0,
+     "cost": 42025.0,
+     "net": -35745.0,
+     "profit_used": 92500.0,
+     "credit": 5000
+    },
+    "year5": {
+     "rate": 0.1666,
+     "tax_break": 6280.0,
+     "cost": 42025.0,
+     "net": -35745.0,
+     "profit_used": 92500.0,
+     "credit": 5000
+    },
+    "year6": {
+     "rate": 0.1641,
+     "tax_break": 6280.0,
+     "cost": 46425.0,
+     "net": -40145.0,
+     "profit_used": 92500.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.902
+   },
+   "weighted": {
+    "deferral": 25500,
+    "employer": 49500,
+    "owner": 75000,
+    "staff": 10500.0,
+    "per_dollar": 0.14,
+    "roth": true,
+    "year1": {
+     "rate": 0.1809,
+     "tax_break": 7107.0,
+     "cost": 5287.0,
+     "net": 1820.0,
+     "profit_used": 62500.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.1809,
+     "tax_break": 7107.0,
+     "cost": 5287.0,
+     "net": 1820.0,
+     "profit_used": 62500.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.1809,
+     "tax_break": 7107.0,
+     "cost": 5287.0,
+     "net": 1820.0,
+     "profit_used": 62500.0,
+     "credit": 6250
+    },
+    "year4": {
+     "rate": 0.1817,
+     "tax_break": 7107.0,
+     "cost": 6262.0,
+     "net": 845.0,
+     "profit_used": 62500.0,
+     "credit": 5000
+    },
+    "year5": {
+     "rate": 0.1833,
+     "tax_break": 7107.0,
+     "cost": 8114.0,
+     "net": -1007.0,
+     "profit_used": 62500.0,
+     "credit": 2625
+    },
+    "year6": {
+     "rate": 0.1848,
+     "tax_break": 7107.0,
+     "cost": 10162.0,
+     "net": -3055.0,
+     "profit_used": 62500.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.373
+   },
+   "sep": {
+    "deferral": 0.0,
+    "employer": 37500.0,
+    "owner": 37500.0,
+    "staff": 52500.0,
+    "per_dollar": 1.4,
+    "roth": false,
+    "year1": {
+     "rate": 0.1679,
+     "tax_break": 2586.0,
+     "cost": 39825.0,
+     "net": -37239.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year2": {
+     "rate": 0.1679,
+     "tax_break": 2586.0,
+     "cost": 39825.0,
+     "net": -37239.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year3": {
+     "rate": 0.1679,
+     "tax_break": 2586.0,
+     "cost": 39825.0,
+     "net": -37239.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year4": {
+     "rate": 0.1679,
+     "tax_break": 2586.0,
+     "cost": 39825.0,
+     "net": -37239.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year5": {
+     "rate": 0.1679,
+     "tax_break": 2586.0,
+     "cost": 39825.0,
+     "net": -37239.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year6": {
+     "rate": 0.1653,
+     "tax_break": 2586.0,
+     "cost": 44225.0,
+     "net": -41639.0,
+     "profit_used": 90000.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.94
+   }
+  }
+ },
+ "high": {
+  "to_50k": {
+   "simple": {
+    "deferral": 19100,
+    "employer": 6000.0,
+    "owner": 25100.0,
+    "staff": 9000.0,
+    "per_dollar": 0.3586,
+    "roth": false,
+    "year1": {
+     "rate": 0.352,
+     "tax_break": 6558.0,
+     "cost": 2121.0,
+     "net": 4438.0,
+     "profit_used": 15000.0,
+     "credit": 6000
+    },
+    "year2": {
+     "rate": 0.352,
+     "tax_break": 6558.0,
+     "cost": 2121.0,
+     "net": 4438.0,
+     "profit_used": 15000.0,
+     "credit": 6000
+    },
+    "year3": {
+     "rate": 0.352,
+     "tax_break": 6558.0,
+     "cost": 2121.0,
+     "net": 4438.0,
+     "profit_used": 15000.0,
+     "credit": 6000
+    },
+    "year4": {
+     "rate": 0.349,
+     "tax_break": 6558.0,
+     "cost": 3183.0,
+     "net": 3375.0,
+     "profit_used": 15000.0,
+     "credit": 4500
+    },
+    "year5": {
+     "rate": 0.3448,
+     "tax_break": 6558.0,
+     "cost": 4779.0,
+     "net": 1779.0,
+     "profit_used": 15000.0,
+     "credit": 2250
+    },
+    "year6": {
+     "rate": 0.3412,
+     "tax_break": 6558.0,
+     "cost": 6379.0,
+     "net": 179.0,
+     "profit_used": 15000.0,
+     "credit": 0
+    },
+    "break_even_offset": 0
+   },
+   "safe": {
+    "deferral": 25500,
+    "employer": 6000.0,
+    "owner": 31500.0,
+    "staff": 9000.0,
+    "per_dollar": 0.2857,
+    "roth": false,
+    "year1": {
+     "rate": 0.3469,
+     "tax_break": 8070.0,
+     "cost": 2837.0,
+     "net": 5234.0,
+     "profit_used": 17500.0,
+     "credit": 7500
+    },
+    "year2": {
+     "rate": 0.3469,
+     "tax_break": 8070.0,
+     "cost": 2837.0,
+     "net": 5234.0,
+     "profit_used": 17500.0,
+     "credit": 7500
+    },
+    "year3": {
+     "rate": 0.3469,
+     "tax_break": 8070.0,
+     "cost": 2837.0,
+     "net": 5234.0,
+     "profit_used": 17500.0,
+     "credit": 7500
+    },
+    "year4": {
+     "rate": 0.3423,
+     "tax_break": 8070.0,
+     "cost": 4971.0,
+     "net": 3099.0,
+     "profit_used": 17500.0,
+     "credit": 4500
+    },
+    "year5": {
+     "rate": 0.3393,
+     "tax_break": 8070.0,
+     "cost": 6576.0,
+     "net": 1495.0,
+     "profit_used": 17500.0,
+     "credit": 2250
+    },
+    "year6": {
+     "rate": 0.3364,
+     "tax_break": 8070.0,
+     "cost": 8184.0,
+     "net": -113.0,
+     "profit_used": 17500.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.018
+   },
+   "match": {
+    "deferral": 25500,
+    "employer": 8000.0,
+    "owner": 33500.0,
+    "staff": 12000.0,
+    "per_dollar": 0.3582,
+    "roth": false,
+    "year1": {
+     "rate": 0.3396,
+     "tax_break": 8458.0,
+     "cost": 4980.0,
+     "net": 3478.0,
+     "profit_used": 22500.0,
+     "credit": 7500
+    },
+    "year2": {
+     "rate": 0.3396,
+     "tax_break": 8458.0,
+     "cost": 4980.0,
+     "net": 3478.0,
+     "profit_used": 22500.0,
+     "credit": 7500
+    },
+    "year3": {
+     "rate": 0.3396,
+     "tax_break": 8458.0,
+     "cost": 4980.0,
+     "net": 3478.0,
+     "profit_used": 22500.0,
+     "credit": 7500
+    },
+    "year4": {
+     "rate": 0.3377,
+     "tax_break": 8458.0,
+     "cost": 6051.0,
+     "net": 2406.0,
+     "profit_used": 22500.0,
+     "credit": 6000
+    },
+    "year5": {
+     "rate": 0.3341,
+     "tax_break": 8458.0,
+     "cost": 8198.0,
+     "net": 259.0,
+     "profit_used": 22500.0,
+     "credit": 3000
+    },
+    "year6": {
+     "rate": 0.3309,
+     "tax_break": 8458.0,
+     "cost": 10351.0,
+     "net": -1893.0,
+     "profit_used": 22500.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.22
+   },
+   "flat": {
+    "deferral": 25500,
+    "employer": 24500.0,
+    "owner": 50000.0,
+    "staff": 36750.0,
+    "per_dollar": 0.735,
+    "roth": true,
+    "year1": {
+     "rate": 0.2922,
+     "tax_break": 10452.0,
+     "cost": 23388.0,
+     "net": -12936.0,
+     "profit_used": 63750.0,
+     "credit": 7500
+    },
+    "year2": {
+     "rate": 0.2922,
+     "tax_break": 10452.0,
+     "cost": 23388.0,
+     "net": -12936.0,
+     "profit_used": 63750.0,
+     "credit": 7500
+    },
+    "year3": {
+     "rate": 0.2922,
+     "tax_break": 10452.0,
+     "cost": 23388.0,
+     "net": -12936.0,
+     "profit_used": 63750.0,
+     "credit": 7500
+    },
+    "year4": {
+     "rate": 0.2896,
+     "tax_break": 10452.0,
+     "cost": 24600.0,
+     "net": -14148.0,
+     "profit_used": 63750.0,
+     "credit": 6000
+    },
+    "year5": {
+     "rate": 0.2896,
+     "tax_break": 10452.0,
+     "cost": 24600.0,
+     "net": -14148.0,
+     "profit_used": 63750.0,
+     "credit": 6000
+    },
+    "year6": {
+     "rate": 0.2804,
+     "tax_break": 10452.0,
+     "cost": 29448.0,
+     "net": -18996.0,
+     "profit_used": 63750.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.671
+   },
+   "weighted": {
+    "deferral": 25500,
+    "employer": 24500,
+    "owner": 50000,
+    "staff": 12250.0,
+    "per_dollar": 0.245,
+    "roth": true,
+    "year1": {
+     "rate": 0.3197,
+     "tax_break": 10452.0,
+     "cost": 5176.0,
+     "net": 5276.0,
+     "profit_used": 39250.0,
+     "credit": 7500
+    },
+    "year2": {
+     "rate": 0.3197,
+     "tax_break": 10452.0,
+     "cost": 5176.0,
+     "net": 5276.0,
+     "profit_used": 39250.0,
+     "credit": 7500
+    },
+    "year3": {
+     "rate": 0.3197,
+     "tax_break": 10452.0,
+     "cost": 5176.0,
+     "net": 5276.0,
+     "profit_used": 39250.0,
+     "credit": 7500
+    },
+    "year4": {
+     "rate": 0.318,
+     "tax_break": 10452.0,
+     "cost": 6251.0,
+     "net": 4201.0,
+     "profit_used": 39250.0,
+     "credit": 6000
+    },
+    "year5": {
+     "rate": 0.3151,
+     "tax_break": 10452.0,
+     "cost": 8361.0,
+     "net": 2092.0,
+     "profit_used": 39250.0,
+     "credit": 3062
+    },
+    "year6": {
+     "rate": 0.3124,
+     "tax_break": 10452.0,
+     "cost": 10566.0,
+     "net": -114.0,
+     "profit_used": 39250.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.013
+   },
+   "sep": {
+    "deferral": 0.0,
+    "employer": 50000.0,
+    "owner": 50000.0,
+    "staff": 75000.0,
+    "per_dollar": 1.5,
+    "roth": false,
+    "year1": {
+     "rate": 0.2394,
+     "tax_break": 10333.0,
+     "cost": 55736.0,
+     "net": -45403.0,
+     "profit_used": 125000.0,
+     "credit": 6000
+    },
+    "year2": {
+     "rate": 0.2394,
+     "tax_break": 10333.0,
+     "cost": 55736.0,
+     "net": -45403.0,
+     "profit_used": 125000.0,
+     "credit": 6000
+    },
+    "year3": {
+     "rate": 0.2394,
+     "tax_break": 10333.0,
+     "cost": 55736.0,
+     "net": -45403.0,
+     "profit_used": 125000.0,
+     "credit": 6000
+    },
+    "year4": {
+     "rate": 0.2394,
+     "tax_break": 10333.0,
+     "cost": 55736.0,
+     "net": -45403.0,
+     "profit_used": 125000.0,
+     "credit": 6000
+    },
+    "year5": {
+     "rate": 0.2394,
+     "tax_break": 10333.0,
+     "cost": 55736.0,
+     "net": -45403.0,
+     "profit_used": 125000.0,
+     "credit": 6000
+    },
+    "year6": {
+     "rate": 0.2371,
+     "tax_break": 10333.0,
+     "cost": 60584.0,
+     "net": -50251.0,
+     "profit_used": 125000.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.829
+   }
+  },
+  "max": {
+   "simple": {
+    "deferral": 19100,
+    "employer": 6000.0,
+    "owner": 25100.0,
+    "staff": 9000.0,
+    "per_dollar": 0.3586,
+    "roth": false,
+    "year1": {
+     "rate": 0.352,
+     "tax_break": 6558.0,
+     "cost": 2121.0,
+     "net": 4438.0,
+     "profit_used": 15000.0,
+     "credit": 6000
+    },
+    "year2": {
+     "rate": 0.352,
+     "tax_break": 6558.0,
+     "cost": 2121.0,
+     "net": 4438.0,
+     "profit_used": 15000.0,
+     "credit": 6000
+    },
+    "year3": {
+     "rate": 0.352,
+     "tax_break": 6558.0,
+     "cost": 2121.0,
+     "net": 4438.0,
+     "profit_used": 15000.0,
+     "credit": 6000
+    },
+    "year4": {
+     "rate": 0.349,
+     "tax_break": 6558.0,
+     "cost": 3183.0,
+     "net": 3375.0,
+     "profit_used": 15000.0,
+     "credit": 4500
+    },
+    "year5": {
+     "rate": 0.3448,
+     "tax_break": 6558.0,
+     "cost": 4779.0,
+     "net": 1779.0,
+     "profit_used": 15000.0,
+     "credit": 2250
+    },
+    "year6": {
+     "rate": 0.3412,
+     "tax_break": 6558.0,
+     "cost": 6379.0,
+     "net": 179.0,
+     "profit_used": 15000.0,
+     "credit": 0
+    },
+    "break_even_offset": 0
+   },
+   "safe": {
+    "deferral": 25500,
+    "employer": 6000.0,
+    "owner": 31500.0,
+    "staff": 9000.0,
+    "per_dollar": 0.2857,
+    "roth": false,
+    "year1": {
+     "rate": 0.3469,
+     "tax_break": 8070.0,
+     "cost": 2837.0,
+     "net": 5234.0,
+     "profit_used": 17500.0,
+     "credit": 7500
+    },
+    "year2": {
+     "rate": 0.3469,
+     "tax_break": 8070.0,
+     "cost": 2837.0,
+     "net": 5234.0,
+     "profit_used": 17500.0,
+     "credit": 7500
+    },
+    "year3": {
+     "rate": 0.3469,
+     "tax_break": 8070.0,
+     "cost": 2837.0,
+     "net": 5234.0,
+     "profit_used": 17500.0,
+     "credit": 7500
+    },
+    "year4": {
+     "rate": 0.3423,
+     "tax_break": 8070.0,
+     "cost": 4971.0,
+     "net": 3099.0,
+     "profit_used": 17500.0,
+     "credit": 4500
+    },
+    "year5": {
+     "rate": 0.3393,
+     "tax_break": 8070.0,
+     "cost": 6576.0,
+     "net": 1495.0,
+     "profit_used": 17500.0,
+     "credit": 2250
+    },
+    "year6": {
+     "rate": 0.3364,
+     "tax_break": 8070.0,
+     "cost": 8184.0,
+     "net": -113.0,
+     "profit_used": 17500.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.018
+   },
+   "match": {
+    "deferral": 25500,
+    "employer": 8000.0,
+    "owner": 33500.0,
+    "staff": 12000.0,
+    "per_dollar": 0.3582,
+    "roth": false,
+    "year1": {
+     "rate": 0.3396,
+     "tax_break": 8458.0,
+     "cost": 4980.0,
+     "net": 3478.0,
+     "profit_used": 22500.0,
+     "credit": 7500
+    },
+    "year2": {
+     "rate": 0.3396,
+     "tax_break": 8458.0,
+     "cost": 4980.0,
+     "net": 3478.0,
+     "profit_used": 22500.0,
+     "credit": 7500
+    },
+    "year3": {
+     "rate": 0.3396,
+     "tax_break": 8458.0,
+     "cost": 4980.0,
+     "net": 3478.0,
+     "profit_used": 22500.0,
+     "credit": 7500
+    },
+    "year4": {
+     "rate": 0.3377,
+     "tax_break": 8458.0,
+     "cost": 6051.0,
+     "net": 2406.0,
+     "profit_used": 22500.0,
+     "credit": 6000
+    },
+    "year5": {
+     "rate": 0.3341,
+     "tax_break": 8458.0,
+     "cost": 8198.0,
+     "net": 259.0,
+     "profit_used": 22500.0,
+     "credit": 3000
+    },
+    "year6": {
+     "rate": 0.3309,
+     "tax_break": 8458.0,
+     "cost": 10351.0,
+     "net": -1893.0,
+     "profit_used": 22500.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.22
+   },
+   "flat": {
+    "deferral": 25500,
+    "employer": 49500.0,
+    "owner": 75000.0,
+    "staff": 74250.0,
+    "per_dollar": 0.99,
+    "roth": true,
+    "year1": {
+     "rate": 0.2395,
+     "tax_break": 15018.0,
+     "cost": 55898.0,
+     "net": -40880.0,
+     "profit_used": 126250.0,
+     "credit": 7500
+    },
+    "year2": {
+     "rate": 0.2395,
+     "tax_break": 15018.0,
+     "cost": 55898.0,
+     "net": -40880.0,
+     "profit_used": 126250.0,
+     "credit": 7500
+    },
+    "year3": {
+     "rate": 0.2395,
+     "tax_break": 15018.0,
+     "cost": 55898.0,
+     "net": -40880.0,
+     "profit_used": 126250.0,
+     "credit": 7500
+    },
+    "year4": {
+     "rate": 0.2389,
+     "tax_break": 15018.0,
+     "cost": 57110.0,
+     "net": -42092.0,
+     "profit_used": 126250.0,
+     "credit": 6000
+    },
+    "year5": {
+     "rate": 0.2389,
+     "tax_break": 15018.0,
+     "cost": 57110.0,
+     "net": -42092.0,
+     "profit_used": 126250.0,
+     "credit": 6000
+    },
+    "year6": {
+     "rate": 0.2367,
+     "tax_break": 15018.0,
+     "cost": 61958.0,
+     "net": -46940.0,
+     "profit_used": 126250.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.782
+   },
+   "weighted": {
+    "deferral": 25500,
+    "employer": 49500,
+    "owner": 75000,
+    "staff": 15000.0,
+    "per_dollar": 0.2,
+    "roth": true,
+    "year1": {
+     "rate": 0.2867,
+     "tax_break": 15018.0,
+     "cost": 8024.0,
+     "net": 6994.0,
+     "profit_used": 67000.0,
+     "credit": 7500
+    },
+    "year2": {
+     "rate": 0.2867,
+     "tax_break": 15018.0,
+     "cost": 8024.0,
+     "net": 6994.0,
+     "profit_used": 67000.0,
+     "credit": 7500
+    },
+    "year3": {
+     "rate": 0.2867,
+     "tax_break": 15018.0,
+     "cost": 8024.0,
+     "net": 6994.0,
+     "profit_used": 67000.0,
+     "credit": 7500
+    },
+    "year4": {
+     "rate": 0.2844,
+     "tax_break": 15018.0,
+     "cost": 9236.0,
+     "net": 5782.0,
+     "profit_used": 67000.0,
+     "credit": 6000
+    },
+    "year5": {
+     "rate": 0.2811,
+     "tax_break": 15018.0,
+     "cost": 11054.0,
+     "net": 3964.0,
+     "profit_used": 67000.0,
+     "credit": 3750
+    },
+    "year6": {
+     "rate": 0.2761,
+     "tax_break": 15018.0,
+     "cost": 14084.0,
+     "net": 934.0,
+     "profit_used": 67000.0,
+     "credit": 0
+    },
+    "break_even_offset": 0
+   },
+   "sep": {
+    "deferral": 0.0,
+    "employer": 50000.0,
+    "owner": 50000.0,
+    "staff": 75000.0,
+    "per_dollar": 1.5,
+    "roth": false,
+    "year1": {
+     "rate": 0.2394,
+     "tax_break": 10333.0,
+     "cost": 55736.0,
+     "net": -45403.0,
+     "profit_used": 125000.0,
+     "credit": 6000
+    },
+    "year2": {
+     "rate": 0.2394,
+     "tax_break": 10333.0,
+     "cost": 55736.0,
+     "net": -45403.0,
+     "profit_used": 125000.0,
+     "credit": 6000
+    },
+    "year3": {
+     "rate": 0.2394,
+     "tax_break": 10333.0,
+     "cost": 55736.0,
+     "net": -45403.0,
+     "profit_used": 125000.0,
+     "credit": 6000
+    },
+    "year4": {
+     "rate": 0.2394,
+     "tax_break": 10333.0,
+     "cost": 55736.0,
+     "net": -45403.0,
+     "profit_used": 125000.0,
+     "credit": 6000
+    },
+    "year5": {
+     "rate": 0.2394,
+     "tax_break": 10333.0,
+     "cost": 55736.0,
+     "net": -45403.0,
+     "profit_used": 125000.0,
+     "credit": 6000
+    },
+    "year6": {
+     "rate": 0.2371,
+     "tax_break": 10333.0,
+     "cost": 60584.0,
+     "net": -50251.0,
+     "profit_used": 125000.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.829
+   }
+  }
+ },
+ "sensitivity": {
+  "typical_12_later": {
+   "simple": {
+    "deferral": 19100,
+    "employer": 4500.0,
+    "owner": 23600.0,
+    "staff": 6300.0,
+    "per_dollar": 0.2669,
+    "roth": false,
+    "year1": {
+     "rate": 0.2098,
+     "tax_break": 5170.0,
+     "cost": 1071.0,
+     "net": 4099.0,
+     "profit_used": 10800.0,
+     "credit": 5000
+    },
+    "year2": {
+     "rate": 0.2098,
+     "tax_break": 5170.0,
+     "cost": 1071.0,
+     "net": 4099.0,
+     "profit_used": 10800.0,
+     "credit": 5000
+    },
+    "year3": {
+     "rate": 0.2094,
+     "tax_break": 5170.0,
+     "cost": 1298.0,
+     "net": 3872.0,
+     "profit_used": 10800.0,
+     "credit": 4725
+    },
+    "year4": {
+     "rate": 0.2074,
+     "tax_break": 5170.0,
+     "cost": 2596.0,
+     "net": 2574.0,
+     "profit_used": 10800.0,
+     "credit": 3150
+    },
+    "year5": {
+     "rate": 0.2057,
+     "tax_break": 5170.0,
+     "cost": 3893.0,
+     "net": 1276.0,
+     "profit_used": 10800.0,
+     "credit": 1575
+    },
+    "year6": {
+     "rate": 0.2041,
+     "tax_break": 5170.0,
+     "cost": 5191.0,
+     "net": -21.0,
+     "profit_used": 10800.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.004
+   },
+   "safe": {
+    "deferral": 25500,
+    "employer": 4500.0,
+    "owner": 30000.0,
+    "staff": 6300.0,
+    "per_dollar": 0.21,
+    "roth": false,
+    "year1": {
+     "rate": 0.2105,
+     "tax_break": 6626.0,
+     "cost": 2101.0,
+     "net": 4524.0,
+     "profit_used": 13300.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.2105,
+     "tax_break": 6626.0,
+     "cost": 2101.0,
+     "net": 4524.0,
+     "profit_used": 13300.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.2102,
+     "tax_break": 6626.0,
+     "cost": 2328.0,
+     "net": 4298.0,
+     "profit_used": 13300.0,
+     "credit": 5975
+    },
+    "year4": {
+     "rate": 0.2075,
+     "tax_break": 6626.0,
+     "cost": 4656.0,
+     "net": 1970.0,
+     "profit_used": 13300.0,
+     "credit": 3150
+    },
+    "year5": {
+     "rate": 0.2061,
+     "tax_break": 6626.0,
+     "cost": 5953.0,
+     "net": 672.0,
+     "profit_used": 13300.0,
+     "credit": 1575
+    },
+    "year6": {
+     "rate": 0.2049,
+     "tax_break": 6626.0,
+     "cost": 7251.0,
+     "net": -626.0,
+     "profit_used": 13300.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.121
+   },
+   "match": {
+    "deferral": 25500,
+    "employer": 6000.0,
+    "owner": 31500.0,
+    "staff": 8400.0,
+    "per_dollar": 0.2667,
+    "roth": false,
+    "year1": {
+     "rate": 0.207,
+     "tax_break": 6901.0,
+     "cost": 3832.0,
+     "net": 3069.0,
+     "profit_used": 16900.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.207,
+     "tax_break": 6901.0,
+     "cost": 3832.0,
+     "net": 3069.0,
+     "profit_used": 16900.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.207,
+     "tax_break": 6901.0,
+     "cost": 3832.0,
+     "net": 3069.0,
+     "profit_used": 16900.0,
+     "credit": 6250
+    },
+    "year4": {
+     "rate": 0.2054,
+     "tax_break": 6901.0,
+     "cost": 5521.0,
+     "net": 1380.0,
+     "profit_used": 16900.0,
+     "credit": 4200
+    },
+    "year5": {
+     "rate": 0.2038,
+     "tax_break": 6901.0,
+     "cost": 7251.0,
+     "net": -350.0,
+     "profit_used": 16900.0,
+     "credit": 2100
+    },
+    "year6": {
+     "rate": 0.2025,
+     "tax_break": 6901.0,
+     "cost": 8982.0,
+     "net": -2081.0,
+     "profit_used": 16900.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.301
+   },
+   "flat": {
+    "deferral": 25500,
+    "employer": 37500.0,
+    "owner": 63000.0,
+    "staff": 52500.0,
+    "per_dollar": 0.8333,
+    "roth": true,
+    "year1": {
+     "rate": 0.1672,
+     "tax_break": 10573.0,
+     "cost": 40925.0,
+     "net": -30352.0,
+     "profit_used": 92500.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.1672,
+     "tax_break": 10573.0,
+     "cost": 40925.0,
+     "net": -30352.0,
+     "profit_used": 92500.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.1672,
+     "tax_break": 10573.0,
+     "cost": 40925.0,
+     "net": -30352.0,
+     "profit_used": 92500.0,
+     "credit": 6250
+    },
+    "year4": {
+     "rate": 0.1666,
+     "tax_break": 10573.0,
+     "cost": 42025.0,
+     "net": -31452.0,
+     "profit_used": 92500.0,
+     "credit": 5000
+    },
+    "year5": {
+     "rate": 0.1666,
+     "tax_break": 10573.0,
+     "cost": 42025.0,
+     "net": -31452.0,
+     "profit_used": 92500.0,
+     "credit": 5000
+    },
+    "year6": {
+     "rate": 0.1641,
+     "tax_break": 10573.0,
+     "cost": 46425.0,
+     "net": -35852.0,
+     "profit_used": 92500.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.803
+   },
+   "weighted": {
+    "deferral": 25500,
+    "employer": 49500,
+    "owner": 75000,
+    "staff": 10500.0,
+    "per_dollar": 0.14,
+    "roth": true,
+    "year1": {
+     "rate": 0.1809,
+     "tax_break": 12774.0,
+     "cost": 5287.0,
+     "net": 7487.0,
+     "profit_used": 62500.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.1809,
+     "tax_break": 12774.0,
+     "cost": 5287.0,
+     "net": 7487.0,
+     "profit_used": 62500.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.1809,
+     "tax_break": 12774.0,
+     "cost": 5287.0,
+     "net": 7487.0,
+     "profit_used": 62500.0,
+     "credit": 6250
+    },
+    "year4": {
+     "rate": 0.1817,
+     "tax_break": 12774.0,
+     "cost": 6262.0,
+     "net": 6512.0,
+     "profit_used": 62500.0,
+     "credit": 5000
+    },
+    "year5": {
+     "rate": 0.1833,
+     "tax_break": 12774.0,
+     "cost": 8114.0,
+     "net": 4660.0,
+     "profit_used": 62500.0,
+     "credit": 2625
+    },
+    "year6": {
+     "rate": 0.1848,
+     "tax_break": 12774.0,
+     "cost": 10162.0,
+     "net": 2612.0,
+     "profit_used": 62500.0,
+     "credit": 0
+    },
+    "break_even_offset": 0
+   },
+   "sep": {
+    "deferral": 0.0,
+    "employer": 37500.0,
+    "owner": 37500.0,
+    "staff": 52500.0,
+    "per_dollar": 1.4,
+    "roth": false,
+    "year1": {
+     "rate": 0.1679,
+     "tax_break": 6879.0,
+     "cost": 39825.0,
+     "net": -32946.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year2": {
+     "rate": 0.1679,
+     "tax_break": 6879.0,
+     "cost": 39825.0,
+     "net": -32946.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year3": {
+     "rate": 0.1679,
+     "tax_break": 6879.0,
+     "cost": 39825.0,
+     "net": -32946.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year4": {
+     "rate": 0.1679,
+     "tax_break": 6879.0,
+     "cost": 39825.0,
+     "net": -32946.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year5": {
+     "rate": 0.1679,
+     "tax_break": 6879.0,
+     "cost": 39825.0,
+     "net": -32946.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year6": {
+     "rate": 0.1653,
+     "tax_break": 6879.0,
+     "cost": 44225.0,
+     "net": -37346.0,
+     "profit_used": 90000.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.841
+   }
+  },
+  "typical_pretax": {
+   "simple": {
+    "deferral": 19100,
+    "employer": 4500.0,
+    "owner": 23600.0,
+    "staff": 6300.0,
+    "per_dollar": 0.2669,
+    "roth": false,
+    "year1": {
+     "rate": 0.2098,
+     "tax_break": 2468.0,
+     "cost": 1071.0,
+     "net": 1397.0,
+     "profit_used": 10800.0,
+     "credit": 5000
+    },
+    "year2": {
+     "rate": 0.2098,
+     "tax_break": 2468.0,
+     "cost": 1071.0,
+     "net": 1397.0,
+     "profit_used": 10800.0,
+     "credit": 5000
+    },
+    "year3": {
+     "rate": 0.2094,
+     "tax_break": 2468.0,
+     "cost": 1298.0,
+     "net": 1170.0,
+     "profit_used": 10800.0,
+     "credit": 4725
+    },
+    "year4": {
+     "rate": 0.2074,
+     "tax_break": 2468.0,
+     "cost": 2596.0,
+     "net": -128.0,
+     "profit_used": 10800.0,
+     "credit": 3150
+    },
+    "year5": {
+     "rate": 0.2057,
+     "tax_break": 2468.0,
+     "cost": 3893.0,
+     "net": -1425.0,
+     "profit_used": 10800.0,
+     "credit": 1575
+    },
+    "year6": {
+     "rate": 0.2041,
+     "tax_break": 2468.0,
+     "cost": 5191.0,
+     "net": -2723.0,
+     "profit_used": 10800.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.525
+   },
+   "safe": {
+    "deferral": 25500,
+    "employer": 4500.0,
+    "owner": 30000.0,
+    "staff": 6300.0,
+    "per_dollar": 0.21,
+    "roth": false,
+    "year1": {
+     "rate": 0.2105,
+     "tax_break": 3191.0,
+     "cost": 2101.0,
+     "net": 1090.0,
+     "profit_used": 13300.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.2105,
+     "tax_break": 3191.0,
+     "cost": 2101.0,
+     "net": 1090.0,
+     "profit_used": 13300.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.2102,
+     "tax_break": 3191.0,
+     "cost": 2328.0,
+     "net": 863.0,
+     "profit_used": 13300.0,
+     "credit": 5975
+    },
+    "year4": {
+     "rate": 0.2075,
+     "tax_break": 3191.0,
+     "cost": 4656.0,
+     "net": -1465.0,
+     "profit_used": 13300.0,
+     "credit": 3150
+    },
+    "year5": {
+     "rate": 0.2061,
+     "tax_break": 3191.0,
+     "cost": 5953.0,
+     "net": -2762.0,
+     "profit_used": 13300.0,
+     "credit": 1575
+    },
+    "year6": {
+     "rate": 0.2049,
+     "tax_break": 3191.0,
+     "cost": 7251.0,
+     "net": -4060.0,
+     "profit_used": 13300.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.782
+   },
+   "match": {
+    "deferral": 25500,
+    "employer": 6000.0,
+    "owner": 31500.0,
+    "staff": 8400.0,
+    "per_dollar": 0.2667,
+    "roth": false,
+    "year1": {
+     "rate": 0.207,
+     "tax_break": 3295.0,
+     "cost": 3832.0,
+     "net": -537.0,
+     "profit_used": 16900.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.207,
+     "tax_break": 3295.0,
+     "cost": 3832.0,
+     "net": -537.0,
+     "profit_used": 16900.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.207,
+     "tax_break": 3295.0,
+     "cost": 3832.0,
+     "net": -537.0,
+     "profit_used": 16900.0,
+     "credit": 6250
+    },
+    "year4": {
+     "rate": 0.2054,
+     "tax_break": 3295.0,
+     "cost": 5521.0,
+     "net": -2226.0,
+     "profit_used": 16900.0,
+     "credit": 4200
+    },
+    "year5": {
+     "rate": 0.2038,
+     "tax_break": 3295.0,
+     "cost": 7251.0,
+     "net": -3957.0,
+     "profit_used": 16900.0,
+     "credit": 2100
+    },
+    "year6": {
+     "rate": 0.2025,
+     "tax_break": 3295.0,
+     "cost": 8982.0,
+     "net": -5687.0,
+     "profit_used": 16900.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.822
+   },
+   "flat": {
+    "deferral": 25500,
+    "employer": 37500.0,
+    "owner": 63000.0,
+    "staff": 52500.0,
+    "per_dollar": 0.8333,
+    "roth": false,
+    "year1": {
+     "rate": 0.1565,
+     "tax_break": 5192.0,
+     "cost": 43200.0,
+     "net": -38008.0,
+     "profit_used": 92500.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.1565,
+     "tax_break": 5192.0,
+     "cost": 43200.0,
+     "net": -38008.0,
+     "profit_used": 92500.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.1565,
+     "tax_break": 5192.0,
+     "cost": 43200.0,
+     "net": -38008.0,
+     "profit_used": 92500.0,
+     "credit": 6250
+    },
+    "year4": {
+     "rate": 0.1561,
+     "tax_break": 5192.0,
+     "cost": 44300.0,
+     "net": -39108.0,
+     "profit_used": 92500.0,
+     "credit": 5000
+    },
+    "year5": {
+     "rate": 0.1561,
+     "tax_break": 5192.0,
+     "cost": 44300.0,
+     "net": -39108.0,
+     "profit_used": 92500.0,
+     "credit": 5000
+    },
+    "year6": {
+     "rate": 0.1545,
+     "tax_break": 5192.0,
+     "cost": 48700.0,
+     "net": -43508.0,
+     "profit_used": 92500.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.938
+   },
+   "weighted": {
+    "deferral": 25500,
+    "employer": 49500,
+    "owner": 75000,
+    "staff": 10500.0,
+    "per_dollar": 0.14,
+    "roth": false,
+    "year1": {
+     "rate": 0.1698,
+     "tax_break": 5060.0,
+     "cost": 5952.0,
+     "net": -892.0,
+     "profit_used": 62500.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.1698,
+     "tax_break": 5060.0,
+     "cost": 5952.0,
+     "net": -892.0,
+     "profit_used": 62500.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.1698,
+     "tax_break": 5060.0,
+     "cost": 5952.0,
+     "net": -892.0,
+     "profit_used": 62500.0,
+     "credit": 6250
+    },
+    "year4": {
+     "rate": 0.1691,
+     "tax_break": 5060.0,
+     "cost": 7052.0,
+     "net": -1992.0,
+     "profit_used": 62500.0,
+     "credit": 5000
+    },
+    "year5": {
+     "rate": 0.1677,
+     "tax_break": 5060.0,
+     "cost": 9142.0,
+     "net": -4082.0,
+     "profit_used": 62500.0,
+     "credit": 2625
+    },
+    "year6": {
+     "rate": 0.1663,
+     "tax_break": 5060.0,
+     "cost": 11452.0,
+     "net": -6392.0,
+     "profit_used": 62500.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.692
+   },
+   "sep": {
+    "deferral": 0.0,
+    "employer": 37500.0,
+    "owner": 37500.0,
+    "staff": 52500.0,
+    "per_dollar": 1.4,
+    "roth": false,
+    "year1": {
+     "rate": 0.1679,
+     "tax_break": 2586.0,
+     "cost": 39825.0,
+     "net": -37239.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year2": {
+     "rate": 0.1679,
+     "tax_break": 2586.0,
+     "cost": 39825.0,
+     "net": -37239.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year3": {
+     "rate": 0.1679,
+     "tax_break": 2586.0,
+     "cost": 39825.0,
+     "net": -37239.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year4": {
+     "rate": 0.1679,
+     "tax_break": 2586.0,
+     "cost": 39825.0,
+     "net": -37239.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year5": {
+     "rate": 0.1679,
+     "tax_break": 2586.0,
+     "cost": 39825.0,
+     "net": -37239.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year6": {
+     "rate": 0.1653,
+     "tax_break": 2586.0,
+     "cost": 44225.0,
+     "net": -41639.0,
+     "profit_used": 90000.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.94
+   }
+  },
+  "typical_offset_30": {
+   "simple": {
+    "deferral": 19100,
+    "employer": 4500.0,
+    "owner": 23600.0,
+    "staff": 6300.0,
+    "per_dollar": 0.2669,
+    "roth": true,
+    "year1": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": -486.0,
+     "net": 3563.0,
+     "profit_used": 8910.0,
+     "credit": 5000
+    },
+    "year2": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": -486.0,
+     "net": 3563.0,
+     "profit_used": 8910.0,
+     "credit": 5000
+    },
+    "year3": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": -260.0,
+     "net": 3336.0,
+     "profit_used": 8910.0,
+     "credit": 4725
+    },
+    "year4": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": 1038.0,
+     "net": 2038.0,
+     "profit_used": 8910.0,
+     "credit": 3150
+    },
+    "year5": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": 2336.0,
+     "net": 741.0,
+     "profit_used": 8910.0,
+     "credit": 1575
+    },
+    "year6": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": 3634.0,
+     "net": -557.0,
+     "profit_used": 8910.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.407
+   },
+   "safe": {
+    "deferral": 25500,
+    "employer": 4500.0,
+    "owner": 30000.0,
+    "staff": 6300.0,
+    "per_dollar": 0.21,
+    "roth": true,
+    "year1": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 544.0,
+     "net": 3460.0,
+     "profit_used": 11410.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 544.0,
+     "net": 3460.0,
+     "profit_used": 11410.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 770.0,
+     "net": 3233.0,
+     "profit_used": 11410.0,
+     "credit": 5975
+    },
+    "year4": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 3098.0,
+     "net": 905.0,
+     "profit_used": 11410.0,
+     "credit": 3150
+    },
+    "year5": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 4396.0,
+     "net": -392.0,
+     "profit_used": 11410.0,
+     "credit": 1575
+    },
+    "year6": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 5694.0,
+     "net": -1690.0,
+     "profit_used": 11410.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.626
+   },
+   "match": {
+    "deferral": 25500,
+    "employer": 6000.0,
+    "owner": 31500.0,
+    "staff": 8400.0,
+    "per_dollar": 0.2667,
+    "roth": true,
+    "year1": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 1755.0,
+     "net": 2352.0,
+     "profit_used": 14380.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 1755.0,
+     "net": 2352.0,
+     "profit_used": 14380.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 1755.0,
+     "net": 2352.0,
+     "profit_used": 14380.0,
+     "credit": 6250
+    },
+    "year4": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 3444.0,
+     "net": 663.0,
+     "profit_used": 14380.0,
+     "credit": 4200
+    },
+    "year5": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 5175.0,
+     "net": -1068.0,
+     "profit_used": 14380.0,
+     "credit": 2100
+    },
+    "year6": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 6905.0,
+     "net": -2798.0,
+     "profit_used": 14380.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.704
+   },
+   "flat": {
+    "deferral": 25500,
+    "employer": 37500.0,
+    "owner": 63000.0,
+    "staff": 52500.0,
+    "per_dollar": 0.8333,
+    "roth": true,
+    "year1": {
+     "rate": 0.1778,
+     "tax_break": 6280.0,
+     "cost": 27065.0,
+     "net": -20785.0,
+     "profit_used": 76750.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.1778,
+     "tax_break": 6280.0,
+     "cost": 27065.0,
+     "net": -20785.0,
+     "profit_used": 76750.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.1778,
+     "tax_break": 6280.0,
+     "cost": 27065.0,
+     "net": -20785.0,
+     "profit_used": 76750.0,
+     "credit": 6250
+    },
+    "year4": {
+     "rate": 0.1768,
+     "tax_break": 6280.0,
+     "cost": 28165.0,
+     "net": -21885.0,
+     "profit_used": 76750.0,
+     "credit": 5000
+    },
+    "year5": {
+     "rate": 0.1768,
+     "tax_break": 6280.0,
+     "cost": 28165.0,
+     "net": -21885.0,
+     "profit_used": 76750.0,
+     "credit": 5000
+    },
+    "year6": {
+     "rate": 0.1731,
+     "tax_break": 6280.0,
+     "cost": 32565.0,
+     "net": -26285.0,
+     "profit_used": 76750.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.902
+   },
+   "weighted": {
+    "deferral": 25500,
+    "employer": 49500,
+    "owner": 75000,
+    "staff": 10500.0,
+    "per_dollar": 0.14,
+    "roth": true,
+    "year1": {
+     "rate": 0.1786,
+     "tax_break": 7107.0,
+     "cost": 2830.0,
+     "net": 4277.0,
+     "profit_used": 59350.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.1786,
+     "tax_break": 7107.0,
+     "cost": 2830.0,
+     "net": 4277.0,
+     "profit_used": 59350.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.1786,
+     "tax_break": 7107.0,
+     "cost": 2830.0,
+     "net": 4277.0,
+     "profit_used": 59350.0,
+     "credit": 6250
+    },
+    "year4": {
+     "rate": 0.1795,
+     "tax_break": 7107.0,
+     "cost": 3805.0,
+     "net": 3302.0,
+     "profit_used": 59350.0,
+     "credit": 5000
+    },
+    "year5": {
+     "rate": 0.1812,
+     "tax_break": 7107.0,
+     "cost": 5658.0,
+     "net": 1450.0,
+     "profit_used": 59350.0,
+     "credit": 2625
+    },
+    "year6": {
+     "rate": 0.1829,
+     "tax_break": 7107.0,
+     "cost": 7705.0,
+     "net": -598.0,
+     "profit_used": 59350.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.373
+   },
+   "sep": {
+    "deferral": 0.0,
+    "employer": 37500.0,
+    "owner": 37500.0,
+    "staff": 52500.0,
+    "per_dollar": 1.4,
+    "roth": false,
+    "year1": {
+     "rate": 0.1788,
+     "tax_break": 2586.0,
+     "cost": 25965.0,
+     "net": -23379.0,
+     "profit_used": 74250.0,
+     "credit": 5000
+    },
+    "year2": {
+     "rate": 0.1788,
+     "tax_break": 2586.0,
+     "cost": 25965.0,
+     "net": -23379.0,
+     "profit_used": 74250.0,
+     "credit": 5000
+    },
+    "year3": {
+     "rate": 0.1788,
+     "tax_break": 2586.0,
+     "cost": 25965.0,
+     "net": -23379.0,
+     "profit_used": 74250.0,
+     "credit": 5000
+    },
+    "year4": {
+     "rate": 0.1788,
+     "tax_break": 2586.0,
+     "cost": 25965.0,
+     "net": -23379.0,
+     "profit_used": 74250.0,
+     "credit": 5000
+    },
+    "year5": {
+     "rate": 0.1788,
+     "tax_break": 2586.0,
+     "cost": 25965.0,
+     "net": -23379.0,
+     "profit_used": 74250.0,
+     "credit": 5000
+    },
+    "year6": {
+     "rate": 0.1749,
+     "tax_break": 2586.0,
+     "cost": 30365.0,
+     "net": -27779.0,
+     "profit_used": 74250.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.94
+   }
+  },
+  "typical_67_join": {
+   "simple": {
+    "deferral": 19100,
+    "employer": 4500.0,
+    "owner": 23600.0,
+    "staff": 4221.0,
+    "per_dollar": 0.1789,
+    "roth": true,
+    "year1": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": 718.0,
+     "net": 2359.0,
+     "profit_used": 8721.0,
+     "credit": 3350
+    },
+    "year2": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": 718.0,
+     "net": 2359.0,
+     "profit_used": 8721.0,
+     "credit": 3350
+    },
+    "year3": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": 870.0,
+     "net": 2207.0,
+     "profit_used": 8721.0,
+     "credit": 3166
+    },
+    "year4": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": 1739.0,
+     "net": 1338.0,
+     "profit_used": 8721.0,
+     "credit": 2110
+    },
+    "year5": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": 2609.0,
+     "net": 468.0,
+     "profit_used": 8721.0,
+     "credit": 1055
+    },
+    "year6": {
+     "rate": 0.176,
+     "tax_break": 3077.0,
+     "cost": 3478.0,
+     "net": -401.0,
+     "profit_used": 8721.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.115
+   },
+   "safe": {
+    "deferral": 25500,
+    "employer": 4500.0,
+    "owner": 30000.0,
+    "staff": 6300.0,
+    "per_dollar": 0.21,
+    "roth": true,
+    "year1": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 2101.0,
+     "net": 1902.0,
+     "profit_used": 13300.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 2101.0,
+     "net": 1902.0,
+     "profit_used": 13300.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 2328.0,
+     "net": 1676.0,
+     "profit_used": 13300.0,
+     "credit": 5975
+    },
+    "year4": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 4656.0,
+     "net": -652.0,
+     "profit_used": 13300.0,
+     "credit": 3150
+    },
+    "year5": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 5953.0,
+     "net": -1950.0,
+     "profit_used": 13300.0,
+     "credit": 1575
+    },
+    "year6": {
+     "rate": 0.176,
+     "tax_break": 4004.0,
+     "cost": 7251.0,
+     "net": -3248.0,
+     "profit_used": 13300.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.626
+   },
+   "match": {
+    "deferral": 25500,
+    "employer": 6000.0,
+    "owner": 31500.0,
+    "staff": 5628.0,
+    "per_dollar": 0.1787,
+    "roth": true,
+    "year1": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 2907.0,
+     "net": 1200.0,
+     "profit_used": 14128.0,
+     "credit": 4600
+    },
+    "year2": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 2907.0,
+     "net": 1200.0,
+     "profit_used": 14128.0,
+     "credit": 4600
+    },
+    "year3": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 2907.0,
+     "net": 1200.0,
+     "profit_used": 14128.0,
+     "credit": 4600
+    },
+    "year4": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 4379.0,
+     "net": -272.0,
+     "profit_used": 14128.0,
+     "credit": 2814
+    },
+    "year5": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 5538.0,
+     "net": -1431.0,
+     "profit_used": 14128.0,
+     "credit": 1407
+    },
+    "year6": {
+     "rate": 0.176,
+     "tax_break": 4107.0,
+     "cost": 6697.0,
+     "net": -2590.0,
+     "profit_used": 14128.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.559
+   },
+   "flat": {
+    "deferral": 25500,
+    "employer": 37500.0,
+    "owner": 63000.0,
+    "staff": 52500.0,
+    "per_dollar": 0.8333,
+    "roth": true,
+    "year1": {
+     "rate": 0.1672,
+     "tax_break": 6280.0,
+     "cost": 40925.0,
+     "net": -34645.0,
+     "profit_used": 92500.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.1672,
+     "tax_break": 6280.0,
+     "cost": 40925.0,
+     "net": -34645.0,
+     "profit_used": 92500.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.1672,
+     "tax_break": 6280.0,
+     "cost": 40925.0,
+     "net": -34645.0,
+     "profit_used": 92500.0,
+     "credit": 6250
+    },
+    "year4": {
+     "rate": 0.1666,
+     "tax_break": 6280.0,
+     "cost": 42025.0,
+     "net": -35745.0,
+     "profit_used": 92500.0,
+     "credit": 5000
+    },
+    "year5": {
+     "rate": 0.1666,
+     "tax_break": 6280.0,
+     "cost": 42025.0,
+     "net": -35745.0,
+     "profit_used": 92500.0,
+     "credit": 5000
+    },
+    "year6": {
+     "rate": 0.1641,
+     "tax_break": 6280.0,
+     "cost": 46425.0,
+     "net": -40145.0,
+     "profit_used": 92500.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.902
+   },
+   "weighted": {
+    "deferral": 25500,
+    "employer": 49500,
+    "owner": 75000,
+    "staff": 10500.0,
+    "per_dollar": 0.14,
+    "roth": true,
+    "year1": {
+     "rate": 0.1809,
+     "tax_break": 7107.0,
+     "cost": 5287.0,
+     "net": 1820.0,
+     "profit_used": 62500.0,
+     "credit": 6250
+    },
+    "year2": {
+     "rate": 0.1809,
+     "tax_break": 7107.0,
+     "cost": 5287.0,
+     "net": 1820.0,
+     "profit_used": 62500.0,
+     "credit": 6250
+    },
+    "year3": {
+     "rate": 0.1809,
+     "tax_break": 7107.0,
+     "cost": 5287.0,
+     "net": 1820.0,
+     "profit_used": 62500.0,
+     "credit": 6250
+    },
+    "year4": {
+     "rate": 0.1817,
+     "tax_break": 7107.0,
+     "cost": 6262.0,
+     "net": 845.0,
+     "profit_used": 62500.0,
+     "credit": 5000
+    },
+    "year5": {
+     "rate": 0.1833,
+     "tax_break": 7107.0,
+     "cost": 8114.0,
+     "net": -1007.0,
+     "profit_used": 62500.0,
+     "credit": 2625
+    },
+    "year6": {
+     "rate": 0.1848,
+     "tax_break": 7107.0,
+     "cost": 10162.0,
+     "net": -3055.0,
+     "profit_used": 62500.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.373
+   },
+   "sep": {
+    "deferral": 0.0,
+    "employer": 37500.0,
+    "owner": 37500.0,
+    "staff": 52500.0,
+    "per_dollar": 1.4,
+    "roth": false,
+    "year1": {
+     "rate": 0.1679,
+     "tax_break": 2586.0,
+     "cost": 39825.0,
+     "net": -37239.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year2": {
+     "rate": 0.1679,
+     "tax_break": 2586.0,
+     "cost": 39825.0,
+     "net": -37239.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year3": {
+     "rate": 0.1679,
+     "tax_break": 2586.0,
+     "cost": 39825.0,
+     "net": -37239.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year4": {
+     "rate": 0.1679,
+     "tax_break": 2586.0,
+     "cost": 39825.0,
+     "net": -37239.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year5": {
+     "rate": 0.1679,
+     "tax_break": 2586.0,
+     "cost": 39825.0,
+     "net": -37239.0,
+     "profit_used": 90000.0,
+     "credit": 5000
+    },
+    "year6": {
+     "rate": 0.1653,
+     "tax_break": 2586.0,
+     "cost": 44225.0,
+     "net": -41639.0,
+     "profit_used": 90000.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.94
+   }
+  },
+  "high_offset_30": {
+   "simple": {
+    "deferral": 19100,
+    "employer": 6000.0,
+    "owner": 25100.0,
+    "staff": 9000.0,
+    "per_dollar": 0.3586,
+    "roth": false,
+    "year1": {
+     "rate": 0.3583,
+     "tax_break": 6558.0,
+     "cost": 212.0,
+     "net": 6346.0,
+     "profit_used": 12300.0,
+     "credit": 6000
+    },
+    "year2": {
+     "rate": 0.3583,
+     "tax_break": 6558.0,
+     "cost": 212.0,
+     "net": 6346.0,
+     "profit_used": 12300.0,
+     "credit": 6000
+    },
+    "year3": {
+     "rate": 0.3583,
+     "tax_break": 6558.0,
+     "cost": 212.0,
+     "net": 6346.0,
+     "profit_used": 12300.0,
+     "credit": 6000
+    },
+    "year4": {
+     "rate": 0.3547,
+     "tax_break": 6558.0,
+     "cost": 1272.0,
+     "net": 5286.0,
+     "profit_used": 12300.0,
+     "credit": 4500
+    },
+    "year5": {
+     "rate": 0.3498,
+     "tax_break": 6558.0,
+     "cost": 2864.0,
+     "net": 3694.0,
+     "profit_used": 12300.0,
+     "credit": 2250
+    },
+    "year6": {
+     "rate": 0.3456,
+     "tax_break": 6558.0,
+     "cost": 4460.0,
+     "net": 2098.0,
+     "profit_used": 12300.0,
+     "credit": 0
+    },
+    "break_even_offset": 0
+   },
+   "safe": {
+    "deferral": 25500,
+    "employer": 6000.0,
+    "owner": 31500.0,
+    "staff": 9000.0,
+    "per_dollar": 0.2857,
+    "roth": false,
+    "year1": {
+     "rate": 0.3515,
+     "tax_break": 8070.0,
+     "cost": 921.0,
+     "net": 7150.0,
+     "profit_used": 14800.0,
+     "credit": 7500
+    },
+    "year2": {
+     "rate": 0.3515,
+     "tax_break": 8070.0,
+     "cost": 921.0,
+     "net": 7150.0,
+     "profit_used": 14800.0,
+     "credit": 7500
+    },
+    "year3": {
+     "rate": 0.3515,
+     "tax_break": 8070.0,
+     "cost": 921.0,
+     "net": 7150.0,
+     "profit_used": 14800.0,
+     "credit": 7500
+    },
+    "year4": {
+     "rate": 0.3464,
+     "tax_break": 8070.0,
+     "cost": 3050.0,
+     "net": 5020.0,
+     "profit_used": 14800.0,
+     "credit": 4500
+    },
+    "year5": {
+     "rate": 0.343,
+     "tax_break": 8070.0,
+     "cost": 4651.0,
+     "net": 3420.0,
+     "profit_used": 14800.0,
+     "credit": 2250
+    },
+    "year6": {
+     "rate": 0.3398,
+     "tax_break": 8070.0,
+     "cost": 6255.0,
+     "net": 1816.0,
+     "profit_used": 14800.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.018
+   },
+   "match": {
+    "deferral": 25500,
+    "employer": 8000.0,
+    "owner": 33500.0,
+    "staff": 12000.0,
+    "per_dollar": 0.3582,
+    "roth": false,
+    "year1": {
+     "rate": 0.3447,
+     "tax_break": 8458.0,
+     "cost": 2415.0,
+     "net": 6043.0,
+     "profit_used": 18900.0,
+     "credit": 7500
+    },
+    "year2": {
+     "rate": 0.3447,
+     "tax_break": 8458.0,
+     "cost": 2415.0,
+     "net": 6043.0,
+     "profit_used": 18900.0,
+     "credit": 7500
+    },
+    "year3": {
+     "rate": 0.3447,
+     "tax_break": 8458.0,
+     "cost": 2415.0,
+     "net": 6043.0,
+     "profit_used": 18900.0,
+     "credit": 7500
+    },
+    "year4": {
+     "rate": 0.3425,
+     "tax_break": 8458.0,
+     "cost": 3483.0,
+     "net": 4975.0,
+     "profit_used": 18900.0,
+     "credit": 6000
+    },
+    "year5": {
+     "rate": 0.3384,
+     "tax_break": 8458.0,
+     "cost": 5623.0,
+     "net": 2835.0,
+     "profit_used": 18900.0,
+     "credit": 3000
+    },
+    "year6": {
+     "rate": 0.3348,
+     "tax_break": 8458.0,
+     "cost": 7768.0,
+     "net": 689.0,
+     "profit_used": 18900.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.22
+   },
+   "flat": {
+    "deferral": 25500,
+    "employer": 49500.0,
+    "owner": 75000.0,
+    "staff": 74250.0,
+    "per_dollar": 0.99,
+    "roth": true,
+    "year1": {
+     "rate": 0.2504,
+     "tax_break": 15018.0,
+     "cost": 37900.0,
+     "net": -22882.0,
+     "profit_used": 103975.0,
+     "credit": 7500
+    },
+    "year2": {
+     "rate": 0.2504,
+     "tax_break": 15018.0,
+     "cost": 37900.0,
+     "net": -22882.0,
+     "profit_used": 103975.0,
+     "credit": 7500
+    },
+    "year3": {
+     "rate": 0.2504,
+     "tax_break": 15018.0,
+     "cost": 37900.0,
+     "net": -22882.0,
+     "profit_used": 103975.0,
+     "credit": 7500
+    },
+    "year4": {
+     "rate": 0.2495,
+     "tax_break": 15018.0,
+     "cost": 39112.0,
+     "net": -24094.0,
+     "profit_used": 103975.0,
+     "credit": 6000
+    },
+    "year5": {
+     "rate": 0.2495,
+     "tax_break": 15018.0,
+     "cost": 39112.0,
+     "net": -24094.0,
+     "profit_used": 103975.0,
+     "credit": 6000
+    },
+    "year6": {
+     "rate": 0.2462,
+     "tax_break": 15018.0,
+     "cost": 43960.0,
+     "net": -28942.0,
+     "profit_used": 103975.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.782
+   },
+   "weighted": {
+    "deferral": 25500,
+    "employer": 49500,
+    "owner": 75000,
+    "staff": 15000.0,
+    "per_dollar": 0.2,
+    "roth": true,
+    "year1": {
+     "rate": 0.2945,
+     "tax_break": 15018.0,
+     "cost": 4388.0,
+     "net": 10630.0,
+     "profit_used": 62500.0,
+     "credit": 7500
+    },
+    "year2": {
+     "rate": 0.2945,
+     "tax_break": 15018.0,
+     "cost": 4388.0,
+     "net": 10630.0,
+     "profit_used": 62500.0,
+     "credit": 7500
+    },
+    "year3": {
+     "rate": 0.2945,
+     "tax_break": 15018.0,
+     "cost": 4388.0,
+     "net": 10630.0,
+     "profit_used": 62500.0,
+     "credit": 7500
+    },
+    "year4": {
+     "rate": 0.2918,
+     "tax_break": 15018.0,
+     "cost": 5600.0,
+     "net": 9418.0,
+     "profit_used": 62500.0,
+     "credit": 6000
+    },
+    "year5": {
+     "rate": 0.288,
+     "tax_break": 15018.0,
+     "cost": 7418.0,
+     "net": 7600.0,
+     "profit_used": 62500.0,
+     "credit": 3750
+    },
+    "year6": {
+     "rate": 0.2822,
+     "tax_break": 15018.0,
+     "cost": 10448.0,
+     "net": 4570.0,
+     "profit_used": 62500.0,
+     "credit": 0
+    },
+    "break_even_offset": 0
+   },
+   "sep": {
+    "deferral": 0.0,
+    "employer": 50000.0,
+    "owner": 50000.0,
+    "staff": 75000.0,
+    "per_dollar": 1.5,
+    "roth": false,
+    "year1": {
+     "rate": 0.2504,
+     "tax_break": 10333.0,
+     "cost": 37556.0,
+     "net": -27223.0,
+     "profit_used": 102500.0,
+     "credit": 6000
+    },
+    "year2": {
+     "rate": 0.2504,
+     "tax_break": 10333.0,
+     "cost": 37556.0,
+     "net": -27223.0,
+     "profit_used": 102500.0,
+     "credit": 6000
+    },
+    "year3": {
+     "rate": 0.2504,
+     "tax_break": 10333.0,
+     "cost": 37556.0,
+     "net": -27223.0,
+     "profit_used": 102500.0,
+     "credit": 6000
+    },
+    "year4": {
+     "rate": 0.2504,
+     "tax_break": 10333.0,
+     "cost": 37556.0,
+     "net": -27223.0,
+     "profit_used": 102500.0,
+     "credit": 6000
+    },
+    "year5": {
+     "rate": 0.2504,
+     "tax_break": 10333.0,
+     "cost": 37556.0,
+     "net": -27223.0,
+     "profit_used": 102500.0,
+     "credit": 6000
+    },
+    "year6": {
+     "rate": 0.247,
+     "tax_break": 10333.0,
+     "cost": 42404.0,
+     "net": -32071.0,
+     "profit_used": 102500.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.829
+   }
+  },
+  "high_32_later": {
+   "simple": {
+    "deferral": 19100,
+    "employer": 6000.0,
+    "owner": 25100.0,
+    "staff": 9000.0,
+    "per_dollar": 0.3586,
+    "roth": true,
+    "year1": {
+     "rate": 0.3921,
+     "tax_break": 4835.0,
+     "cost": 1888.0,
+     "net": 2947.0,
+     "profit_used": 15000.0,
+     "credit": 6000
+    },
+    "year2": {
+     "rate": 0.3921,
+     "tax_break": 4835.0,
+     "cost": 1888.0,
+     "net": 2947.0,
+     "profit_used": 15000.0,
+     "credit": 6000
+    },
+    "year3": {
+     "rate": 0.3921,
+     "tax_break": 4835.0,
+     "cost": 1888.0,
+     "net": 2947.0,
+     "profit_used": 15000.0,
+     "credit": 6000
+    },
+    "year4": {
+     "rate": 0.3786,
+     "tax_break": 4835.0,
+     "cost": 2941.0,
+     "net": 1894.0,
+     "profit_used": 15000.0,
+     "credit": 4500
+    },
+    "year5": {
+     "rate": 0.3642,
+     "tax_break": 4835.0,
+     "cost": 4524.0,
+     "net": 311.0,
+     "profit_used": 15000.0,
+     "credit": 2250
+    },
+    "year6": {
+     "rate": 0.3538,
+     "tax_break": 4835.0,
+     "cost": 6110.0,
+     "net": -1275.0,
+     "profit_used": 15000.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.201
+   },
+   "safe": {
+    "deferral": 25500,
+    "employer": 6000.0,
+    "owner": 31500.0,
+    "staff": 9000.0,
+    "per_dollar": 0.2857,
+    "roth": true,
+    "year1": {
+     "rate": 0.3827,
+     "tax_break": 6033.0,
+     "cost": 2590.0,
+     "net": 3443.0,
+     "profit_used": 17500.0,
+     "credit": 7500
+    },
+    "year2": {
+     "rate": 0.3827,
+     "tax_break": 6033.0,
+     "cost": 2590.0,
+     "net": 3443.0,
+     "profit_used": 17500.0,
+     "credit": 7500
+    },
+    "year3": {
+     "rate": 0.3827,
+     "tax_break": 6033.0,
+     "cost": 2590.0,
+     "net": 3443.0,
+     "profit_used": 17500.0,
+     "credit": 7500
+    },
+    "year4": {
+     "rate": 0.3629,
+     "tax_break": 6033.0,
+     "cost": 4700.0,
+     "net": 1333.0,
+     "profit_used": 17500.0,
+     "credit": 4500
+    },
+    "year5": {
+     "rate": 0.3528,
+     "tax_break": 6033.0,
+     "cost": 6286.0,
+     "net": -253.0,
+     "profit_used": 17500.0,
+     "credit": 2250
+    },
+    "year6": {
+     "rate": 0.3452,
+     "tax_break": 6033.0,
+     "cost": 7876.0,
+     "net": -1843.0,
+     "profit_used": 17500.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.29
+   },
+   "match": {
+    "deferral": 25500,
+    "employer": 8000.0,
+    "owner": 33500.0,
+    "staff": 12000.0,
+    "per_dollar": 0.3582,
+    "roth": true,
+    "year1": {
+     "rate": 0.3538,
+     "tax_break": 6446.0,
+     "cost": 4909.0,
+     "net": 1537.0,
+     "profit_used": 22500.0,
+     "credit": 7500
+    },
+    "year2": {
+     "rate": 0.3538,
+     "tax_break": 6446.0,
+     "cost": 4909.0,
+     "net": 1537.0,
+     "profit_used": 22500.0,
+     "credit": 7500
+    },
+    "year3": {
+     "rate": 0.3538,
+     "tax_break": 6446.0,
+     "cost": 4909.0,
+     "net": 1537.0,
+     "profit_used": 22500.0,
+     "credit": 7500
+    },
+    "year4": {
+     "rate": 0.3484,
+     "tax_break": 6446.0,
+     "cost": 5968.0,
+     "net": 478.0,
+     "profit_used": 22500.0,
+     "credit": 6000
+    },
+    "year5": {
+     "rate": 0.3398,
+     "tax_break": 6446.0,
+     "cost": 8090.0,
+     "net": -1644.0,
+     "profit_used": 22500.0,
+     "credit": 3000
+    },
+    "year6": {
+     "rate": 0.3332,
+     "tax_break": 6446.0,
+     "cost": 10218.0,
+     "net": -3772.0,
+     "profit_used": 22500.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.444
+   },
+   "flat": {
+    "deferral": 25500,
+    "employer": 49500.0,
+    "owner": 75000.0,
+    "staff": 74250.0,
+    "per_dollar": 0.99,
+    "roth": true,
+    "year1": {
+     "rate": 0.2395,
+     "tax_break": 10317.0,
+     "cost": 55898.0,
+     "net": -45581.0,
+     "profit_used": 126250.0,
+     "credit": 7500
+    },
+    "year2": {
+     "rate": 0.2395,
+     "tax_break": 10317.0,
+     "cost": 55898.0,
+     "net": -45581.0,
+     "profit_used": 126250.0,
+     "credit": 7500
+    },
+    "year3": {
+     "rate": 0.2395,
+     "tax_break": 10317.0,
+     "cost": 55898.0,
+     "net": -45581.0,
+     "profit_used": 126250.0,
+     "credit": 7500
+    },
+    "year4": {
+     "rate": 0.2389,
+     "tax_break": 10317.0,
+     "cost": 57110.0,
+     "net": -46793.0,
+     "profit_used": 126250.0,
+     "credit": 6000
+    },
+    "year5": {
+     "rate": 0.2389,
+     "tax_break": 10317.0,
+     "cost": 57110.0,
+     "net": -46793.0,
+     "profit_used": 126250.0,
+     "credit": 6000
+    },
+    "year6": {
+     "rate": 0.2367,
+     "tax_break": 10317.0,
+     "cost": 61958.0,
+     "net": -51641.0,
+     "profit_used": 126250.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.861
+   },
+   "weighted": {
+    "deferral": 25500,
+    "employer": 49500,
+    "owner": 75000,
+    "staff": 15000.0,
+    "per_dollar": 0.2,
+    "roth": true,
+    "year1": {
+     "rate": 0.2867,
+     "tax_break": 10317.0,
+     "cost": 8024.0,
+     "net": 2293.0,
+     "profit_used": 67000.0,
+     "credit": 7500
+    },
+    "year2": {
+     "rate": 0.2867,
+     "tax_break": 10317.0,
+     "cost": 8024.0,
+     "net": 2293.0,
+     "profit_used": 67000.0,
+     "credit": 7500
+    },
+    "year3": {
+     "rate": 0.2867,
+     "tax_break": 10317.0,
+     "cost": 8024.0,
+     "net": 2293.0,
+     "profit_used": 67000.0,
+     "credit": 7500
+    },
+    "year4": {
+     "rate": 0.2844,
+     "tax_break": 10317.0,
+     "cost": 9236.0,
+     "net": 1081.0,
+     "profit_used": 67000.0,
+     "credit": 6000
+    },
+    "year5": {
+     "rate": 0.2811,
+     "tax_break": 10317.0,
+     "cost": 11054.0,
+     "net": -737.0,
+     "profit_used": 67000.0,
+     "credit": 3750
+    },
+    "year6": {
+     "rate": 0.2761,
+     "tax_break": 10317.0,
+     "cost": 14084.0,
+     "net": -3767.0,
+     "profit_used": 67000.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.311
+   },
+   "sep": {
+    "deferral": 0.0,
+    "employer": 50000.0,
+    "owner": 50000.0,
+    "staff": 75000.0,
+    "per_dollar": 1.5,
+    "roth": false,
+    "year1": {
+     "rate": 0.2394,
+     "tax_break": 5584.0,
+     "cost": 55736.0,
+     "net": -50152.0,
+     "profit_used": 125000.0,
+     "credit": 6000
+    },
+    "year2": {
+     "rate": 0.2394,
+     "tax_break": 5584.0,
+     "cost": 55736.0,
+     "net": -50152.0,
+     "profit_used": 125000.0,
+     "credit": 6000
+    },
+    "year3": {
+     "rate": 0.2394,
+     "tax_break": 5584.0,
+     "cost": 55736.0,
+     "net": -50152.0,
+     "profit_used": 125000.0,
+     "credit": 6000
+    },
+    "year4": {
+     "rate": 0.2394,
+     "tax_break": 5584.0,
+     "cost": 55736.0,
+     "net": -50152.0,
+     "profit_used": 125000.0,
+     "credit": 6000
+    },
+    "year5": {
+     "rate": 0.2394,
+     "tax_break": 5584.0,
+     "cost": 55736.0,
+     "net": -50152.0,
+     "profit_used": 125000.0,
+     "credit": 6000
+    },
+    "year6": {
+     "rate": 0.2371,
+     "tax_break": 5584.0,
+     "cost": 60584.0,
+     "net": -55000.0,
+     "profit_used": 125000.0,
+     "credit": 0
+    },
+    "break_even_offset": 0.908
+   }
+  }
+ },
+ "marginal": {
+  "2026": [
+   {
+    "profit": 100000,
+    "taxable_before_qbi": 267800,
+    "deferral": 240.0,
+    "employer": 192.0
+   },
+   {
+    "profit": 300000,
+    "taxable_before_qbi": 467800,
+    "deferral": 448.0,
+    "employer": 411.01
+   },
+   {
+    "profit": 600000,
+    "taxable_before_qbi": 767800,
+    "deferral": 350.0,
+    "employer": 350.0
+   }
+  ],
+  "2027": [
+   {
+    "profit": 100000,
+    "taxable_before_qbi": 266800,
+    "deferral": 240.0,
+    "employer": 192.0
+   },
+   {
+    "profit": 300000,
+    "taxable_before_qbi": 466800,
+    "deferral": 448.0,
+    "employer": 404.99
+   },
+   {
+    "profit": 600000,
+    "taxable_before_qbi": 766800,
+    "deferral": 350.0,
+    "employer": 350.0
+   }
+  ]
+ },
+ "needed_pay": {
+  "2026": {
+   "solo_w2": 190000.0,
+   "sep_w2": 288000.0,
+   "solo_self_employed": 237500.0,
+   "sep_self_employed": 360000.0
+  },
+  "2027": {
+   "solo_w2": 198000.0,
+   "sep_w2": 300000.0,
+   "solo_self_employed": 247500.0,
+   "sep_self_employed": 375000.0
+  }
+ },
+ "calculator": [
+  {
+   "inputs": {
+    "year": 2027,
+    "entity": "scorp",
+    "pay": 200000,
+    "age": 45,
+    "staff": 6,
+    "payroll": 300000,
+    "joining": 1.0,
+    "target": 50000,
+    "filing": "joint",
+    "profit": 300000,
+    "other": 0,
+    "state": 0.0
+   },
+   "money": {
+    "later": 0.24,
+    "years": 20,
+    "gains_tax": 0.15
+   },
+   "offset": 0.25,
+   "plan_cost": 2500,
+   "plans": {
+    "sep": {
+     "deferral": 0.0,
+     "employer": 50000.0,
+     "owner": 50000.0,
+     "staff": 75000.0,
+     "roth": false,
+     "net1": -31860.7802,
+     "credit1": 6000.0,
+     "tax_break": 8725.2198,
+     "net6": -36708.7802,
+     "credit6": 0.0
+    },
+    "simple": {
+     "deferral": 19100,
+     "employer": 6000.0,
+     "owner": 25100.0,
+     "staff": 9000.0,
+     "roth": false,
+     "net1": 5221.4132,
+     "credit1": 6000.0,
+     "tax_break": 5751.0092,
+     "net6": 971.6852,
+     "credit6": 0.0
+    },
+    "safe": {
+     "deferral": 25500,
+     "employer": 6000.0,
+     "owner": 31500.0,
+     "staff": 9000.0,
+     "roth": false,
+     "net1": 5817.7165,
+     "credit1": 7500.0,
+     "tax_break": 7057.5845,
+     "net6": 481.7965,
+     "credit6": 0.0
+    },
+    "match": {
+     "deferral": 25500,
+     "employer": 8000.0,
+     "owner": 33500.0,
+     "staff": 12000.0,
+     "roth": false,
+     "net1": 4538.5933,
+     "credit1": 7500.0,
+     "tax_break": 7380.5773,
+     "net6": -817.7267,
+     "credit6": 0.0
+    },
+    "flat": {
+     "deferral": 25500,
+     "employer": 24500.0,
+     "owner": 50000.0,
+     "staff": 36750.0,
+     "roth": true,
+     "net1": -7632.857,
+     "credit1": 7500.0,
+     "tax_break": 8585.8803,
+     "net6": -13438.9077,
+     "credit6": 0.0
+    },
+    "weighted": {
+     "deferral": 25500,
+     "employer": 24500,
+     "owner": 50000,
+     "staff": 12250.0,
+     "roth": false,
+     "net1": 6581.7198,
+     "credit1": 7500.0,
+     "tax_break": 9947.5878,
+     "net6": 521.7198,
+     "credit6": 0.0
+    }
+   }
+  },
+  {
+   "inputs": {
+    "year": 2027,
+    "entity": "scorp",
+    "pay": 200000,
+    "age": 45,
+    "staff": 6,
+    "payroll": 300000,
+    "joining": 0.67,
+    "target": 1000000000,
+    "filing": "joint",
+    "profit": 600000,
+    "other": 90000,
+    "state": 0.05
+   },
+   "money": {
+    "later": 0.24,
+    "years": 20,
+    "gains_tax": 0.15
+   },
+   "offset": 0.25,
+   "plan_cost": 2500,
+   "plans": {
+    "sep": {
+     "deferral": 0.0,
+     "employer": 50000.0,
+     "owner": 50000.0,
+     "staff": 75000.0,
+     "roth": false,
+     "net1": -15383.3802,
+     "credit1": 6000.0,
+     "tax_break": 14503.6198,
+     "net6": -18983.3802,
+     "credit6": 0.0
+    },
+    "simple": {
+     "deferral": 19100,
+     "employer": 6000.0,
+     "owner": 25100.0,
+     "staff": 6030.0,
+     "roth": false,
+     "net1": 6989.3672,
+     "credit1": 4020.0,
+     "tax_break": 7280.8172,
+     "net6": 4657.7672,
+     "credit6": 0.0
+    },
+    "safe": {
+     "deferral": 25500,
+     "employer": 6000.0,
+     "owner": 31500.0,
+     "staff": 9000.0,
+     "roth": false,
+     "net1": 8122.2805,
+     "credit1": 7500.0,
+     "tax_break": 9137.2805,
+     "net6": 3772.2805,
+     "credit6": 0.0
+    },
+    "match": {
+     "deferral": 25500,
+     "employer": 8000.0,
+     "owner": 33500.0,
+     "staff": 8040.0,
+     "roth": false,
+     "net1": 7971.6253,
+     "credit1": 5520.0,
+     "tax_break": 9717.4253,
+     "net6": 4770.0253,
+     "credit6": 0.0
+    },
+    "flat": {
+     "deferral": 25500,
+     "employer": 49500.0,
+     "owner": 75000.0,
+     "staff": 74250.0,
+     "roth": false,
+     "net1": -8894.0703,
+     "credit1": 7500.0,
+     "tax_break": 21518.4297,
+     "net6": -13394.0703,
+     "credit6": 0.0
+    },
+    "weighted": {
+     "deferral": 25500,
+     "employer": 49500,
+     "owner": 75000,
+     "staff": 15000.0,
+     "roth": false,
+     "net1": 17768.4297,
+     "credit1": 7500.0,
+     "tax_break": 21518.4297,
+     "net6": 13268.4297,
+     "credit6": 0.0
+    }
+   }
+  },
+  {
+   "inputs": {
+    "year": 2027,
+    "entity": "scorp",
+    "pay": 150000,
+    "age": 52,
+    "staff": 5,
+    "payroll": 210000,
+    "joining": 0.8,
+    "target": 1000000000,
+    "filing": "single",
+    "profit": 80000,
+    "other": 0,
+    "state": 0.093
+   },
+   "money": {
+    "later": 0.24,
+    "years": 20,
+    "gains_tax": 0.15
+   },
+   "offset": 0.25,
+   "plan_cost": 2500,
+   "plans": {
+    "sep": {
+     "deferral": 0.0,
+     "employer": 37500.0,
+     "owner": 37500.0,
+     "staff": 52500.0,
+     "roth": false,
+     "net1": -18501.7901,
+     "credit1": 5000.0,
+     "tax_break": 6076.3349,
+     "net6": -22076.7901,
+     "credit6": 0.0
+    },
+    "simple": {
+     "deferral": 22950,
+     "employer": 4500.0,
+     "owner": 27450.0,
+     "staff": 5040.0,
+     "roth": false,
+     "net1": 5776.7573,
+     "credit1": 4000.0,
+     "tax_break": 5619.4573,
+     "net6": 2916.7573,
+     "credit6": 0.0
+    },
+    "safe": {
+     "deferral": 34000,
+     "employer": 4500.0,
+     "owner": 38500.0,
+     "staff": 6300.0,
+     "roth": false,
+     "net1": 7166.2823,
+     "credit1": 6250.0,
+     "tax_break": 7863.4073,
+     "net6": 2697.5323,
+     "credit6": 0.0
+    },
+    "match": {
+     "deferral": 34000,
+     "employer": 6000.0,
+     "owner": 40000.0,
+     "staff": 6720.0,
+     "roth": false,
+     "net1": 6458.6659,
+     "credit1": 5250.0,
+     "tax_break": 8096.0159,
+     "net6": 2704.9159,
+     "credit6": 0.0
+    },
+    "flat": {
+     "deferral": 34000,
+     "employer": 37500.0,
+     "owner": 71500.0,
+     "staff": 52500.0,
+     "roth": false,
+     "net1": -12575.5786,
+     "credit1": 6250.0,
+     "tax_break": 12980.7964,
+     "net6": -17144.3286,
+     "credit6": 0.0
+    },
+    "weighted": {
+     "deferral": 34000,
+     "employer": 49500,
+     "owner": 83500,
+     "staff": 10500.0,
+     "roth": false,
+     "net1": 11892.2901,
+     "credit1": 6250.0,
+     "tax_break": 14841.6651,
+     "net6": 7423.5401,
+     "credit6": 0.0
+    }
+   }
+  },
+  {
+   "inputs": {
+    "year": 2026,
+    "entity": "sole",
+    "pay": 180000,
+    "age": 61,
+    "staff": 4,
+    "payroll": 170000,
+    "joining": 1.0,
+    "target": 60000,
+    "filing": "joint",
+    "profit": 300000,
+    "other": 0,
+    "state": 0.0
+   },
+   "money": {
+    "later": 0.24,
+    "years": 20,
+    "gains_tax": 0.15
+   },
+   "offset": 0.25,
+   "plan_cost": 2500,
+   "plans": {
+    "sep": {
+     "deferral": 0.0,
+     "employer": 36000.0,
+     "owner": 36000.0,
+     "staff": 42500.0,
+     "roth": false,
+     "net1": -24676.3937,
+     "credit1": 4000.0,
+     "tax_break": 522.6063,
+     "net6": -28292.3937,
+     "credit6": 0.0
+    },
+    "simple": {
+     "deferral": 23350,
+     "employer": 5400.0,
+     "owner": 28750.0,
+     "staff": 5100.0,
+     "roth": true,
+     "net1": 3774.8205,
+     "credit1": 4000.0,
+     "tax_break": 3630.6205,
+     "net6": 478.8205,
+     "credit6": 0.0
+    },
+    "safe": {
+     "deferral": 35750,
+     "employer": 5242.7184,
+     "owner": 40992.7184,
+     "staff": 5100.0,
+     "roth": true,
+     "net1": 4327.4922,
+     "credit1": 5000.0,
+     "tax_break": 5419.2922,
+     "net6": 207.4922,
+     "credit6": 0.0
+    },
+    "match": {
+     "deferral": 35750,
+     "employer": 6923.0769,
+     "owner": 42673.0769,
+     "staff": 6800.0,
+     "roth": true,
+     "net1": 3354.3104,
+     "credit1": 5000.0,
+     "tax_break": 5496.7104,
+     "net6": -765.6896,
+     "credit6": 0.0
+    },
+    "flat": {
+     "deferral": 35750,
+     "employer": 24250.0,
+     "owner": 60000.0,
+     "staff": 26468.6998,
+     "roth": true,
+     "net1": -9586.7753,
+     "credit1": 5000.0,
+     "tax_break": 6099.0032,
+     "net6": -14106.7753,
+     "credit6": 0.0
+    },
+    "weighted": {
+     "deferral": 35750,
+     "employer": 24250,
+     "owner": 60000,
+     "staff": 8500.0,
+     "roth": true,
+     "net1": 2596.0032,
+     "credit1": 5000.0,
+     "tax_break": 6099.0032,
+     "net6": -1923.9968,
+     "credit6": 0.0
+    }
+   }
+  },
+  {
+   "inputs": {
+    "year": 2027,
+    "entity": "sole",
+    "pay": 500000,
+    "age": 40,
+    "staff": 30,
+    "payroll": 1500000,
+    "joining": 1.0,
+    "target": 1000000000,
+    "filing": "joint",
+    "profit": 600000,
+    "other": 90000,
+    "state": 0.05
+   },
+   "money": {
+    "later": 0.24,
+    "years": 20,
+    "gains_tax": 0.15
+   },
+   "offset": 0.25,
+   "plan_cost": 2500,
+   "plans": {
+    "sep": {
+     "deferral": 0.0,
+     "employer": 75000.0,
+     "owner": 75000.0,
+     "staff": 300000.0,
+     "roth": false,
+     "net1": -105648.2369,
+     "credit1": 30000.0,
+     "tax_break": 31926.8297,
+     "net6": -128417.2369,
+     "credit6": 0.0
+    },
+    "simple": {
+     "deferral": 17500,
+     "employer": 15000.0,
+     "owner": 32500.0,
+     "staff": 45000.0,
+     "roth": false,
+     "net1": 13095.9462,
+     "credit1": 30000.0,
+     "tax_break": 14784.1262,
+     "net6": -841.4938,
+     "credit6": 0.0
+    },
+    "safe": {
+     "deferral": 25500,
+     "employer": 11250.0,
+     "owner": 36750.0,
+     "staff": 45000.0,
+     "roth": false,
+     "net1": 14865.9766,
+     "credit1": 32500.0,
+     "tax_break": 16567.7566,
+     "net6": -385.4501,
+     "credit6": 0.0
+    },
+    "match": {
+     "deferral": 25500,
+     "employer": 15000.0,
+     "owner": 40500.0,
+     "staff": 60000.0,
+     "roth": false,
+     "net1": 11201.6281,
+     "credit1": 32500.0,
+     "tax_break": 18128.7481,
+     "net6": -4591.7826,
+     "credit6": 0.0
+    },
+    "flat": {
+     "deferral": 25500,
+     "employer": 49500.0,
+     "owner": 75000.0,
+     "staff": 198000.0,
+     "roth": true,
+     "net1": -46825.8645,
+     "credit1": 32500.0,
+     "tax_break": 25519.3862,
+     "net6": -71460.8645,
+     "credit6": 0.0
+    },
+    "weighted": {
+     "deferral": 25500,
+     "employer": 49500,
+     "owner": 75000,
+     "staff": 66000.0,
+     "roth": false,
+     "net1": 21450.7311,
+     "credit1": 32500.0,
+     "tax_break": 31926.8297,
+     "net6": 1170.2111,
+     "credit6": 0.0
+    }
+   }
+  },
+  {
+   "inputs": {
+    "year": 2027,
+    "entity": "scorp",
+    "pay": 450000,
+    "age": 66,
+    "staff": 60,
+    "payroll": 3000000,
+    "joining": 0.5,
+    "target": 1000000000,
+    "filing": "single",
+    "profit": 80000,
+    "other": 0,
+    "state": 0.093
+   },
+   "money": {
+    "later": 0.24,
+    "years": 20,
+    "gains_tax": 0.15
+   },
+   "offset": 0.25,
+   "plan_cost": 2500,
+   "plans": {
+    "sep": {
+     "deferral": 0.0,
+     "employer": 75000.0,
+     "owner": 75000.0,
+     "staff": 600000.0,
+     "roth": false,
+     "net1": -224049.0703,
+     "credit1": 48000.0,
+     "tax_break": 23480.4297,
+     "net6": -263473.0703,
+     "credit6": 0.0
+    },
+    "simple": {
+     "deferral": 21500,
+     "employer": 13500.0,
+     "owner": 35000.0,
+     "staff": 45000.0,
+     "roth": false,
+     "net1": 5526.7839,
+     "credit1": 24000.0,
+     "tax_break": 10957.5339,
+     "net6": -7841.2161,
+     "credit6": 0.0
+    },
+    "safe": {
+     "deferral": 34000,
+     "employer": 11250.0,
+     "owner": 45250.0,
+     "staff": 90000.0,
+     "roth": false,
+     "net1": 2608.7759,
+     "credit1": 49250.0,
+     "tax_break": 14166.5259,
+     "net6": -24823.4741,
+     "credit6": 0.0
+    },
+    "match": {
+     "deferral": 34000,
+     "employer": 15000.0,
+     "owner": 49000.0,
+     "staff": 60000.0,
+     "roth": false,
+     "net1": 2947.2974,
+     "credit1": 25250.0,
+     "tax_break": 15340.5474,
+     "net6": -11116.9526,
+     "credit6": 0.0
+    },
+    "flat": {
+     "deferral": 34000,
+     "employer": 49500.0,
+     "owner": 83500.0,
+     "staff": 396000.0,
+     "roth": false,
+     "net1": -118088.7049,
+     "credit1": 49250.0,
+     "tax_break": 26141.5451,
+     "net6": -150938.4549,
+     "credit6": 0.0
+    },
+    "weighted": {
+     "deferral": 34000,
+     "employer": 49500,
+     "owner": 83500,
+     "staff": 132000.0,
+     "roth": false,
+     "net1": -2961.7049,
+     "credit1": 49250.0,
+     "tax_break": 26141.5451,
+     "net6": -30393.9549,
+     "credit6": 0.0
+    }
+   }
+  },
+  {
+   "inputs": {
+    "year": 2027,
+    "entity": "scorp",
+    "pay": 120000,
+    "age": 38,
+    "staff": 0,
+    "payroll": 0,
+    "joining": 1.0,
+    "target": 1000000000,
+    "filing": "joint",
+    "profit": 300000,
+    "other": 0,
+    "state": 0.0
+   },
+   "money": {
+    "later": 0.24,
+    "years": 20,
+    "gains_tax": 0.15
+   },
+   "offset": 0.25,
+   "plan_cost": 2500,
+   "plans": {
+    "sep": {
+     "deferral": 0.0,
+     "employer": 30000.0,
+     "owner": 30000.0,
+     "staff": 0.0,
+     "roth": false,
+     "net1": 1862.1719,
+     "credit1": 0.0,
+     "tax_break": 1862.1719,
+     "net6": 1862.1719,
+     "credit6": 0.0
+    },
+    "solo": {
+     "deferral": 25500,
+     "employer": 30000.0,
+     "owner": 55500.0,
+     "staff": 0.0,
+     "roth": true,
+     "net1": 3535.3905,
+     "credit1": 0.0,
+     "tax_break": 5555.3905,
+     "net6": 3535.3905,
+     "credit6": 0.0
+    }
+   }
+  },
+  {
+   "inputs": {
+    "year": 2026,
+    "entity": "sole",
+    "pay": 150000,
+    "age": 55,
+    "staff": 0,
+    "payroll": 0,
+    "joining": 1.0,
+    "target": 1000000000,
+    "filing": "joint",
+    "profit": 600000,
+    "other": 90000,
+    "state": 0.05
+   },
+   "money": {
+    "later": 0.24,
+    "years": 20,
+    "gains_tax": 0.15
+   },
+   "offset": 0.25,
+   "plan_cost": 2500,
+   "plans": {
+    "sep": {
+     "deferral": 0.0,
+     "employer": 30000.0,
+     "owner": 30000.0,
+     "staff": 0.0,
+     "roth": false,
+     "net1": 2882.1719,
+     "credit1": 0.0,
+     "tax_break": 2882.1719,
+     "net6": 2882.1719,
+     "credit6": 0.0
+    },
+    "solo": {
+     "deferral": 32500,
+     "employer": 30000.0,
+     "owner": 62500.0,
+     "staff": 0.0,
+     "roth": true,
+     "net1": 5654.2152,
+     "credit1": 0.0,
+     "tax_break": 7589.2152,
+     "net6": 5654.2152,
+     "credit6": 0.0
+    }
+   }
+  },
+  {
+   "inputs": {
+    "year": 2027,
+    "entity": "scorp",
+    "pay": 20000,
+    "age": 30,
+    "staff": 0,
+    "payroll": 0,
+    "joining": 1.0,
+    "target": 1000000000,
+    "filing": "single",
+    "profit": 80000,
+    "other": 0,
+    "state": 0.093
+   },
+   "money": {
+    "later": 0.24,
+    "years": 20,
+    "gains_tax": 0.15
+   },
+   "offset": 0.25,
+   "plan_cost": 2500,
+   "plans": {
+    "sep": {
+     "deferral": 0.0,
+     "employer": 5000.0,
+     "owner": 5000.0,
+     "staff": 0.0,
+     "roth": false,
+     "net1": 695.362,
+     "credit1": 0.0,
+     "tax_break": 695.362,
+     "net6": 695.362,
+     "credit6": 0.0
+    },
+    "solo": {
+     "deferral": 20000,
+     "employer": 0.0,
+     "owner": 20000.0,
+     "staff": 0.0,
+     "roth": true,
+     "net1": 1069.142,
+     "credit1": 0.0,
+     "tax_break": 2896.642,
+     "net6": 1069.142,
+     "credit6": 0.0
+    }
+   }
+  },
+  {
+   "inputs": {
+    "year": 2027,
+    "entity": "scorp",
+    "pay": 200000,
+    "age": 45,
+    "staff": 6,
+    "payroll": 300000,
+    "joining": 1.0,
+    "target": 20000,
+    "filing": "joint",
+    "profit": 300000,
+    "other": 0,
+    "state": 0.0
+   },
+   "money": {
+    "later": 0.24,
+    "years": 20,
+    "gains_tax": 0.15
+   },
+   "offset": 0.25,
+   "plan_cost": 2500,
+   "plans": {
+    "sep": {
+     "deferral": 0.0,
+     "employer": 20000.0,
+     "owner": 20000.0,
+     "staff": 30000.0,
+     "roth": false,
+     "net1": -7608.1361,
+     "credit1": 6000.0,
+     "tax_break": 4173.1279,
+     "net6": -11935.4321,
+     "credit6": 0.0
+    },
+    "simple": {
+     "deferral": 14000.0,
+     "employer": 6000.0,
+     "owner": 20000.0,
+     "staff": 9000.0,
+     "roth": false,
+     "net1": 4181.4599,
+     "credit1": 6000.0,
+     "tax_break": 4709.8319,
+     "net6": -58.4761,
+     "credit6": 0.0
+    },
+    "safe": {
+     "deferral": 14000.0,
+     "employer": 6000.0,
+     "owner": 20000.0,
+     "staff": 9000.0,
+     "roth": false,
+     "net1": 3476.4039,
+     "credit1": 7500.0,
+     "tax_break": 4709.8319,
+     "net6": -1831.9161,
+     "credit6": 0.0
+    },
+    "match": {
+     "deferral": 12000.0,
+     "employer": 8000.0,
+     "owner": 20000.0,
+     "staff": 12000.0,
+     "roth": false,
+     "net1": 1808.4559,
+     "credit1": 7500.0,
+     "tax_break": 4633.1599,
+     "net6": -3515.4641,
+     "credit6": 0.0
+    },
+    "flat": {
+     "deferral": 14000.0,
+     "employer": 6000.0,
+     "owner": 20000.0,
+     "staff": 9000.0,
+     "roth": false,
+     "net1": 3476.4039,
+     "credit1": 7500.0,
+     "tax_break": 4709.8319,
+     "net6": -1831.9161,
+     "credit6": 0.0
+    },
+    "weighted": {
+     "deferral": 14000.0,
+     "employer": 6000.0,
+     "owner": 20000.0,
+     "staff": 9000.0,
+     "roth": false,
+     "net1": 3476.4039,
+     "credit1": 7500.0,
+     "tax_break": 4709.8319,
+     "net6": -1831.9161,
+     "credit6": 0.0
+    }
+   }
+  },
+  {
+   "inputs": {
+    "year": 2027,
+    "entity": "sole",
+    "pay": 40000,
+    "age": 45,
+    "staff": 3,
+    "payroll": 90000,
+    "joining": 1.0,
+    "target": 1000000000,
+    "filing": "joint",
+    "profit": 600000,
+    "other": 90000,
+    "state": 0.05
+   },
+   "money": {
+    "later": 0.24,
+    "years": 20,
+    "gains_tax": 0.15
+   },
+   "offset": 0.25,
+   "plan_cost": 2500,
+   "plans": {
+    "sep": {
+     "deferral": 0.0,
+     "employer": 8000.0,
+     "owner": 8000.0,
+     "staff": 22500.0,
+     "roth": false,
+     "net1": -11720.6708,
+     "credit1": 3000.0,
+     "tax_break": 128.5792,
+     "net6": -14282.6708,
+     "credit6": 0.0
+    },
+    "simple": {
+     "deferral": 19100,
+     "employer": 1200.0,
+     "owner": 20300.0,
+     "staff": 2700.0,
+     "roth": true,
+     "net1": 3362.03,
+     "credit1": 2700.0,
+     "tax_break": 2785.58,
+     "net6": 1056.23,
+     "credit6": 0.0
+    },
+    "safe": {
+     "deferral": 25500,
+     "employer": 1165.0485,
+     "owner": 26665.0485,
+     "staff": 2700.0,
+     "roth": true,
+     "net1": 2793.8937,
+     "credit1": 3450.0,
+     "tax_break": 3711.9437,
+     "net6": -152.4063,
+     "credit6": 0.0
+    },
+    "match": {
+     "deferral": 25500,
+     "employer": 1538.4615,
+     "owner": 27038.4615,
+     "staff": 3600.0,
+     "roth": true,
+     "net1": 2479.6453,
+     "credit1": 3750.0,
+     "tax_break": 3717.9453,
+     "net6": -722.8547,
+     "credit6": 0.0
+    },
+    "flat": {
+     "deferral": 25500,
+     "employer": 7250.0,
+     "owner": 32750.0,
+     "staff": 19923.6641,
+     "roth": true,
+     "net1": -7883.8634,
+     "credit1": 3750.0,
+     "tax_break": 3809.7434,
+     "net6": -11086.3634,
+     "credit6": 0.0
+    },
+    "weighted": {
+     "deferral": 25500,
+     "employer": 7250.0,
+     "owner": 32750.0,
+     "staff": 4500.0,
+     "roth": true,
+     "net1": 1994.9934,
+     "credit1": 3750.0,
+     "tax_break": 3809.7434,
+     "net6": -1207.5066,
+     "credit6": 0.0
+    }
+   }
+  },
+  {
+   "inputs": {
+    "year": 2027,
+    "entity": "sole",
+    "pay": 30000,
+    "age": 55,
+    "staff": 0,
+    "payroll": 0,
+    "joining": 1.0,
+    "target": 1000000000,
+    "filing": "single",
+    "profit": 80000,
+    "other": 0,
+    "state": 0.093
+   },
+   "money": {
+    "later": 0.24,
+    "years": 20,
+    "gains_tax": 0.15
+   },
+   "offset": 0.25,
+   "plan_cost": 2500,
+   "plans": {
+    "sep": {
+     "deferral": 0.0,
+     "employer": 6000.0,
+     "owner": 6000.0,
+     "staff": 0.0,
+     "roth": false,
+     "net1": 258.4344,
+     "credit1": 0.0,
+     "tax_break": 258.4344,
+     "net6": 258.4344,
+     "credit6": 0.0
+    },
+    "solo": {
+     "deferral": 27750.0,
+     "employer": 2250.0,
+     "owner": 30000.0,
+     "staff": 0.0,
+     "roth": true,
+     "net1": 2048.5037,
+     "credit1": 0.0,
+     "tax_break": 4116.0037,
+     "net6": 2048.5037,
+     "credit6": 0.0
+    }
+   }
+  }
+ ]
+}
