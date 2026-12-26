@@ -1,0 +1,149 @@
+{
+ "source": "Jordà-Schularick-Taylor Macrohistory Database, Release 6",
+ "rows": [
+  {
+   "country": "Portugal",
+   "since1950": 86.3,
+   "since1950Start": 1975,
+   "all": 86.3,
+   "allStart": 1975,
+   "firstYear": 1871,
+   "lastYear": 2020
+  },
+  {
+   "country": "UK",
+   "since1950": 35.2,
+   "since1950Start": 1973,
+   "all": 35.2,
+   "allStart": 1973,
+   "firstYear": 1871,
+   "lastYear": 2020
+  },
+  {
+   "country": "Spain",
+   "since1950": 32.6,
+   "since1950Start": 1976,
+   "all": 32.6,
+   "allStart": 1976,
+   "firstYear": 1900,
+   "lastYear": 2020
+  },
+  {
+   "country": "Finland",
+   "since1950": 27.0,
+   "since1950Start": 2000,
+   "all": 50.1,
+   "allStart": 1917,
+   "firstYear": 1896,
+   "lastYear": 2020
+  },
+  {
+   "country": "Belgium",
+   "since1950": 26.4,
+   "since1950Start": 2007,
+   "all": 37.8,
+   "allStart": 1915,
+   "firstYear": 1871,
+   "lastYear": 2020
+  },
+  {
+   "country": "Italy",
+   "since1950": 26.4,
+   "since1950Start": 1974,
+   "all": 61.9,
+   "allStart": 1944,
+   "firstYear": 1871,
+   "lastYear": 2020
+  },
+  {
+   "country": "Australia",
+   "since1950": 25.3,
+   "since1950Start": 1973,
+   "all": 25.3,
+   "allStart": 1973,
+   "firstYear": 1871,
+   "lastYear": 2020
+  },
+  {
+   "country": "Norway",
+   "since1950": 24.4,
+   "since1950Start": 1974,
+   "all": 25.8,
+   "allStart": 1918,
+   "firstYear": 1881,
+   "lastYear": 2020
+  },
+  {
+   "country": "Switzerland",
+   "since1950": 24.4,
+   "since1950Start": 1973,
+   "all": 24.4,
+   "allStart": 1973,
+   "firstYear": 1900,
+   "lastYear": 2020
+  },
+  {
+   "country": "Germany",
+   "since1950": 24.0,
+   "since1950Start": 2000,
+   "all": 137.1,
+   "allStart": 1924,
+   "firstYear": 1871,
+   "lastYear": 2020
+  },
+  {
+   "country": "Netherlands",
+   "since1950": 23.6,
+   "since1950Start": 2000,
+   "all": 23.6,
+   "allStart": 2000,
+   "firstYear": 1900,
+   "lastYear": 2020
+  },
+  {
+   "country": "Sweden",
+   "since1950": 22.3,
+   "since1950Start": 2000,
+   "all": 32.4,
+   "allStart": 1918,
+   "firstYear": 1871,
+   "lastYear": 2020
+  },
+  {
+   "country": "Denmark",
+   "since1950": 21.6,
+   "since1950Start": 2008,
+   "all": 21.6,
+   "allStart": 2008,
+   "firstYear": 1873,
+   "lastYear": 2020
+  },
+  {
+   "country": "Japan",
+   "since1950": 21.6,
+   "since1950Start": 2008,
+   "all": 47.3,
+   "allStart": 1943,
+   "firstYear": 1886,
+   "lastYear": 2020
+  },
+  {
+   "country": "USA",
+   "since1950": 21.1,
+   "since1950Start": 1973,
+   "all": 23.6,
+   "allStart": 1930,
+   "firstYear": 1872,
+   "lastYear": 2020
+  },
+  {
+   "country": "France",
+   "since1950": 20.6,
+   "since1950Start": 2000,
+   "all": 44.8,
+   "allStart": 1947,
+   "firstYear": 1871,
+   "lastYear": 2020
+  }
+ ]
+}

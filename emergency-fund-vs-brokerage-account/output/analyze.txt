@@ -1,0 +1,156 @@
+US monthly returns 192607 to 202610, after inflation
+   average real return a year: {'stock1926': 0.0715, 'bill1926': 0.003, 'stock1946': 0.0731, 'bill1946': 0.0016}
+
+1. Months of spending needed in stocks today, worst start (job loss 0-24 months later)
+  US since 1926                  6m: 18.8 (193004+23, p99 14.3, med 6.1)  12m: 39.2 (192909+24, p99 28.3, med 11.8)  18m: 56.8 (192909+24, p99 43.0, med 17.4)  24m: 71.8 (192909+21, p99 55.5, med 22.7)  36m: 94.8 (192909+24, p99 75.1, med 32.8)
+  US since 1946                  6m: 12.1 (197301+20, p99 10.8, med 6.0)  12m: 22.1 (197301+17, p99 20.6, med 11.7)  18m: 31.8 (197301+18, p99 29.8, med 17.2)  24m: 40.8 (197301+15, p99 38.4, med 22.5)  36m: 57.7 (197301+16, p99 54.4, med 32.5)
+  Developed markets since 1990   6m: 11.7 (200711+13, p99 11.1, med 6.1)  12m: 21.4 (200711+11, p99 20.4, med 11.9)  18m: 30.3 (200004+24, p99 29.1, med 17.3)  24m: 39.3 (200004+18, p99 37.7, med 22.7)  36m: 55.7 (200004+11, p99 53.4, med 33.2)
+  Developed ex US since 1990     6m: 12.4 (200711+12, p99 11.6, med 6.3)  12m: 22.5 (200711+11, p99 21.0, med 12.3)  18m: 31.7 (200001+24, p99 30.0, med 18.1)  24m: 41.5 (200001+21, p99 39.1, med 23.8)  36m: 58.4 (200001+14, p99 55.2, med 34.8)
+  Europe since 1990              6m: 13.1 (200711+13, p99 12.4, med 6.3)  12m: 23.7 (200711+11, p99 22.4, med 12.2)  18m: 33.0 (200711+11, p99 31.1, med 17.9)  24m: 42.9 (200711+11, p99 40.5, med 23.6)  36m: 59.9 (200711+12, p99 56.5, med 34.1)
+  Japan since 1990               6m: 13.1 (200001+23, p99 12.2, med 6.5)  12m: 26.8 (200004+24, p99 25.2, med 12.7)  18m: 41.7 (200001+24, p99 38.9, med 19.0)  24m: 54.3 (200001+21, p99 50.7, med 24.9)  36m: 75.4 (200001+15, p99 70.5, med 37.0)
+
+   Stock/T-bill mixes, 12 and 24 months out
+  100% stocks  since 1926 [39.2, 71.8]  since 1946 [22.1, 40.8]
+  80% stocks  since 1926 [28.3, 52.1]  since 1946 [19.6, 36.7]
+  60% stocks  since 1926 [20.9, 38.8]  since 1946 [17.5, 33.5]
+
+   One industry, 12 months out
+  NoDur  since 1926   24.0  since 1946  24.0 (197206)
+  Durbl  since 1926   47.5  since 1946  32.5 (200707)
+  Manuf  since 1926   59.2  since 1946  23.0 (200711)
+  Enrgy  since 1926   33.8  since 1946  25.0 (201810)
+  Chems  since 1926   41.4  since 1946  18.6 (197301)
+  BusEq  since 1926   65.9  since 1946  48.3 (200009)
+  Telcm  since 1926   36.7  since 1946  36.7 (200004)
+  Utils  since 1926   33.6  since 1946  21.6 (197212)
+  Shops  since 1926   38.6  since 1946  27.9 (197206)
+  Hlth   since 1926   22.8  since 1946  22.8 (194606)
+  Money  since 1926   72.1  since 1946  31.9 (200706)
+  Other  since 1926   53.4  since 1946  25.4 (197206)
+
+   Worst need if the job loss can come up to 0, 12, 24 or 60 months later
+  since 192607, 12 out: {0: 20.1, 12: 27.8, 24: 39.2, 60: 41.4}
+  since 192607, 24 out: {0: 43.0, 12: 60.6, 24: 71.8, 60: 71.8}
+  since 194601, 12 out: {0: 16.5, 12: 20.2, 24: 22.1, 60: 22.1}
+  since 194601, 24 out: {0: 34.3, 12: 40.4, 24: 40.8, 60: 41.2}
+
+3. Same total wealth: starts that ran out, by months of it in T-bills
+  18 total, 12 out  today [1193] 0: 3  3: 3  6: 0  12: 0  | within 24 months [1169] 0: 87 (48 since 1946)  3: 59 (27 since 1946)  6: 25 (3 since 1946)  12: 0 (0 since 1946)
+  18 total, 24 out  today [1181] 0: 1138  3: 1143  6: 1156  12: 1178  | within 24 months [1157] 0: 1120 (905 since 1946)  3: 1126 (907 since 1946)  6: 1142 (917 since 1946)  12: 1154 (923 since 1946)
+  24 total, 12 out  today [1193] 0: 0  3: 0  6: 0  12: 0  | within 24 months [1169] 0: 21 (0 since 1946)  3: 12 (0 since 1946)  6: 1 (0 since 1946)  12: 0 (0 since 1946)
+  24 total, 24 out  today [1181] 0: 331  3: 329  6: 320  12: 311  | within 24 months [1157] 0: 425 (297 since 1946)  3: 429 (298 since 1946)  6: 426 (296 since 1946)  12: 425 (290 since 1946)
+  30 total, 12 out  today [1193] 0: 0  3: 0  6: 0  12: 0  | within 24 months [1169] 0: 9 (0 since 1946)  3: 3 (0 since 1946)  6: 0 (0 since 1946)  12: 0 (0 since 1946)
+  30 total, 24 out  today [1181] 0: 71  3: 71  6: 66  12: 47  | within 24 months [1157] 0: 162 (98 since 1946)  3: 151 (91 since 1946)  6: 143 (86 since 1946)  12: 109 (66 since 1946)
+  36 total, 12 out  today [1193] 0: 0  3: 0  6: 0  12: 0  | within 24 months [1169] 0: 2 (0 since 1946)  3: 0 (0 since 1946)  6: 0 (0 since 1946)  12: 0 (0 since 1946)
+  36 total, 24 out  today [1181] 0: 16  3: 15  6: 12  12: 4  | within 24 months [1157] 0: 62 (25 since 1946)  3: 55 (18 since 1946)  6: 43 (9 since 1946)  12: 23 (0 since 1946)
+  60 total, 12 out  today [1193] 0: 0  3: 0  6: 0  12: 0  | within 24 months [1169] 0: 0 (0 since 1946)  3: 0 (0 since 1946)  6: 0 (0 since 1946)  12: 0 (0 since 1946)
+  60 total, 24 out  today [1181] 0: 0  3: 0  6: 0  12: 0  | within 24 months [1157] 0: 5 (0 since 1946)  3: 4 (0 since 1946)  6: 1 (0 since 1946)  12: 0 (0 since 1946)
+
+4. Share of stock sold, stock in years of spending, cash on top (7.5% tax cost)
+   1y 12m cash 0: 1926 ran out 887/1169 med 97% p95 100% max 100% | 1946 ran out 712/935 med 97% p95 100% max 100%
+   1y 12m cash 1: 1926 ran out 522/1169 med 89% p95 100% max 100% | 1946 ran out 382/935 med 88% p95 100% max 100%
+   1y 12m cash 3: 1926 ran out 220/1169 med 72% p95 100% max 100% | 1946 ran out 135/935 med 72% p95 100% max 100%
+   1y 12m cash 6: 1926 ran out 45/1169 med 47% p95 77% max 100% | 1946 ran out 16/935 med 47% p95 72% max 100%
+   1y 24m cash 0: 1926 ran out 1157/1157 med 100% p95 100% max 100% | 1946 ran out 923/923 med 100% p95 100% max 100%
+   1y 24m cash 1: 1926 ran out 1157/1157 med 100% p95 100% max 100% | 1946 ran out 923/923 med 100% p95 100% max 100%
+   1y 24m cash 3: 1926 ran out 1155/1157 med 100% p95 100% max 100% | 1946 ran out 923/923 med 100% p95 100% max 100%
+   1y 24m cash 6: 1926 ran out 1150/1157 med 100% p95 100% max 100% | 1946 ran out 923/923 med 100% p95 100% max 100%
+   2y 12m cash 0: 1926 ran out 27/1169 med 49% p95 74% max 100% | 1946 ran out 0/935 med 48% p95 70% max 100%
+   2y 12m cash 1: 1926 ran out 21/1169 med 44% p95 68% max 100% | 1946 ran out 0/935 med 44% p95 65% max 93%
+   2y 12m cash 3: 1926 ran out 10/1169 med 36% p95 57% max 100% | 1946 ran out 0/935 med 36% p95 53% max 79%
+   2y 12m cash 6: 1926 ran out 0/1169 med 24% p95 39% max 85% | 1946 ran out 0/935 med 24% p95 36% max 56%
+   2y 24m cash 0: 1926 ran out 646/1157 med 94% p95 100% max 100% | 1946 ran out 500/923 med 93% p95 100% max 100%
+   2y 24m cash 1: 1926 ran out 517/1157 med 89% p95 100% max 100% | 1946 ran out 380/923 med 89% p95 100% max 100%
+   2y 24m cash 3: 1926 ran out 336/1157 med 81% p95 100% max 100% | 1946 ran out 217/923 med 80% p95 100% max 100%
+   2y 24m cash 6: 1926 ran out 197/1157 med 68% p95 100% max 100% | 1946 ran out 121/923 med 68% p95 100% max 100%
+   3y 12m cash 0: 1926 ran out 4/1169 med 32% p95 49% max 100% | 1946 ran out 0/935 med 32% p95 47% max 66%
+   3y 12m cash 1: 1926 ran out 2/1169 med 30% p95 46% max 100% | 1946 ran out 0/935 med 29% p95 43% max 62%
+   3y 12m cash 3: 1926 ran out 0/1169 med 24% p95 38% max 91% | 1946 ran out 0/935 med 24% p95 36% max 52%
+   3y 12m cash 6: 1926 ran out 0/1169 med 16% p95 26% max 57% | 1946 ran out 0/935 med 16% p95 24% max 37%
+   3y 24m cash 0: 1926 ran out 102/1157 med 62% p95 100% max 100% | 1946 ran out 57/923 med 62% p95 95% max 100%
+   3y 24m cash 1: 1926 ran out 80/1157 med 60% p95 97% max 100% | 1946 ran out 41/923 med 59% p95 92% max 100%
+   3y 24m cash 3: 1926 ran out 51/1157 med 54% p95 89% max 100% | 1946 ran out 16/923 med 54% p95 85% max 100%
+   3y 24m cash 6: 1926 ran out 28/1157 med 46% p95 77% max 100% | 1946 ran out 0/923 med 45% p95 73% max 96%
+   5y 12m cash 0: 1926 ran out 0/1169 med 19% p95 30% max 71% | 1946 ran out 0/935 med 19% p95 28% max 40%
+   5y 12m cash 1: 1926 ran out 0/1169 med 18% p95 27% max 66% | 1946 ran out 0/935 med 18% p95 26% max 37%
+   5y 12m cash 3: 1926 ran out 0/1169 med 14% p95 23% max 55% | 1946 ran out 0/935 med 14% p95 21% max 31%
+   5y 12m cash 6: 1926 ran out 0/1169 med 9% p95 15% max 34% | 1946 ran out 0/935 med 9% p95 14% max 22%
+   5y 24m cash 0: 1926 ran out 12/1157 med 37% p95 60% max 100% | 1946 ran out 0/923 med 37% p95 57% max 73%
+   5y 24m cash 1: 1926 ran out 9/1157 med 36% p95 58% max 100% | 1946 ran out 0/923 med 36% p95 55% max 71%
+   5y 24m cash 3: 1926 ran out 5/1157 med 32% p95 54% max 100% | 1946 ran out 0/923 med 32% p95 51% max 66%
+   5y 24m cash 6: 1926 ran out 1/1157 med 27% p95 46% max 100% | 1946 ran out 0/923 med 27% p95 44% max 58%
+   7y 12m cash 0: 1926 ran out 0/1169 med 14% p95 21% max 50% | 1946 ran out 0/935 med 14% p95 20% max 28%
+   7y 12m cash 1: 1926 ran out 0/1169 med 13% p95 20% max 47% | 1946 ran out 0/935 med 13% p95 18% max 27%
+   7y 12m cash 3: 1926 ran out 0/1169 med 10% p95 16% max 39% | 1946 ran out 0/935 med 10% p95 15% max 22%
+   7y 12m cash 6: 1926 ran out 0/1169 med 7% p95 11% max 24% | 1946 ran out 0/935 med 7% p95 10% max 16%
+   7y 24m cash 0: 1926 ran out 0/1157 med 27% p95 43% max 92% | 1946 ran out 0/923 med 27% p95 41% max 52%
+   7y 24m cash 1: 1926 ran out 0/1157 med 26% p95 42% max 89% | 1946 ran out 0/923 med 25% p95 39% max 51%
+   7y 24m cash 3: 1926 ran out 0/1157 med 23% p95 38% max 83% | 1946 ran out 0/923 med 23% p95 36% max 47%
+   7y 24m cash 6: 1926 ran out 0/1157 med 20% p95 33% max 72% | 1946 ran out 0/923 med 19% p95 31% max 41%
+  10y 12m cash 0: 1926 ran out 0/1169 med 10% p95 15% max 35% | 1946 ran out 0/935 med 10% p95 14% max 20%
+  10y 12m cash 1: 1926 ran out 0/1169 med 9% p95 14% max 33% | 1946 ran out 0/935 med 9% p95 13% max 19%
+  10y 12m cash 3: 1926 ran out 0/1169 med 7% p95 11% max 27% | 1946 ran out 0/935 med 7% p95 11% max 16%
+  10y 12m cash 6: 1926 ran out 0/1169 med 5% p95 8% max 17% | 1946 ran out 0/935 med 5% p95 7% max 11%
+  10y 24m cash 0: 1926 ran out 0/1157 med 19% p95 30% max 65% | 1946 ran out 0/923 med 19% p95 29% max 37%
+  10y 24m cash 1: 1926 ran out 0/1157 med 18% p95 29% max 63% | 1946 ran out 0/923 med 18% p95 28% max 36%
+  10y 24m cash 3: 1926 ran out 0/1157 med 16% p95 27% max 58% | 1946 ran out 0/923 med 16% p95 25% max 33%
+  10y 24m cash 6: 1926 ran out 0/1157 med 14% p95 23% max 50% | 1946 ran out 0/923 med 14% p95 22% max 29%
+  15y 12m cash 0: 1926 ran out 0/1169 med 6% p95 10% max 24% | 1946 ran out 0/935 med 6% p95 9% max 13%
+  15y 12m cash 1: 1926 ran out 0/1169 med 6% p95 9% max 22% | 1946 ran out 0/935 med 6% p95 9% max 12%
+  15y 12m cash 3: 1926 ran out 0/1169 med 5% p95 8% max 18% | 1946 ran out 0/935 med 5% p95 7% max 10%
+  15y 12m cash 6: 1926 ran out 0/1169 med 3% p95 5% max 11% | 1946 ran out 0/935 med 3% p95 5% max 7%
+  15y 24m cash 0: 1926 ran out 0/1157 med 12% p95 20% max 43% | 1946 ran out 0/923 med 12% p95 19% max 24%
+  15y 24m cash 1: 1926 ran out 0/1157 med 12% p95 19% max 42% | 1946 ran out 0/923 med 12% p95 18% max 24%
+  15y 24m cash 3: 1926 ran out 0/1157 med 11% p95 18% max 39% | 1946 ran out 0/923 med 11% p95 17% max 22%
+  15y 24m cash 6: 1926 ran out 0/1157 med 9% p95 15% max 34% | 1946 ran out 0/923 med 9% p95 15% max 19%
+  25y 12m cash 0: 1926 ran out 0/1169 med 4% p95 6% max 14% | 1946 ran out 0/935 med 4% p95 6% max 8%
+  25y 12m cash 1: 1926 ran out 0/1169 med 4% p95 5% max 13% | 1946 ran out 0/935 med 4% p95 5% max 7%
+  25y 12m cash 3: 1926 ran out 0/1169 med 3% p95 5% max 11% | 1946 ran out 0/935 med 3% p95 4% max 6%
+  25y 12m cash 6: 1926 ran out 0/1169 med 2% p95 3% max 7% | 1946 ran out 0/935 med 2% p95 3% max 4%
+  25y 24m cash 0: 1926 ran out 0/1157 med 7% p95 12% max 26% | 1946 ran out 0/923 med 7% p95 11% max 15%
+  25y 24m cash 1: 1926 ran out 0/1157 med 7% p95 12% max 25% | 1946 ran out 0/923 med 7% p95 11% max 14%
+  25y 24m cash 3: 1926 ran out 0/1157 med 6% p95 11% max 23% | 1946 ran out 0/923 med 6% p95 10% max 13%
+  25y 24m cash 6: 1926 ran out 0/1157 med 5% p95 9% max 20% | 1946 ran out 0/923 med 5% p95 9% max 12%
+
+5. Six months in T-bills vs. all stocks, ending wealth difference / starting wealth
+  2y wealth, 0y before + 1y out + 5y after: median -12.5% (5th -33.8%, 95th 6.8%), cash ahead 18%; poor-case wealth 35% vs 33%
+  2y wealth, 5y before + 1y out + 5y after: median -27.7% (5th -77.8%, 95th 9.0%), cash ahead 16%; poor-case wealth 32% vs 32%
+  5y wealth, 0y before + 1y out + 5y after: median -5.0% (5th -13.7%, 95th 2.7%), cash ahead 18%; poor-case wealth 59% vs 60%
+  5y wealth, 5y before + 1y out + 5y after: median -11.1% (5th -31.1%, 95th 3.6%), cash ahead 16%; poor-case wealth 65% vs 67%
+  10y wealth, 0y before + 1y out + 5y after: median -2.5% (5th -6.8%, 95th 1.4%), cash ahead 18%; poor-case wealth 66% vs 67%
+  10y wealth, 5y before + 1y out + 5y after: median -5.5% (5th -15.6%, 95th 1.8%), cash ahead 16%; poor-case wealth 75% vs 76%
+  25y wealth, 0y before + 1y out + 5y after: median -1.0% (5th -2.7%, 95th 0.5%), cash ahead 18%; poor-case wealth 70% vs 71%
+  25y wealth, 5y before + 1y out + 5y after: median -2.2% (5th -6.2%, 95th 0.7%), cash ahead 16%; poor-case wealth 80% vs 80%
+
+6. New unemployment when stocks were below their high
+  new_exCovid     194801-202610  -10%: 23.8% of months, 24.6% of inflow, +4%  -20%: 10.3% of months, 11.0% of inflow, +8%  -30%: 3.7% of months, 4.1% of inflow, +12%
+  new_all         194801-202610  -10%: 23.8% of months, 24.5% of inflow, +4%  -20%: 10.4% of months, 11.1% of inflow, +8%  -30%: 3.7% of months, 4.1% of inflow, +12%
+  losers_exCovid  196701-202610  -10%: 26.7% of months, 28.9% of inflow, +12%  -20%: 13.0% of months, 16.1% of inflow, +28%  -30%: 4.9% of months, 6.3% of inflow, +30%
+  losers_all      196701-202610  -10%: 26.6% of months, 28.7% of inflow, +11%  -20%: 13.1% of months, 16.1% of inflow, +27%  -30%: 4.9% of months, 6.2% of inflow, +29%
+
+   16 countries, annual data: worst need for 12 months out
+  Portugal     since 1950   86.3 (1975)  all years 86.3 (1975)
+  UK           since 1950   35.2 (1973)  all years 35.2 (1973)
+  Spain        since 1950   32.6 (1976)  all years 32.6 (1976)
+  Finland      since 1950   27.0 (2000)  all years 50.1 (1917)
+  Belgium      since 1950   26.4 (2007)  all years 37.8 (1915)
+  Italy        since 1950   26.4 (1974)  all years 61.9 (1944)
+  Australia    since 1950   25.3 (1973)  all years 25.3 (1973)
+  Norway       since 1950   24.4 (1974)  all years 25.8 (1918)
+  Switzerland  since 1950   24.4 (1973)  all years 24.4 (1973)
+  Germany      since 1950   24.0 (2000)  all years 137.1 (1924)
+  Netherlands  since 1950   23.6 (2000)  all years 23.6 (2000)
+  Sweden       since 1950   22.3 (2000)  all years 32.4 (1918)
+  Denmark      since 1950   21.6 (2008)  all years 21.6 (2008)
+  Japan        since 1950   21.6 (2008)  all years 47.3 (1943)
+  USA          since 1950   21.1 (1973)  all years 23.6 (1930)
+  France       since 1950   20.6 (2000)  all years 44.8 (1947)
+
+7. Calculator cases
+  5000-0 cash 15000 stock 300000 12m tax 0.075: {'starts': 1169, 'ranOut': 0, 'firstBad': None, 'lastBad': None, 'soldMedian': 0.1436, 'soldP95': 0.2272, 'soldWorst': 0.5467}
+  5000-0 cash 0 stock 120000 12m tax 0.075: {'starts': 1169, 'ranOut': 27, 'firstBad': 192903, 'lastBad': 193107, 'soldMedian': 0.4856, 'soldP95': 0.7422, 'soldWorst': 1.0}
+  8000-3000 cash 24000 stock 600000 24m tax 0.075: {'starts': 1157, 'ranOut': 0, 'firstBad': None, 'lastBad': None, 'soldMedian': 0.1468, 'soldP95': 0.2469, 'soldWorst': 0.5372}
+  6000-0 cash 36000 stock 60000 12m tax 0.0: {'starts': 1169, 'ranOut': 79, 'firstBad': 192902, 'lastBad': 200801, 'soldMedian': 0.5237, 'soldP95': 0.8569, 'soldWorst': 1.0}
+  10000-0 cash 10000 stock 3000000 18m tax 0.15: {'starts': 1163, 'ranOut': 0, 'firstBad': None, 'lastBad': None, 'soldMedian': 0.0585, 'soldP95': 0.0935, 'soldWorst': 0.2128}
+  4000-0 cash 48000 stock 0 12m tax 0.0: {'starts': 1169, 'ranOut': 608, 'firstBad': 193209, 'lastBad': 202301, 'soldMedian': 0.0, 'soldP95': 1.0, 'soldWorst': 1.0}
+  4000-0 cash 60000 stock 0 12m tax 0.0: {'starts': 1169, 'ranOut': 17, 'firstBad': 194503, 'lastBad': 194607, 'soldMedian': 0.0, 'soldP95': 0.0, 'soldWorst': 1.0}

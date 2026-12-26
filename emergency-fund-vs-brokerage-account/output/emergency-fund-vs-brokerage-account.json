@@ -1,0 +1,3308 @@
+{
+ "meta": {
+  "first": 192607,
+  "last": 202610,
+  "maxDelay": 24,
+  "taxShare": 0.075,
+  "postwar": 194601
+ },
+ "averageReal": {
+  "stock1926": 0.0715,
+  "bill1926": 0.003,
+  "stock1946": 0.0731,
+  "bill1946": 0.0016
+ },
+ "needed": [
+  {
+   "market": "US since 1926",
+   "rows": [
+    {
+     "monthsOut": 6,
+     "need": 18.8,
+     "start": 193004,
+     "delay": 23,
+     "starts": 1175,
+     "p99": 14.3,
+     "median": 6.1
+    },
+    {
+     "monthsOut": 12,
+     "need": 39.2,
+     "start": 192909,
+     "delay": 24,
+     "starts": 1169,
+     "p99": 28.3,
+     "median": 11.8
+    },
+    {
+     "monthsOut": 18,
+     "need": 56.8,
+     "start": 192909,
+     "delay": 24,
+     "starts": 1163,
+     "p99": 43.0,
+     "median": 17.4
+    },
+    {
+     "monthsOut": 24,
+     "need": 71.8,
+     "start": 192909,
+     "delay": 21,
+     "starts": 1157,
+     "p99": 55.5,
+     "median": 22.7
+    },
+    {
+     "monthsOut": 36,
+     "need": 94.8,
+     "start": 192909,
+     "delay": 24,
+     "starts": 1145,
+     "p99": 75.1,
+     "median": 32.8
+    }
+   ]
+  },
+  {
+   "market": "US since 1946",
+   "rows": [
+    {
+     "monthsOut": 6,
+     "need": 12.1,
+     "start": 197301,
+     "delay": 20,
+     "starts": 941,
+     "p99": 10.8,
+     "median": 6.0
+    },
+    {
+     "monthsOut": 12,
+     "need": 22.1,
+     "start": 197301,
+     "delay": 17,
+     "starts": 935,
+     "p99": 20.6,
+     "median": 11.7
+    },
+    {
+     "monthsOut": 18,
+     "need": 31.8,
+     "start": 197301,
+     "delay": 18,
+     "starts": 929,
+     "p99": 29.8,
+     "median": 17.2
+    },
+    {
+     "monthsOut": 24,
+     "need": 40.8,
+     "start": 197301,
+     "delay": 15,
+     "starts": 923,
+     "p99": 38.4,
+     "median": 22.5
+    },
+    {
+     "monthsOut": 36,
+     "need": 57.7,
+     "start": 197301,
+     "delay": 16,
+     "starts": 911,
+     "p99": 54.4,
+     "median": 32.5
+    }
+   ]
+  },
+  {
+   "market": "Developed markets since 1990",
+   "rows": [
+    {
+     "monthsOut": 6,
+     "need": 11.7,
+     "start": 200711,
+     "delay": 13,
+     "starts": 407,
+     "p99": 11.1,
+     "median": 6.1
+    },
+    {
+     "monthsOut": 12,
+     "need": 21.4,
+     "start": 200711,
+     "delay": 11,
+     "starts": 401,
+     "p99": 20.4,
+     "median": 11.9
+    },
+    {
+     "monthsOut": 18,
+     "need": 30.3,
+     "start": 200004,
+     "delay": 24,
+     "starts": 395,
+     "p99": 29.1,
+     "median": 17.3
+    },
+    {
+     "monthsOut": 24,
+     "need": 39.3,
+     "start": 200004,
+     "delay": 18,
+     "starts": 389,
+     "p99": 37.7,
+     "median": 22.7
+    },
+    {
+     "monthsOut": 36,
+     "need": 55.7,
+     "start": 200004,
+     "delay": 11,
+     "starts": 377,
+     "p99": 53.4,
+     "median": 33.2
+    }
+   ]
+  },
+  {
+   "market": "Developed ex US since 1990",
+   "rows": [
+    {
+     "monthsOut": 6,
+     "need": 12.4,
+     "start": 200711,
+     "delay": 12,
+     "starts": 407,
+     "p99": 11.6,
+     "median": 6.3
+    },
+    {
+     "monthsOut": 12,
+     "need": 22.5,
+     "start": 200711,
+     "delay": 11,
+     "starts": 401,
+     "p99": 21.0,
+     "median": 12.3
+    },
+    {
+     "monthsOut": 18,
+     "need": 31.7,
+     "start": 200001,
+     "delay": 24,
+     "starts": 395,
+     "p99": 30.0,
+     "median": 18.1
+    },
+    {
+     "monthsOut": 24,
+     "need": 41.5,
+     "start": 200001,
+     "delay": 21,
+     "starts": 389,
+     "p99": 39.1,
+     "median": 23.8
+    },
+    {
+     "monthsOut": 36,
+     "need": 58.4,
+     "start": 200001,
+     "delay": 14,
+     "starts": 377,
+     "p99": 55.2,
+     "median": 34.8
+    }
+   ]
+  },
+  {
+   "market": "Europe since 1990",
+   "rows": [
+    {
+     "monthsOut": 6,
+     "need": 13.1,
+     "start": 200711,
+     "delay": 13,
+     "starts": 407,
+     "p99": 12.4,
+     "median": 6.3
+    },
+    {
+     "monthsOut": 12,
+     "need": 23.7,
+     "start": 200711,
+     "delay": 11,
+     "starts": 401,
+     "p99": 22.4,
+     "median": 12.2
+    },
+    {
+     "monthsOut": 18,
+     "need": 33.0,
+     "start": 200711,
+     "delay": 11,
+     "starts": 395,
+     "p99": 31.1,
+     "median": 17.9
+    },
+    {
+     "monthsOut": 24,
+     "need": 42.9,
+     "start": 200711,
+     "delay": 11,
+     "starts": 389,
+     "p99": 40.5,
+     "median": 23.6
+    },
+    {
+     "monthsOut": 36,
+     "need": 59.9,
+     "start": 200711,
+     "delay": 12,
+     "starts": 377,
+     "p99": 56.5,
+     "median": 34.1
+    }
+   ]
+  },
+  {
+   "market": "Japan since 1990",
+   "rows": [
+    {
+     "monthsOut": 6,
+     "need": 13.1,
+     "start": 200001,
+     "delay": 23,
+     "starts": 407,
+     "p99": 12.2,
+     "median": 6.5
+    },
+    {
+     "monthsOut": 12,
+     "need": 26.8,
+     "start": 200004,
+     "delay": 24,
+     "starts": 401,
+     "p99": 25.2,
+     "median": 12.7
+    },
+    {
+     "monthsOut": 18,
+     "need": 41.7,
+     "start": 200001,
+     "delay": 24,
+     "starts": 395,
+     "p99": 38.9,
+     "median": 19.0
+    },
+    {
+     "monthsOut": 24,
+     "need": 54.3,
+     "start": 200001,
+     "delay": 21,
+     "starts": 389,
+     "p99": 50.7,
+     "median": 24.9
+    },
+    {
+     "monthsOut": 36,
+     "need": 75.4,
+     "start": 200001,
+     "delay": 15,
+     "starts": 377,
+     "p99": 70.5,
+     "median": 37.0
+    }
+   ]
+  }
+ ],
+ "longerWait": [
+  {
+   "since": 192607,
+   "monthsOut": 12,
+   "need": {
+    "0": 20.1,
+    "12": 27.8,
+    "24": 39.2,
+    "60": 41.4
+   }
+  },
+  {
+   "since": 192607,
+   "monthsOut": 24,
+   "need": {
+    "0": 43.0,
+    "12": 60.6,
+    "24": 71.8,
+    "60": 71.8
+   }
+  },
+  {
+   "since": 194601,
+   "monthsOut": 12,
+   "need": {
+    "0": 16.5,
+    "12": 20.2,
+    "24": 22.1,
+    "60": 22.1
+   }
+  },
+  {
+   "since": 194601,
+   "monthsOut": 24,
+   "need": {
+    "0": 34.3,
+    "12": 40.4,
+    "24": 40.8,
+    "60": 41.2
+   }
+  }
+ ],
+ "mixes": [
+  {
+   "stockShare": 1.0,
+   "since1926": [
+    39.2,
+    71.8
+   ],
+   "since1946": [
+    22.1,
+    40.8
+   ]
+  },
+  {
+   "stockShare": 0.8,
+   "since1926": [
+    28.3,
+    52.1
+   ],
+   "since1946": [
+    19.6,
+    36.7
+   ]
+  },
+  {
+   "stockShare": 0.6,
+   "since1926": [
+    20.9,
+    38.8
+   ],
+   "since1946": [
+    17.5,
+    33.5
+   ]
+  }
+ ],
+ "industries": [
+  {
+   "industry": "NoDur",
+   "since1926": 24.0,
+   "since1946": 24.0,
+   "since1946Start": 197206
+  },
+  {
+   "industry": "Durbl",
+   "since1926": 47.5,
+   "since1946": 32.5,
+   "since1946Start": 200707
+  },
+  {
+   "industry": "Manuf",
+   "since1926": 59.2,
+   "since1946": 23.0,
+   "since1946Start": 200711
+  },
+  {
+   "industry": "Enrgy",
+   "since1926": 33.8,
+   "since1946": 25.0,
+   "since1946Start": 201810
+  },
+  {
+   "industry": "Chems",
+   "since1926": 41.4,
+   "since1946": 18.6,
+   "since1946Start": 197301
+  },
+  {
+   "industry": "BusEq",
+   "since1926": 65.9,
+   "since1946": 48.3,
+   "since1946Start": 200009
+  },
+  {
+   "industry": "Telcm",
+   "since1926": 36.7,
+   "since1946": 36.7,
+   "since1946Start": 200004
+  },
+  {
+   "industry": "Utils",
+   "since1926": 33.6,
+   "since1946": 21.6,
+   "since1946Start": 197212
+  },
+  {
+   "industry": "Shops",
+   "since1926": 38.6,
+   "since1946": 27.9,
+   "since1946Start": 197206
+  },
+  {
+   "industry": "Hlth",
+   "since1926": 22.8,
+   "since1946": 22.8,
+   "since1946Start": 194606
+  },
+  {
+   "industry": "Money",
+   "since1926": 72.1,
+   "since1946": 31.9,
+   "since1946Start": 200706
+  },
+  {
+   "industry": "Other",
+   "since1926": 53.4,
+   "since1946": 25.4,
+   "since1946Start": 197206
+  }
+ ],
+ "byYear": [
+  [
+   1926,
+   11.3,
+   19.9
+  ],
+  [
+   1927,
+   11.0,
+   22.9
+  ],
+  [
+   1928,
+   18.9,
+   51.1
+  ],
+  [
+   1929,
+   39.2,
+   71.8
+  ],
+  [
+   1930,
+   33.5,
+   58.3
+  ],
+  [
+   1931,
+   26.0,
+   45.2
+  ],
+  [
+   1932,
+   14.4,
+   23.4
+  ],
+  [
+   1933,
+   14.0,
+   27.0
+  ],
+  [
+   1934,
+   14.1,
+   25.6
+  ],
+  [
+   1935,
+   13.3,
+   24.7
+  ],
+  [
+   1936,
+   18.1,
+   33.5
+  ],
+  [
+   1937,
+   18.9,
+   34.8
+  ],
+  [
+   1938,
+   13.1,
+   29.0
+  ],
+  [
+   1939,
+   16.9,
+   31.4
+  ],
+  [
+   1940,
+   17.1,
+   31.5
+  ],
+  [
+   1941,
+   15.6,
+   28.7
+  ],
+  [
+   1942,
+   12.7,
+   22.2
+  ],
+  [
+   1943,
+   12.1,
+   22.3
+  ],
+  [
+   1944,
+   11.4,
+   22.5
+  ],
+  [
+   1945,
+   16.1,
+   31.8
+  ],
+  [
+   1946,
+   18.3,
+   36.2
+  ],
+  [
+   1947,
+   13.0,
+   25.7
+  ],
+  [
+   1948,
+   13.1,
+   24.5
+  ],
+  [
+   1949,
+   11.6,
+   20.6
+  ],
+  [
+   1950,
+   11.5,
+   21.5
+  ],
+  [
+   1951,
+   11.9,
+   22.9
+  ],
+  [
+   1952,
+   12.0,
+   23.1
+  ],
+  [
+   1953,
+   12.4,
+   22.5
+  ],
+  [
+   1954,
+   10.5,
+   19.3
+  ],
+  [
+   1955,
+   11.9,
+   23.2
+  ],
+  [
+   1956,
+   13.4,
+   26.0
+  ],
+  [
+   1957,
+   13.3,
+   24.4
+  ],
+  [
+   1958,
+   10.9,
+   21.7
+  ],
+  [
+   1959,
+   12.7,
+   24.3
+  ],
+  [
+   1960,
+   12.7,
+   23.2
+  ],
+  [
+   1961,
+   14.1,
+   26.1
+  ],
+  [
+   1962,
+   14.1,
+   26.1
+  ],
+  [
+   1963,
+   11.5,
+   21.5
+  ],
+  [
+   1964,
+   11.7,
+   22.9
+  ],
+  [
+   1965,
+   13.1,
+   24.6
+  ],
+  [
+   1966,
+   13.3,
+   25.0
+  ],
+  [
+   1967,
+   14.5,
+   27.8
+  ],
+  [
+   1968,
+   17.1,
+   31.7
+  ],
+  [
+   1969,
+   16.5,
+   30.5
+  ],
+  [
+   1970,
+   13.8,
+   25.6
+  ],
+  [
+   1971,
+   15.8,
+   33.6
+  ],
+  [
+   1972,
+   22.0,
+   40.5
+  ],
+  [
+   1973,
+   22.1,
+   40.8
+  ],
+  [
+   1974,
+   16.4,
+   30.3
+  ],
+  [
+   1975,
+   12.4,
+   23.8
+  ],
+  [
+   1976,
+   13.0,
+   25.5
+  ],
+  [
+   1977,
+   13.4,
+   26.4
+  ],
+  [
+   1978,
+   12.9,
+   25.2
+  ],
+  [
+   1979,
+   12.4,
+   23.3
+  ],
+  [
+   1980,
+   14.9,
+   28.0
+  ],
+  [
+   1981,
+   14.3,
+   26.8
+  ],
+  [
+   1982,
+   12.5,
+   21.5
+  ],
+  [
+   1983,
+   13.1,
+   25.1
+  ],
+  [
+   1984,
+   12.6,
+   23.3
+  ],
+  [
+   1985,
+   11.4,
+   20.3
+  ],
+  [
+   1986,
+   12.3,
+   23.6
+  ],
+  [
+   1987,
+   15.2,
+   28.4
+  ],
+  [
+   1988,
+   11.8,
+   21.9
+  ],
+  [
+   1989,
+   13.3,
+   25.4
+  ],
+  [
+   1990,
+   13.2,
+   24.9
+  ],
+  [
+   1991,
+   11.7,
+   22.4
+  ],
+  [
+   1992,
+   12.0,
+   22.9
+  ],
+  [
+   1993,
+   12.3,
+   23.5
+  ],
+  [
+   1994,
+   12.7,
+   23.4
+  ],
+  [
+   1995,
+   11.3,
+   20.5
+  ],
+  [
+   1996,
+   11.5,
+   20.4
+  ],
+  [
+   1997,
+   11.3,
+   21.2
+  ],
+  [
+   1998,
+   12.1,
+   26.0
+  ],
+  [
+   1999,
+   16.8,
+   35.0
+  ],
+  [
+   2000,
+   20.9,
+   38.7
+  ],
+  [
+   2001,
+   18.2,
+   33.4
+  ],
+  [
+   2002,
+   15.4,
+   28.3
+  ],
+  [
+   2003,
+   11.6,
+   22.4
+  ],
+  [
+   2004,
+   12.2,
+   23.7
+  ],
+  [
+   2005,
+   12.2,
+   28.4
+  ],
+  [
+   2006,
+   18.5,
+   33.5
+  ],
+  [
+   2007,
+   20.1,
+   36.4
+  ],
+  [
+   2008,
+   19.0,
+   34.4
+  ],
+  [
+   2009,
+   11.7,
+   21.8
+  ],
+  [
+   2010,
+   12.1,
+   23.2
+  ],
+  [
+   2011,
+   12.8,
+   24.4
+  ],
+  [
+   2012,
+   11.9,
+   21.6
+  ],
+  [
+   2013,
+   11.5,
+   22.1
+  ],
+  [
+   2014,
+   12.1,
+   23.8
+  ],
+  [
+   2015,
+   12.6,
+   24.3
+  ],
+  [
+   2016,
+   11.8,
+   21.8
+  ],
+  [
+   2017,
+   11.7,
+   22.9
+  ],
+  [
+   2018,
+   12.5,
+   24.2
+  ],
+  [
+   2019,
+   12.0,
+   22.1
+  ],
+  [
+   2020,
+   12.8,
+   24.2
+  ],
+  [
+   2021,
+   15.4,
+   29.1
+  ],
+  [
+   2022,
+   15.5,
+   29.3
+  ]
+ ],
+ "split": [
+  {
+   "total": 18,
+   "monthsOut": 12,
+   "today": {
+    "0": 3,
+    "3": 3,
+    "6": 0,
+    "12": 0
+   },
+   "later": {
+    "0": {
+     "ranOut": 87,
+     "since1946": 48,
+     "last": 200801
+    },
+    "3": {
+     "ranOut": 59,
+     "since1946": 27,
+     "last": 200712
+    },
+    "6": {
+     "ranOut": 25,
+     "since1946": 3,
+     "last": 197302
+    },
+    "12": {
+     "ranOut": 0,
+     "since1946": 0,
+     "last": null
+    }
+   },
+   "startsToday": 1193,
+   "startsLater": 1169
+  },
+  {
+   "total": 18,
+   "monthsOut": 24,
+   "today": {
+    "0": 1138,
+    "3": 1143,
+    "6": 1156,
+    "12": 1178
+   },
+   "later": {
+    "0": {
+     "ranOut": 1120,
+     "since1946": 905,
+     "last": 202211
+    },
+    "3": {
+     "ranOut": 1126,
+     "since1946": 907,
+     "last": 202211
+    },
+    "6": {
+     "ranOut": 1142,
+     "since1946": 917,
+     "last": 202211
+    },
+    "12": {
+     "ranOut": 1154,
+     "since1946": 923,
+     "last": 202211
+    }
+   },
+   "startsToday": 1181,
+   "startsLater": 1157
+  },
+  {
+   "total": 24,
+   "monthsOut": 12,
+   "today": {
+    "0": 0,
+    "3": 0,
+    "6": 0,
+    "12": 0
+   },
+   "later": {
+    "0": {
+     "ranOut": 21,
+     "since1946": 0,
+     "last": 193104
+    },
+    "3": {
+     "ranOut": 12,
+     "since1946": 0,
+     "last": 193009
+    },
+    "6": {
+     "ranOut": 1,
+     "since1946": 0,
+     "last": 192909
+    },
+    "12": {
+     "ranOut": 0,
+     "since1946": 0,
+     "last": null
+    }
+   },
+   "startsToday": 1193,
+   "startsLater": 1169
+  },
+  {
+   "total": 24,
+   "monthsOut": 24,
+   "today": {
+    "0": 331,
+    "3": 329,
+    "6": 320,
+    "12": 311
+   },
+   "later": {
+    "0": {
+     "ranOut": 425,
+     "since1946": 297,
+     "last": 202205
+    },
+    "3": {
+     "ranOut": 429,
+     "since1946": 298,
+     "last": 202204
+    },
+    "6": {
+     "ranOut": 426,
+     "since1946": 296,
+     "last": 202204
+    },
+    "12": {
+     "ranOut": 425,
+     "since1946": 290,
+     "last": 202204
+    }
+   },
+   "startsToday": 1181,
+   "startsLater": 1157
+  },
+  {
+   "total": 30,
+   "monthsOut": 12,
+   "today": {
+    "0": 0,
+    "3": 0,
+    "6": 0,
+    "12": 0
+   },
+   "later": {
+    "0": {
+     "ranOut": 9,
+     "since1946": 0,
+     "last": 193006
+    },
+    "3": {
+     "ranOut": 3,
+     "since1946": 0,
+     "last": 192910
+    },
+    "6": {
+     "ranOut": 0,
+     "since1946": 0,
+     "last": null
+    },
+    "12": {
+     "ranOut": 0,
+     "since1946": 0,
+     "last": null
+    }
+   },
+   "startsToday": 1193,
+   "startsLater": 1169
+  },
+  {
+   "total": 30,
+   "monthsOut": 24,
+   "today": {
+    "0": 71,
+    "3": 71,
+    "6": 66,
+    "12": 47
+   },
+   "later": {
+    "0": {
+     "ranOut": 162,
+     "since1946": 98,
+     "last": 200806
+    },
+    "3": {
+     "ranOut": 151,
+     "since1946": 91,
+     "last": 200806
+    },
+    "6": {
+     "ranOut": 143,
+     "since1946": 86,
+     "last": 200806
+    },
+    "12": {
+     "ranOut": 109,
+     "since1946": 66,
+     "last": 200801
+    }
+   },
+   "startsToday": 1181,
+   "startsLater": 1157
+  },
+  {
+   "total": 36,
+   "monthsOut": 12,
+   "today": {
+    "0": 0,
+    "3": 0,
+    "6": 0,
+    "12": 0
+   },
+   "later": {
+    "0": {
+     "ranOut": 2,
+     "since1946": 0,
+     "last": 192910
+    },
+    "3": {
+     "ranOut": 0,
+     "since1946": 0,
+     "last": null
+    },
+    "6": {
+     "ranOut": 0,
+     "since1946": 0,
+     "last": null
+    },
+    "12": {
+     "ranOut": 0,
+     "since1946": 0,
+     "last": null
+    }
+   },
+   "startsToday": 1193,
+   "startsLater": 1169
+  },
+  {
+   "total": 36,
+   "monthsOut": 24,
+   "today": {
+    "0": 16,
+    "3": 15,
+    "6": 12,
+    "12": 4
+   },
+   "later": {
+    "0": {
+     "ranOut": 62,
+     "since1946": 25,
+     "last": 200711
+    },
+    "3": {
+     "ranOut": 55,
+     "since1946": 18,
+     "last": 200009
+    },
+    "6": {
+     "ranOut": 43,
+     "since1946": 9,
+     "last": 197302
+    },
+    "12": {
+     "ranOut": 23,
+     "since1946": 0,
+     "last": 193103
+    }
+   },
+   "startsToday": 1181,
+   "startsLater": 1157
+  },
+  {
+   "total": 60,
+   "monthsOut": 12,
+   "today": {
+    "0": 0,
+    "3": 0,
+    "6": 0,
+    "12": 0
+   },
+   "later": {
+    "0": {
+     "ranOut": 0,
+     "since1946": 0,
+     "last": null
+    },
+    "3": {
+     "ranOut": 0,
+     "since1946": 0,
+     "last": null
+    },
+    "6": {
+     "ranOut": 0,
+     "since1946": 0,
+     "last": null
+    },
+    "12": {
+     "ranOut": 0,
+     "since1946": 0,
+     "last": null
+    }
+   },
+   "startsToday": 1193,
+   "startsLater": 1169
+  },
+  {
+   "total": 60,
+   "monthsOut": 24,
+   "today": {
+    "0": 0,
+    "3": 0,
+    "6": 0,
+    "12": 0
+   },
+   "later": {
+    "0": {
+     "ranOut": 5,
+     "since1946": 0,
+     "last": 192910
+    },
+    "3": {
+     "ranOut": 4,
+     "since1946": 0,
+     "last": 192910
+    },
+    "6": {
+     "ranOut": 1,
+     "since1946": 0,
+     "last": 192909
+    },
+    "12": {
+     "ranOut": 0,
+     "since1946": 0,
+     "last": null
+    }
+   },
+   "startsToday": 1181,
+   "startsLater": 1157
+  }
+ ],
+ "sold": [
+  {
+   "years": 1,
+   "monthsOut": 12,
+   "cash": 0,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 887,
+    "firstBad": 192608,
+    "lastBad": 202309,
+    "soldMedian": 0.9712,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 712,
+    "firstBad": 194601,
+    "lastBad": 202309,
+    "soldMedian": 0.9691,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   }
+  },
+  {
+   "years": 1,
+   "monthsOut": 12,
+   "cash": 1,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 522,
+    "firstBad": 192805,
+    "lastBad": 202208,
+    "soldMedian": 0.886,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 382,
+    "firstBad": 194601,
+    "lastBad": 202208,
+    "soldMedian": 0.884,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   }
+  },
+  {
+   "years": 1,
+   "monthsOut": 12,
+   "cash": 3,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 220,
+    "firstBad": 192811,
+    "lastBad": 202201,
+    "soldMedian": 0.7182,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 135,
+    "firstBad": 194601,
+    "lastBad": 202201,
+    "soldMedian": 0.7162,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   }
+  },
+  {
+   "years": 1,
+   "monthsOut": 12,
+   "cash": 6,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 45,
+    "firstBad": 192903,
+    "lastBad": 197304,
+    "soldMedian": 0.4718,
+    "soldP95": 0.772,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 16,
+    "firstBad": 194606,
+    "lastBad": 197304,
+    "soldMedian": 0.4703,
+    "soldP95": 0.7228,
+    "soldWorst": 1.0
+   }
+  },
+  {
+   "years": 1,
+   "monthsOut": 24,
+   "cash": 0,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 1157,
+    "firstBad": 192607,
+    "lastBad": 202211,
+    "soldMedian": 1.0,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 923,
+    "firstBad": 194601,
+    "lastBad": 202211,
+    "soldMedian": 1.0,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   }
+  },
+  {
+   "years": 1,
+   "monthsOut": 24,
+   "cash": 1,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 1157,
+    "firstBad": 192607,
+    "lastBad": 202211,
+    "soldMedian": 1.0,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 923,
+    "firstBad": 194601,
+    "lastBad": 202211,
+    "soldMedian": 1.0,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   }
+  },
+  {
+   "years": 1,
+   "monthsOut": 24,
+   "cash": 3,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 1155,
+    "firstBad": 192607,
+    "lastBad": 202211,
+    "soldMedian": 1.0,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 923,
+    "firstBad": 194601,
+    "lastBad": 202211,
+    "soldMedian": 1.0,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   }
+  },
+  {
+   "years": 1,
+   "monthsOut": 24,
+   "cash": 6,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 1150,
+    "firstBad": 192607,
+    "lastBad": 202211,
+    "soldMedian": 1.0,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 923,
+    "firstBad": 194601,
+    "lastBad": 202211,
+    "soldMedian": 1.0,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   }
+  },
+  {
+   "years": 2,
+   "monthsOut": 12,
+   "cash": 0,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 27,
+    "firstBad": 192903,
+    "lastBad": 193107,
+    "soldMedian": 0.4856,
+    "soldP95": 0.7422,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.4846,
+    "soldP95": 0.7014,
+    "soldWorst": 0.9967
+   }
+  },
+  {
+   "years": 2,
+   "monthsOut": 12,
+   "cash": 1,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 21,
+    "firstBad": 192904,
+    "lastBad": 193104,
+    "soldMedian": 0.443,
+    "soldP95": 0.683,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.442,
+    "soldP95": 0.6466,
+    "soldWorst": 0.9283
+   }
+  },
+  {
+   "years": 2,
+   "monthsOut": 12,
+   "cash": 3,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 10,
+    "firstBad": 192907,
+    "lastBad": 193006,
+    "soldMedian": 0.3591,
+    "soldP95": 0.568,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.3581,
+    "soldP95": 0.5347,
+    "soldWorst": 0.7863
+   }
+  },
+  {
+   "years": 2,
+   "monthsOut": 12,
+   "cash": 6,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.2359,
+    "soldP95": 0.386,
+    "soldWorst": 0.8486
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.2351,
+    "soldP95": 0.3614,
+    "soldWorst": 0.5592
+   }
+  },
+  {
+   "years": 2,
+   "monthsOut": 24,
+   "cash": 0,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 646,
+    "firstBad": 192712,
+    "lastBad": 202208,
+    "soldMedian": 0.9358,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 500,
+    "firstBad": 194601,
+    "lastBad": 202208,
+    "soldMedian": 0.9314,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   }
+  },
+  {
+   "years": 2,
+   "monthsOut": 24,
+   "cash": 1,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 517,
+    "firstBad": 192801,
+    "lastBad": 202206,
+    "soldMedian": 0.893,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 380,
+    "firstBad": 194601,
+    "lastBad": 202206,
+    "soldMedian": 0.8888,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   }
+  },
+  {
+   "years": 2,
+   "monthsOut": 24,
+   "cash": 3,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 336,
+    "firstBad": 192802,
+    "lastBad": 202204,
+    "soldMedian": 0.8088,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 217,
+    "firstBad": 194601,
+    "lastBad": 202204,
+    "soldMedian": 0.8045,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   }
+  },
+  {
+   "years": 2,
+   "monthsOut": 24,
+   "cash": 6,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 197,
+    "firstBad": 192804,
+    "lastBad": 202201,
+    "soldMedian": 0.6849,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 121,
+    "firstBad": 194601,
+    "lastBad": 202201,
+    "soldMedian": 0.6811,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   }
+  },
+  {
+   "years": 3,
+   "monthsOut": 12,
+   "cash": 0,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 4,
+    "firstBad": 192908,
+    "lastBad": 193004,
+    "soldMedian": 0.3237,
+    "soldP95": 0.4948,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.323,
+    "soldP95": 0.4676,
+    "soldWorst": 0.6644
+   }
+  },
+  {
+   "years": 3,
+   "monthsOut": 12,
+   "cash": 1,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 2,
+    "firstBad": 192909,
+    "lastBad": 192910,
+    "soldMedian": 0.2953,
+    "soldP95": 0.4553,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.2947,
+    "soldP95": 0.4311,
+    "soldWorst": 0.6188
+   }
+  },
+  {
+   "years": 3,
+   "monthsOut": 12,
+   "cash": 3,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.2394,
+    "soldP95": 0.3786,
+    "soldWorst": 0.9111
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.2387,
+    "soldP95": 0.3565,
+    "soldWorst": 0.5242
+   }
+  },
+  {
+   "years": 3,
+   "monthsOut": 12,
+   "cash": 6,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1573,
+    "soldP95": 0.2573,
+    "soldWorst": 0.5657
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1568,
+    "soldP95": 0.2409,
+    "soldWorst": 0.3728
+   }
+  },
+  {
+   "years": 3,
+   "monthsOut": 24,
+   "cash": 0,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 102,
+    "firstBad": 192806,
+    "lastBad": 200801,
+    "soldMedian": 0.6238,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 57,
+    "firstBad": 194602,
+    "lastBad": 200801,
+    "soldMedian": 0.6209,
+    "soldP95": 0.953,
+    "soldWorst": 1.0
+   }
+  },
+  {
+   "years": 3,
+   "monthsOut": 24,
+   "cash": 1,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 80,
+    "firstBad": 192807,
+    "lastBad": 200712,
+    "soldMedian": 0.5953,
+    "soldP95": 0.9701,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 41,
+    "firstBad": 194605,
+    "lastBad": 200712,
+    "soldMedian": 0.5925,
+    "soldP95": 0.9179,
+    "soldWorst": 1.0
+   }
+  },
+  {
+   "years": 3,
+   "monthsOut": 24,
+   "cash": 3,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 51,
+    "firstBad": 192808,
+    "lastBad": 200009,
+    "soldMedian": 0.5392,
+    "soldP95": 0.8935,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 16,
+    "firstBad": 197203,
+    "lastBad": 200009,
+    "soldMedian": 0.5363,
+    "soldP95": 0.8463,
+    "soldWorst": 1.0
+   }
+  },
+  {
+   "years": 3,
+   "monthsOut": 24,
+   "cash": 6,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 28,
+    "firstBad": 192809,
+    "lastBad": 193104,
+    "soldMedian": 0.4566,
+    "soldP95": 0.7747,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.454,
+    "soldP95": 0.7341,
+    "soldWorst": 0.9636
+   }
+  },
+  {
+   "years": 5,
+   "monthsOut": 12,
+   "cash": 0,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1942,
+    "soldP95": 0.2969,
+    "soldWorst": 0.7069
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1938,
+    "soldP95": 0.2806,
+    "soldWorst": 0.3987
+   }
+  },
+  {
+   "years": 5,
+   "monthsOut": 12,
+   "cash": 1,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1772,
+    "soldP95": 0.2732,
+    "soldWorst": 0.6619
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1768,
+    "soldP95": 0.2587,
+    "soldWorst": 0.3713
+   }
+  },
+  {
+   "years": 5,
+   "monthsOut": 12,
+   "cash": 3,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1436,
+    "soldP95": 0.2272,
+    "soldWorst": 0.5467
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1432,
+    "soldP95": 0.2139,
+    "soldWorst": 0.3145
+   }
+  },
+  {
+   "years": 5,
+   "monthsOut": 12,
+   "cash": 6,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0944,
+    "soldP95": 0.1544,
+    "soldWorst": 0.3394
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0941,
+    "soldP95": 0.1446,
+    "soldWorst": 0.2237
+   }
+  },
+  {
+   "years": 5,
+   "monthsOut": 24,
+   "cash": 0,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 12,
+    "firstBad": 192902,
+    "lastBad": 193006,
+    "soldMedian": 0.3743,
+    "soldP95": 0.6048,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.3726,
+    "soldP95": 0.5718,
+    "soldWorst": 0.7349
+   }
+  },
+  {
+   "years": 5,
+   "monthsOut": 24,
+   "cash": 1,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 9,
+    "firstBad": 192903,
+    "lastBad": 193004,
+    "soldMedian": 0.3572,
+    "soldP95": 0.5821,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.3555,
+    "soldP95": 0.5507,
+    "soldWorst": 0.7102
+   }
+  },
+  {
+   "years": 5,
+   "monthsOut": 24,
+   "cash": 3,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 5,
+    "firstBad": 192905,
+    "lastBad": 192910,
+    "soldMedian": 0.3235,
+    "soldP95": 0.5361,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.3218,
+    "soldP95": 0.5078,
+    "soldWorst": 0.6594
+   }
+  },
+  {
+   "years": 5,
+   "monthsOut": 24,
+   "cash": 6,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 1,
+    "firstBad": 192909,
+    "lastBad": 192909,
+    "soldMedian": 0.274,
+    "soldP95": 0.4648,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.2724,
+    "soldP95": 0.4405,
+    "soldWorst": 0.5782
+   }
+  },
+  {
+   "years": 7,
+   "monthsOut": 12,
+   "cash": 0,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1387,
+    "soldP95": 0.212,
+    "soldWorst": 0.5049
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1384,
+    "soldP95": 0.2004,
+    "soldWorst": 0.2848
+   }
+  },
+  {
+   "years": 7,
+   "monthsOut": 12,
+   "cash": 1,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1266,
+    "soldP95": 0.1951,
+    "soldWorst": 0.4728
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1263,
+    "soldP95": 0.1848,
+    "soldWorst": 0.2652
+   }
+  },
+  {
+   "years": 7,
+   "monthsOut": 12,
+   "cash": 3,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1026,
+    "soldP95": 0.1623,
+    "soldWorst": 0.3905
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1023,
+    "soldP95": 0.1528,
+    "soldWorst": 0.2247
+   }
+  },
+  {
+   "years": 7,
+   "monthsOut": 12,
+   "cash": 6,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0674,
+    "soldP95": 0.1103,
+    "soldWorst": 0.2424
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0672,
+    "soldP95": 0.1033,
+    "soldWorst": 0.1598
+   }
+  },
+  {
+   "years": 7,
+   "monthsOut": 24,
+   "cash": 0,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.2674,
+    "soldP95": 0.432,
+    "soldWorst": 0.9242
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.2661,
+    "soldP95": 0.4084,
+    "soldWorst": 0.525
+   }
+  },
+  {
+   "years": 7,
+   "monthsOut": 24,
+   "cash": 1,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.2551,
+    "soldP95": 0.4158,
+    "soldWorst": 0.8938
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.2539,
+    "soldP95": 0.3934,
+    "soldWorst": 0.5073
+   }
+  },
+  {
+   "years": 7,
+   "monthsOut": 24,
+   "cash": 3,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.2311,
+    "soldP95": 0.3829,
+    "soldWorst": 0.8337
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.2298,
+    "soldP95": 0.3627,
+    "soldWorst": 0.471
+   }
+  },
+  {
+   "years": 7,
+   "monthsOut": 24,
+   "cash": 6,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1957,
+    "soldP95": 0.332,
+    "soldWorst": 0.7191
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1946,
+    "soldP95": 0.3146,
+    "soldWorst": 0.413
+   }
+  },
+  {
+   "years": 10,
+   "monthsOut": 12,
+   "cash": 0,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0971,
+    "soldP95": 0.1484,
+    "soldWorst": 0.3534
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0969,
+    "soldP95": 0.1403,
+    "soldWorst": 0.1993
+   }
+  },
+  {
+   "years": 10,
+   "monthsOut": 12,
+   "cash": 1,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0886,
+    "soldP95": 0.1366,
+    "soldWorst": 0.331
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0884,
+    "soldP95": 0.1293,
+    "soldWorst": 0.1857
+   }
+  },
+  {
+   "years": 10,
+   "monthsOut": 12,
+   "cash": 3,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0718,
+    "soldP95": 0.1136,
+    "soldWorst": 0.2733
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0716,
+    "soldP95": 0.1069,
+    "soldWorst": 0.1573
+   }
+  },
+  {
+   "years": 10,
+   "monthsOut": 12,
+   "cash": 6,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0472,
+    "soldP95": 0.0772,
+    "soldWorst": 0.1697
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.047,
+    "soldP95": 0.0723,
+    "soldWorst": 0.1118
+   }
+  },
+  {
+   "years": 10,
+   "monthsOut": 24,
+   "cash": 0,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1872,
+    "soldP95": 0.3024,
+    "soldWorst": 0.647
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1863,
+    "soldP95": 0.2859,
+    "soldWorst": 0.3675
+   }
+  },
+  {
+   "years": 10,
+   "monthsOut": 24,
+   "cash": 1,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1786,
+    "soldP95": 0.291,
+    "soldWorst": 0.6257
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1778,
+    "soldP95": 0.2754,
+    "soldWorst": 0.3551
+   }
+  },
+  {
+   "years": 10,
+   "monthsOut": 24,
+   "cash": 3,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1618,
+    "soldP95": 0.268,
+    "soldWorst": 0.5836
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1609,
+    "soldP95": 0.2539,
+    "soldWorst": 0.3297
+   }
+  },
+  {
+   "years": 10,
+   "monthsOut": 24,
+   "cash": 6,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.137,
+    "soldP95": 0.2324,
+    "soldWorst": 0.5034
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1362,
+    "soldP95": 0.2202,
+    "soldWorst": 0.2891
+   }
+  },
+  {
+   "years": 15,
+   "monthsOut": 12,
+   "cash": 0,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0647,
+    "soldP95": 0.099,
+    "soldWorst": 0.2356
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0646,
+    "soldP95": 0.0935,
+    "soldWorst": 0.1329
+   }
+  },
+  {
+   "years": 15,
+   "monthsOut": 12,
+   "cash": 1,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0591,
+    "soldP95": 0.0911,
+    "soldWorst": 0.2206
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0589,
+    "soldP95": 0.0862,
+    "soldWorst": 0.1238
+   }
+  },
+  {
+   "years": 15,
+   "monthsOut": 12,
+   "cash": 3,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0479,
+    "soldP95": 0.0757,
+    "soldWorst": 0.1822
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0477,
+    "soldP95": 0.0713,
+    "soldWorst": 0.1048
+   }
+  },
+  {
+   "years": 15,
+   "monthsOut": 12,
+   "cash": 6,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0315,
+    "soldP95": 0.0515,
+    "soldWorst": 0.1131
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0314,
+    "soldP95": 0.0482,
+    "soldWorst": 0.0746
+   }
+  },
+  {
+   "years": 15,
+   "monthsOut": 24,
+   "cash": 0,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1248,
+    "soldP95": 0.2016,
+    "soldWorst": 0.4313
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1242,
+    "soldP95": 0.1906,
+    "soldWorst": 0.245
+   }
+  },
+  {
+   "years": 15,
+   "monthsOut": 24,
+   "cash": 1,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1191,
+    "soldP95": 0.194,
+    "soldWorst": 0.4171
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1185,
+    "soldP95": 0.1836,
+    "soldWorst": 0.2367
+   }
+  },
+  {
+   "years": 15,
+   "monthsOut": 24,
+   "cash": 3,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1078,
+    "soldP95": 0.1787,
+    "soldWorst": 0.3891
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1073,
+    "soldP95": 0.1693,
+    "soldWorst": 0.2198
+   }
+  },
+  {
+   "years": 15,
+   "monthsOut": 24,
+   "cash": 6,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0913,
+    "soldP95": 0.1549,
+    "soldWorst": 0.3356
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0908,
+    "soldP95": 0.1468,
+    "soldWorst": 0.1927
+   }
+  },
+  {
+   "years": 25,
+   "monthsOut": 12,
+   "cash": 0,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0388,
+    "soldP95": 0.0594,
+    "soldWorst": 0.1414
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0388,
+    "soldP95": 0.0561,
+    "soldWorst": 0.0797
+   }
+  },
+  {
+   "years": 25,
+   "monthsOut": 12,
+   "cash": 1,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0354,
+    "soldP95": 0.0546,
+    "soldWorst": 0.1324
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0354,
+    "soldP95": 0.0517,
+    "soldWorst": 0.0743
+   }
+  },
+  {
+   "years": 25,
+   "monthsOut": 12,
+   "cash": 3,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0287,
+    "soldP95": 0.0454,
+    "soldWorst": 0.1093
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0286,
+    "soldP95": 0.0428,
+    "soldWorst": 0.0629
+   }
+  },
+  {
+   "years": 25,
+   "monthsOut": 12,
+   "cash": 6,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0189,
+    "soldP95": 0.0309,
+    "soldWorst": 0.0679
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0188,
+    "soldP95": 0.0289,
+    "soldWorst": 0.0447
+   }
+  },
+  {
+   "years": 25,
+   "monthsOut": 24,
+   "cash": 0,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0749,
+    "soldP95": 0.121,
+    "soldWorst": 0.2588
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0745,
+    "soldP95": 0.1144,
+    "soldWorst": 0.147
+   }
+  },
+  {
+   "years": 25,
+   "monthsOut": 24,
+   "cash": 1,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0714,
+    "soldP95": 0.1164,
+    "soldWorst": 0.2503
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0711,
+    "soldP95": 0.1101,
+    "soldWorst": 0.142
+   }
+  },
+  {
+   "years": 25,
+   "monthsOut": 24,
+   "cash": 3,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0647,
+    "soldP95": 0.1072,
+    "soldWorst": 0.2334
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0644,
+    "soldP95": 0.1016,
+    "soldWorst": 0.1319
+   }
+  },
+  {
+   "years": 25,
+   "monthsOut": 24,
+   "cash": 6,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0548,
+    "soldP95": 0.093,
+    "soldWorst": 0.2014
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0545,
+    "soldP95": 0.0881,
+    "soldWorst": 0.1156
+   }
+  }
+ ],
+ "reserveCost": [
+  {
+   "total": 24,
+   "cash": 6,
+   "yearsBefore": 0,
+   "yearsAfter": 5,
+   "starts": 1133,
+   "median": -0.1251,
+   "p5": -0.3382,
+   "p95": 0.0684,
+   "cashAhead": 0.1827,
+   "lowPlain": 0.3518,
+   "lowHeld": 0.3324
+  },
+  {
+   "total": 24,
+   "cash": 6,
+   "yearsBefore": 5,
+   "yearsAfter": 5,
+   "starts": 1073,
+   "median": -0.277,
+   "p5": -0.7775,
+   "p95": 0.0902,
+   "cashAhead": 0.1622,
+   "lowPlain": 0.316,
+   "lowHeld": 0.3156
+  },
+  {
+   "total": 60,
+   "cash": 6,
+   "yearsBefore": 0,
+   "yearsAfter": 5,
+   "starts": 1133,
+   "median": -0.0504,
+   "p5": -0.1369,
+   "p95": 0.0274,
+   "cashAhead": 0.1827,
+   "lowPlain": 0.5875,
+   "lowHeld": 0.5986
+  },
+  {
+   "total": 60,
+   "cash": 6,
+   "yearsBefore": 5,
+   "yearsAfter": 5,
+   "starts": 1073,
+   "median": -0.1108,
+   "p5": -0.311,
+   "p95": 0.036,
+   "cashAhead": 0.1584,
+   "lowPlain": 0.6483,
+   "lowHeld": 0.6677
+  },
+  {
+   "total": 120,
+   "cash": 6,
+   "yearsBefore": 0,
+   "yearsAfter": 5,
+   "starts": 1133,
+   "median": -0.0252,
+   "p5": -0.0684,
+   "p95": 0.0137,
+   "cashAhead": 0.1827,
+   "lowPlain": 0.6603,
+   "lowHeld": 0.6689
+  },
+  {
+   "total": 120,
+   "cash": 6,
+   "yearsBefore": 5,
+   "yearsAfter": 5,
+   "starts": 1073,
+   "median": -0.0554,
+   "p5": -0.1555,
+   "p95": 0.018,
+   "cashAhead": 0.1584,
+   "lowPlain": 0.7542,
+   "lowHeld": 0.7615
+  },
+  {
+   "total": 300,
+   "cash": 6,
+   "yearsBefore": 0,
+   "yearsAfter": 5,
+   "starts": 1133,
+   "median": -0.0101,
+   "p5": -0.0274,
+   "p95": 0.0055,
+   "cashAhead": 0.1827,
+   "lowPlain": 0.7047,
+   "lowHeld": 0.7081
+  },
+  {
+   "total": 300,
+   "cash": 6,
+   "yearsBefore": 5,
+   "yearsAfter": 5,
+   "starts": 1073,
+   "median": -0.0222,
+   "p5": -0.0622,
+   "p95": 0.0072,
+   "cashAhead": 0.1584,
+   "lowPlain": 0.8028,
+   "lowHeld": 0.8049
+  }
+ ],
+ "layoffs": {
+  "new_exCovid": {
+   "series": "unemployed less than five weeks",
+   "first": 194801,
+   "last": 202610,
+   "months": 941,
+   "down10": {
+    "months": 224,
+    "shareOfMonths": 0.238,
+    "shareOfInflow": 0.2459,
+    "vsOther": 0.0436
+   },
+   "down20": {
+    "months": 97,
+    "shareOfMonths": 0.1031,
+    "shareOfInflow": 0.1101,
+    "vsOther": 0.0767
+   },
+   "down30": {
+    "months": 35,
+    "shareOfMonths": 0.0372,
+    "shareOfInflow": 0.0414,
+    "vsOther": 0.118
+   }
+  },
+  "new_all": {
+   "series": "unemployed less than five weeks",
+   "first": 194801,
+   "last": 202610,
+   "months": 945,
+   "down10": {
+    "months": 225,
+    "shareOfMonths": 0.2381,
+    "shareOfInflow": 0.2454,
+    "vsOther": 0.0406
+   },
+   "down20": {
+    "months": 98,
+    "shareOfMonths": 0.1037,
+    "shareOfInflow": 0.1111,
+    "vsOther": 0.08
+   },
+   "down30": {
+    "months": 35,
+    "shareOfMonths": 0.037,
+    "shareOfInflow": 0.0412,
+    "vsOther": 0.1184
+   }
+  },
+  "losers_exCovid": {
+   "series": "job losers, all durations",
+   "first": 196701,
+   "last": 202610,
+   "months": 713,
+   "down10": {
+    "months": 190,
+    "shareOfMonths": 0.2665,
+    "shareOfInflow": 0.2889,
+    "vsOther": 0.1184
+   },
+   "down20": {
+    "months": 93,
+    "shareOfMonths": 0.1304,
+    "shareOfInflow": 0.1609,
+    "vsOther": 0.278
+   },
+   "down30": {
+    "months": 35,
+    "shareOfMonths": 0.0491,
+    "shareOfInflow": 0.0627,
+    "vsOther": 0.2954
+   }
+  },
+  "losers_all": {
+   "series": "job losers, all durations",
+   "first": 196701,
+   "last": 202610,
+   "months": 717,
+   "down10": {
+    "months": 191,
+    "shareOfMonths": 0.2664,
+    "shareOfInflow": 0.2867,
+    "vsOther": 0.1071
+   },
+   "down20": {
+    "months": 94,
+    "shareOfMonths": 0.1311,
+    "shareOfInflow": 0.1611,
+    "vsOther": 0.2726
+   },
+   "down30": {
+    "months": 35,
+    "shareOfMonths": 0.0488,
+    "shareOfInflow": 0.0623,
+    "vsOther": 0.2942
+   }
+  }
+ },
+ "countries": {
+  "source": "Jord\u00e0-Schularick-Taylor Macrohistory Database, Release 6",
+  "rows": [
+   {
+    "country": "Portugal",
+    "since1950": 86.3,
+    "since1950Start": 1975,
+    "all": 86.3,
+    "allStart": 1975,
+    "firstYear": 1871,
+    "lastYear": 2020
+   },
+   {
+    "country": "UK",
+    "since1950": 35.2,
+    "since1950Start": 1973,
+    "all": 35.2,
+    "allStart": 1973,
+    "firstYear": 1871,
+    "lastYear": 2020
+   },
+   {
+    "country": "Spain",
+    "since1950": 32.6,
+    "since1950Start": 1976,
+    "all": 32.6,
+    "allStart": 1976,
+    "firstYear": 1900,
+    "lastYear": 2020
+   },
+   {
+    "country": "Finland",
+    "since1950": 27.0,
+    "since1950Start": 2000,
+    "all": 50.1,
+    "allStart": 1917,
+    "firstYear": 1896,
+    "lastYear": 2020
+   },
+   {
+    "country": "Belgium",
+    "since1950": 26.4,
+    "since1950Start": 2007,
+    "all": 37.8,
+    "allStart": 1915,
+    "firstYear": 1871,
+    "lastYear": 2020
+   },
+   {
+    "country": "Italy",
+    "since1950": 26.4,
+    "since1950Start": 1974,
+    "all": 61.9,
+    "allStart": 1944,
+    "firstYear": 1871,
+    "lastYear": 2020
+   },
+   {
+    "country": "Australia",
+    "since1950": 25.3,
+    "since1950Start": 1973,
+    "all": 25.3,
+    "allStart": 1973,
+    "firstYear": 1871,
+    "lastYear": 2020
+   },
+   {
+    "country": "Norway",
+    "since1950": 24.4,
+    "since1950Start": 1974,
+    "all": 25.8,
+    "allStart": 1918,
+    "firstYear": 1881,
+    "lastYear": 2020
+   },
+   {
+    "country": "Switzerland",
+    "since1950": 24.4,
+    "since1950Start": 1973,
+    "all": 24.4,
+    "allStart": 1973,
+    "firstYear": 1900,
+    "lastYear": 2020
+   },
+   {
+    "country": "Germany",
+    "since1950": 24.0,
+    "since1950Start": 2000,
+    "all": 137.1,
+    "allStart": 1924,
+    "firstYear": 1871,
+    "lastYear": 2020
+   },
+   {
+    "country": "Netherlands",
+    "since1950": 23.6,
+    "since1950Start": 2000,
+    "all": 23.6,
+    "allStart": 2000,
+    "firstYear": 1900,
+    "lastYear": 2020
+   },
+   {
+    "country": "Sweden",
+    "since1950": 22.3,
+    "since1950Start": 2000,
+    "all": 32.4,
+    "allStart": 1918,
+    "firstYear": 1871,
+    "lastYear": 2020
+   },
+   {
+    "country": "Denmark",
+    "since1950": 21.6,
+    "since1950Start": 2008,
+    "all": 21.6,
+    "allStart": 2008,
+    "firstYear": 1873,
+    "lastYear": 2020
+   },
+   {
+    "country": "Japan",
+    "since1950": 21.6,
+    "since1950Start": 2008,
+    "all": 47.3,
+    "allStart": 1943,
+    "firstYear": 1886,
+    "lastYear": 2020
+   },
+   {
+    "country": "USA",
+    "since1950": 21.1,
+    "since1950Start": 1973,
+    "all": 23.6,
+    "allStart": 1930,
+    "firstYear": 1872,
+    "lastYear": 2020
+   },
+   {
+    "country": "France",
+    "since1950": 20.6,
+    "since1950Start": 2000,
+    "all": 44.8,
+    "allStart": 1947,
+    "firstYear": 1871,
+    "lastYear": 2020
+   }
+  ]
+ },
+ "calculator": [
+  {
+   "essentials": 5000,
+   "otherIncome": 0,
+   "cash": 15000,
+   "stock": 300000,
+   "monthsOut": 12,
+   "tax": 0.075,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1436,
+    "soldP95": 0.2272,
+    "soldWorst": 0.5467
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1432,
+    "soldP95": 0.2139,
+    "soldWorst": 0.3145
+   }
+  },
+  {
+   "essentials": 5000,
+   "otherIncome": 0,
+   "cash": 0,
+   "stock": 120000,
+   "monthsOut": 12,
+   "tax": 0.075,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 27,
+    "firstBad": 192903,
+    "lastBad": 193107,
+    "soldMedian": 0.4856,
+    "soldP95": 0.7422,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.4846,
+    "soldP95": 0.7014,
+    "soldWorst": 0.9967
+   }
+  },
+  {
+   "essentials": 8000,
+   "otherIncome": 3000,
+   "cash": 24000,
+   "stock": 600000,
+   "monthsOut": 24,
+   "tax": 0.075,
+   "since1926": {
+    "starts": 1157,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.1468,
+    "soldP95": 0.2469,
+    "soldWorst": 0.5372
+   },
+   "since1946": {
+    "starts": 923,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.146,
+    "soldP95": 0.2341,
+    "soldWorst": 0.3058
+   }
+  },
+  {
+   "essentials": 6000,
+   "otherIncome": 0,
+   "cash": 36000,
+   "stock": 60000,
+   "monthsOut": 12,
+   "tax": 0.0,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 79,
+    "firstBad": 192902,
+    "lastBad": 200801,
+    "soldMedian": 0.5237,
+    "soldP95": 0.8569,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 42,
+    "firstBad": 194602,
+    "lastBad": 200801,
+    "soldMedian": 0.522,
+    "soldP95": 0.8023,
+    "soldWorst": 1.0
+   }
+  },
+  {
+   "essentials": 10000,
+   "otherIncome": 0,
+   "cash": 10000,
+   "stock": 3000000,
+   "monthsOut": 18,
+   "tax": 0.15,
+   "since1926": {
+    "starts": 1163,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0585,
+    "soldP95": 0.0935,
+    "soldWorst": 0.2128
+   },
+   "since1946": {
+    "starts": 929,
+    "ranOut": 0,
+    "firstBad": null,
+    "lastBad": null,
+    "soldMedian": 0.0583,
+    "soldP95": 0.0878,
+    "soldWorst": 0.1187
+   }
+  },
+  {
+   "essentials": 4000,
+   "otherIncome": 0,
+   "cash": 48000,
+   "stock": 0,
+   "monthsOut": 12,
+   "tax": 0.0,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 608,
+    "firstBad": 193209,
+    "lastBad": 202301,
+    "soldMedian": 0.0,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 461,
+    "firstBad": 194601,
+    "lastBad": 202301,
+    "soldMedian": 0.0,
+    "soldP95": 1.0,
+    "soldWorst": 1.0
+   }
+  },
+  {
+   "essentials": 4000,
+   "otherIncome": 0,
+   "cash": 60000,
+   "stock": 0,
+   "monthsOut": 12,
+   "tax": 0.0,
+   "since1926": {
+    "starts": 1169,
+    "ranOut": 17,
+    "firstBad": 194503,
+    "lastBad": 194607,
+    "soldMedian": 0.0,
+    "soldP95": 0.0,
+    "soldWorst": 1.0
+   },
+   "since1946": {
+    "starts": 935,
+    "ranOut": 7,
+    "firstBad": 194601,
+    "lastBad": 194607,
+    "soldMedian": 0.0,
+    "soldP95": 0.0,
+    "soldWorst": 1.0
+   }
+  }
+ ]
+}
