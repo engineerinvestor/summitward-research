@@ -12,6 +12,7 @@ sponsor a 401(k), profit-sharing or pension plan.
 """
 
 import csv
+import hashlib
 import io
 import json
 import urllib.request
@@ -25,6 +26,12 @@ BASE = "https://askebsa.dol.gov/FOIA%20Files/2025/Latest/"
 DENTAL = "621210"
 PEERS = {"621111": "physicians", "541110": "lawyers", "541940": "veterinarians"}
 SIZES = [(0, 2), (3, 5), (6, 10), (11, 25), (26, 99), (100, 10**9)]
+
+
+def sha256(name):
+    """Fingerprint of a cached DOL zip. The agency replaces its "Latest" files."""
+    with (CACHE / f"{name}.zip").open("rb") as f:
+        return hashlib.file_digest(f, "sha256").hexdigest()
 
 
 def rows(name, columns):
@@ -156,6 +163,9 @@ def main():
 
     result = {
         "source": "DOL Form 5500-SF and Form 5500, plan year 2025, Latest files posted 2026-12-01",
+        "sha256": {
+            f"{n}.zip": sha256(n) for n in ("F_5500_SF_2025_Latest", "F_5500_2025_Latest")
+        },
         "short_form_filings_all": total,
         "dental_plans": len(dental),
         "dental_401k": describe(k),

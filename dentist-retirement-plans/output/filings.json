@@ -1,5 +1,9 @@
 {
   "source": "DOL Form 5500-SF and Form 5500, plan year 2025, Latest files posted 2026-12-01",
+  "sha256": {
+    "F_5500_SF_2025_Latest.zip": "3236324c037567cf0fe6f18aa0e8f7439868f26d6ea71de586fc66bb7b15e42c",
+    "F_5500_2025_Latest.zip": "8ea27104ea504e12f66f56eb2f67fdd93a543e2e85d7719f2e9d2abbba7a2d2d"
+  },
   "short_form_filings_all": 787922,
   "dental_plans": 37894,
   "dental_401k": {
