@@ -19,6 +19,7 @@ numpy, pandas, openpyxl and yfinance, and downloads its AQR and Yahoo inputs;
 `gaussian-copula-2008-financial-crisis` need numpy and scipy;
 `overnight-stock-returns` needs numpy and pandas and downloads Yahoo prices;
 `most-important-number-in-the-economy` needs numpy and pandas;
+`emergency-fund-long-term-wealth` needs numpy;
 `emergency-fund-vs-brokerage-account` has an optional 16-country check that needs pandas;
 `2026-factor-investing-review` needs numpy, pandas and yfinance;
 `r-squared-trap`, `most-stocks-lose-to-tbills` and `dividends-are-not-free-money`
@@ -33,6 +34,7 @@ python3 <folder>/<script>.py
 | Folder | Guide | What it reproduces |
 | --- | --- | --- |
 | `emergency-fund-vs-brokerage-account` | [Do You Need an Emergency Fund If You Have a Large Brokerage Account?](https://summitward.com/learn/emergency-fund-vs-brokerage-account) | How many years of spending in stocks covered one or two years without pay from every US starting month since 1926, how much stock was sold, what a six-month T-bill reserve changed, and whether new unemployment lined up with market declines |
+| `emergency-fund-long-term-wealth` | [What an Emergency Fund Costs and Protects Over 20 Years](https://summitward.com/learn/emergency-fund-long-term-wealth) | Ending wealth with 0 to 12 months of bills in cash on 10,000 simulated 20-year paths with layoffs and surprise bills, at stock premiums of 2.6 and 6.9 points; the same paths with no emergencies; real 20-year windows since 1926; and checks on tax, bill size, premium and how the history is joined |
 | `dentist-retirement-plans` | [Should a Dentist Who Owns a Practice Open a Solo 401(k)?](https://summitward.com/learn/dentist-retirement-plans) | Counts of dental 401(k) and pension features in 2025 Form 5500 filings, and what a SIMPLE, SEP and four 401(k) designs are worth to the owner after paying for staff |
 | `mortgage-rate-below-ten-percent` | [A 9% Mortgage Does Not Lose to 10% Stocks](https://summitward.com/learn/mortgage-rate-below-ten-percent) | Share of overlapping historical windows in which the S&P 500 beat a guaranteed return |
 | `social-security-discount-rate` | [What Discount Rate Belongs on Social Security?](https://summitward.com/learn/social-security-discount-rate) | Present value of claiming at 62, 67 and 70 by real discount rate, with SSA mortality, and the crossover rates |
