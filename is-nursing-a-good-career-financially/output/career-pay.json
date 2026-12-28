@@ -1,0 +1,2298 @@
+{
+  "asOf": "2026-12-28",
+  "calculatorPay": {
+    "priceFactor": 1.0618,
+    "rnBachelors": [
+      {
+        "age": 23,
+        "pay": 70100
+      },
+      {
+        "age": 27,
+        "pay": 80800
+      },
+      {
+        "age": 32,
+        "pay": 86200
+      },
+      {
+        "age": 37,
+        "pay": 91600
+      },
+      {
+        "age": 42,
+        "pay": 97000
+      },
+      {
+        "age": 47,
+        "pay": 97000
+      },
+      {
+        "age": 52,
+        "pay": 102400
+      },
+      {
+        "age": 57,
+        "pay": 103500
+      },
+      {
+        "age": 62,
+        "pay": 105600
+      }
+    ],
+    "rnAssociate": [
+      {
+        "age": 23,
+        "pay": 66900
+      },
+      {
+        "age": 27,
+        "pay": 77100
+      },
+      {
+        "age": 32,
+        "pay": 82300
+      },
+      {
+        "age": 37,
+        "pay": 87400
+      },
+      {
+        "age": 42,
+        "pay": 92600
+      },
+      {
+        "age": 47,
+        "pay": 92600
+      },
+      {
+        "age": 52,
+        "pay": 97700
+      },
+      {
+        "age": 57,
+        "pay": 98700
+      },
+      {
+        "age": 62,
+        "pay": 100800
+      }
+    ],
+    "electrician": [
+      {
+        "age": 27,
+        "pay": 57100
+      },
+      {
+        "age": 32,
+        "pay": 64700
+      },
+      {
+        "age": 37,
+        "pay": 70100
+      },
+      {
+        "age": 42,
+        "pay": 80800
+      },
+      {
+        "age": 47,
+        "pay": 76500
+      },
+      {
+        "age": 52,
+        "pay": 84100
+      },
+      {
+        "age": 57,
+        "pay": 75500
+      },
+      {
+        "age": 62,
+        "pay": 80800
+      }
+    ],
+    "bachelorsNotRn": [
+      {
+        "age": 23,
+        "pay": 51700
+      },
+      {
+        "age": 27,
+        "pay": 67900
+      },
+      {
+        "age": 32,
+        "pay": 79800
+      },
+      {
+        "age": 37,
+        "pay": 88500
+      },
+      {
+        "age": 42,
+        "pay": 95900
+      },
+      {
+        "age": 47,
+        "pay": 97000
+      },
+      {
+        "age": 52,
+        "pay": 99200
+      },
+      {
+        "age": 57,
+        "pay": 97000
+      },
+      {
+        "age": 62,
+        "pay": 95900
+      }
+    ],
+    "highSchool": [
+      {
+        "age": 19,
+        "pay": 32300
+      },
+      {
+        "age": 23,
+        "pay": 37700
+      },
+      {
+        "age": 27,
+        "pay": 43100
+      },
+      {
+        "age": 32,
+        "pay": 47400
+      },
+      {
+        "age": 37,
+        "pay": 52800
+      },
+      {
+        "age": 42,
+        "pay": 53900
+      },
+      {
+        "age": 47,
+        "pay": 53900
+      },
+      {
+        "age": 52,
+        "pay": 53900
+      },
+      {
+        "age": 57,
+        "pay": 53900
+      },
+      {
+        "age": 62,
+        "pay": 53900
+      }
+    ],
+    "apprentice": 37700,
+    "undergraduate": 8200
+  },
+  "cps": {
+    "annual": [
+      {
+        "year": 1979,
+        "months": 12,
+        "rn": 265.7,
+        "rnN": 1736,
+        "rnUnemployed": 1.92,
+        "rnUnemployedSe": 0.27,
+        "electrician": 348.7,
+        "electricianN": 1124,
+        "electricianUnemployed": 3.37,
+        "electricianUnemployedSe": 0.49,
+        "all": 239.9,
+        "allN": 141288,
+        "allUnemployed": 5.9,
+        "allUnemployedSe": 0.05,
+        "bachelors": 323.7,
+        "bachelorsN": 17386,
+        "bachelorsUnemployed": 2.51,
+        "bachelorsUnemployedSe": 0.1,
+        "rnToBachelors": 0.821,
+        "electricianToBachelors": 1.077,
+        "electricianToAll": 1.454
+      },
+      {
+        "year": 1980,
+        "months": 12,
+        "rn": 294.0,
+        "rnN": 2112,
+        "rnUnemployed": 1.88,
+        "rnUnemployedSe": 0.24,
+        "electrician": 381.9,
+        "electricianN": 1340,
+        "electricianUnemployed": 4.84,
+        "electricianUnemployedSe": 0.54,
+        "all": 261.2,
+        "allN": 163007,
+        "allUnemployed": 7.21,
+        "allUnemployedSe": 0.05,
+        "bachelors": 355.2,
+        "bachelorsN": 20935,
+        "bachelorsUnemployed": 2.53,
+        "bachelorsUnemployedSe": 0.09,
+        "rnToBachelors": 0.828,
+        "electricianToBachelors": 1.075,
+        "electricianToAll": 1.462
+      },
+      {
+        "year": 1981,
+        "months": 12,
+        "rn": 326.5,
+        "rnN": 1995,
+        "rnUnemployed": 1.57,
+        "rnUnemployedSe": 0.23,
+        "electrician": 398.9,
+        "electricianN": 1303,
+        "electricianUnemployed": 4.51,
+        "electricianUnemployedSe": 0.53,
+        "all": 282.7,
+        "allN": 152191,
+        "allUnemployed": 7.76,
+        "allUnemployedSe": 0.06,
+        "bachelors": 388.4,
+        "bachelorsN": 20073,
+        "bachelorsUnemployed": 2.82,
+        "bachelorsUnemployedSe": 0.1,
+        "rnToBachelors": 0.841,
+        "electricianToBachelors": 1.027,
+        "electricianToAll": 1.411
+      },
+      {
+        "year": 1982,
+        "months": 12,
+        "rn": 360.3,
+        "rnN": 1917,
+        "rnUnemployed": 2.0,
+        "rnUnemployedSe": 0.26,
+        "electrician": 416.5,
+        "electricianN": 1106,
+        "electricianUnemployed": 8.43,
+        "electricianUnemployedSe": 0.75,
+        "all": 301.6,
+        "allN": 140987,
+        "allUnemployed": 9.78,
+        "allUnemployedSe": 0.06,
+        "bachelors": 413.9,
+        "bachelorsN": 19836,
+        "bachelorsUnemployed": 3.55,
+        "bachelorsUnemployedSe": 0.11,
+        "rnToBachelors": 0.871,
+        "electricianToBachelors": 1.006,
+        "electricianToAll": 1.381
+      },
+      {
+        "year": 1983,
+        "months": 12,
+        "rn": 396.1,
+        "rnN": 1857,
+        "rnUnemployed": 1.57,
+        "rnUnemployedSe": 0.24,
+        "electrician": 419.6,
+        "electricianN": 1062,
+        "electricianUnemployed": 11.47,
+        "electricianUnemployedSe": 0.86,
+        "all": 312.1,
+        "allN": 138944,
+        "allUnemployed": 9.77,
+        "allUnemployedSe": 0.06,
+        "bachelors": 429.7,
+        "bachelorsN": 20121,
+        "bachelorsUnemployed": 3.68,
+        "bachelorsUnemployedSe": 0.11,
+        "rnToBachelors": 0.922,
+        "electricianToBachelors": 0.976,
+        "electricianToAll": 1.344
+      },
+      {
+        "year": 1984,
+        "months": 12,
+        "rn": 412.0,
+        "rnN": 1885,
+        "rnUnemployed": 2.0,
+        "rnUnemployedSe": 0.26,
+        "electrician": 436.1,
+        "electricianN": 1064,
+        "electricianUnemployed": 6.89,
+        "electricianUnemployedSe": 0.7,
+        "all": 324.0,
+        "allN": 142716,
+        "allUnemployed": 7.63,
+        "allUnemployedSe": 0.06,
+        "bachelors": 459.4,
+        "bachelorsN": 20891,
+        "bachelorsUnemployed": 2.95,
+        "bachelorsUnemployedSe": 0.1,
+        "rnToBachelors": 0.897,
+        "electricianToBachelors": 0.949,
+        "electricianToAll": 1.346
+      },
+      {
+        "year": 1985,
+        "months": 12,
+        "rn": 432.4,
+        "rnN": 1951,
+        "rnUnemployed": 1.86,
+        "rnUnemployedSe": 0.25,
+        "electrician": 453.8,
+        "electricianN": 1055,
+        "electricianUnemployed": 6.13,
+        "electricianUnemployedSe": 0.67,
+        "all": 341.7,
+        "allN": 145902,
+        "allUnemployed": 7.34,
+        "allUnemployedSe": 0.06,
+        "bachelors": 483.9,
+        "bachelorsN": 21979,
+        "bachelorsUnemployed": 2.69,
+        "bachelorsUnemployedSe": 0.09,
+        "rnToBachelors": 0.894,
+        "electricianToBachelors": 0.938,
+        "electricianToAll": 1.328
+      },
+      {
+        "year": 1986,
+        "months": 12,
+        "rn": 461.5,
+        "rnN": 2028,
+        "rnUnemployed": 1.58,
+        "rnUnemployedSe": 0.23,
+        "electrician": 469.4,
+        "electricianN": 1014,
+        "electricianUnemployed": 6.79,
+        "electricianUnemployedSe": 0.71,
+        "all": 356.5,
+        "allN": 144414,
+        "allUnemployed": 7.09,
+        "allUnemployedSe": 0.05,
+        "bachelors": 500.5,
+        "bachelorsN": 22279,
+        "bachelorsUnemployed": 2.61,
+        "bachelorsUnemployedSe": 0.09,
+        "rnToBachelors": 0.922,
+        "electricianToBachelors": 0.938,
+        "electricianToAll": 1.317
+      },
+      {
+        "year": 1987,
+        "months": 12,
+        "rn": 481.4,
+        "rnN": 2049,
+        "rnUnemployed": 0.95,
+        "rnUnemployedSe": 0.18,
+        "electrician": 469.5,
+        "electricianN": 1044,
+        "electricianUnemployed": 5.95,
+        "electricianUnemployedSe": 0.67,
+        "all": 371.2,
+        "allN": 145802,
+        "allUnemployed": 6.24,
+        "allUnemployedSe": 0.05,
+        "bachelors": 517.3,
+        "bachelorsN": 22710,
+        "bachelorsUnemployed": 2.59,
+        "bachelorsUnemployedSe": 0.09,
+        "rnToBachelors": 0.931,
+        "electricianToBachelors": 0.908,
+        "electricianToAll": 1.265
+      },
+      {
+        "year": 1988,
+        "months": 12,
+        "rn": 517.2,
+        "rnN": 1889,
+        "rnUnemployed": 1.29,
+        "rnUnemployedSe": 0.21,
+        "electrician": 475.7,
+        "electricianN": 1042,
+        "electricianUnemployed": 4.18,
+        "electricianUnemployedSe": 0.57,
+        "all": 383.3,
+        "allN": 140047,
+        "allUnemployed": 5.59,
+        "allUnemployedSe": 0.05,
+        "bachelors": 538.2,
+        "bachelorsN": 22024,
+        "bachelorsUnemployed": 2.33,
+        "bachelorsUnemployedSe": 0.09,
+        "rnToBachelors": 0.961,
+        "electricianToBachelors": 0.884,
+        "electricianToAll": 1.241
+      },
+      {
+        "year": 1989,
+        "months": 12,
+        "rn": 569.8,
+        "rnN": 1948,
+        "rnUnemployed": 1.43,
+        "rnUnemployedSe": 0.22,
+        "electrician": 493.6,
+        "electricianN": 1052,
+        "electricianUnemployed": 4.23,
+        "electricianUnemployedSe": 0.57,
+        "all": 399.4,
+        "allN": 142983,
+        "allUnemployed": 5.33,
+        "allUnemployedSe": 0.05,
+        "bachelors": 573.8,
+        "bachelorsN": 22604,
+        "bachelorsUnemployed": 2.44,
+        "bachelorsUnemployedSe": 0.09,
+        "rnToBachelors": 0.993,
+        "electricianToBachelors": 0.86,
+        "electricianToAll": 1.236
+      },
+      {
+        "year": 1990,
+        "months": 12,
+        "rn": 608.6,
+        "rnN": 2160,
+        "rnUnemployed": 1.06,
+        "rnUnemployedSe": 0.18,
+        "electrician": 522.3,
+        "electricianN": 1095,
+        "electricianUnemployed": 6.54,
+        "electricianUnemployedSe": 0.68,
+        "all": 412.6,
+        "allN": 150343,
+        "allUnemployed": 5.62,
+        "allUnemployedSe": 0.05,
+        "bachelors": 600.7,
+        "bachelorsN": 24451,
+        "bachelorsUnemployed": 2.55,
+        "bachelorsUnemployedSe": 0.09,
+        "rnToBachelors": 1.013,
+        "electricianToBachelors": 0.869,
+        "electricianToAll": 1.266
+      },
+      {
+        "year": 1991,
+        "months": 12,
+        "rn": 635.3,
+        "rnN": 2147,
+        "rnUnemployed": 1.39,
+        "rnUnemployedSe": 0.21,
+        "electrician": 535.8,
+        "electricianN": 1027,
+        "electricianUnemployed": 9.55,
+        "electricianUnemployedSe": 0.82,
+        "all": 426.1,
+        "allN": 144835,
+        "allUnemployed": 6.81,
+        "allUnemployedSe": 0.05,
+        "bachelors": 614.3,
+        "bachelorsN": 24406,
+        "bachelorsUnemployed": 3.07,
+        "bachelorsUnemployedSe": 0.09,
+        "rnToBachelors": 1.034,
+        "electricianToBachelors": 0.872,
+        "electricianToAll": 1.257
+      },
+      {
+        "year": 1992,
+        "months": 12,
+        "rn": 662.4,
+        "rnN": 2230,
+        "rnUnemployed": 1.15,
+        "rnUnemployedSe": 0.19,
+        "electrician": 548.1,
+        "electricianN": 977,
+        "electricianUnemployed": 10.62,
+        "electricianUnemployedSe": 0.87,
+        "all": 440.9,
+        "allN": 142502,
+        "allUnemployed": 7.51,
+        "allUnemployedSe": 0.06,
+        "bachelors": 639.0,
+        "bachelorsN": 23017,
+        "bachelorsUnemployed": 3.46,
+        "bachelorsUnemployedSe": 0.1,
+        "rnToBachelors": 1.037,
+        "electricianToBachelors": 0.858,
+        "electricianToAll": 1.243
+      },
+      {
+        "year": 1993,
+        "months": 12,
+        "rn": 687.6,
+        "rnN": 2287,
+        "rnUnemployed": 1.51,
+        "rnUnemployedSe": 0.21,
+        "electrician": 547.1,
+        "electricianN": 896,
+        "electricianUnemployed": 8.89,
+        "electricianUnemployedSe": 0.84,
+        "all": 459.1,
+        "allN": 140535,
+        "allUnemployed": 7.04,
+        "allUnemployedSe": 0.06,
+        "bachelors": 659.6,
+        "bachelorsN": 23147,
+        "bachelorsUnemployed": 3.22,
+        "bachelorsUnemployedSe": 0.1,
+        "rnToBachelors": 1.042,
+        "electricianToBachelors": 0.829,
+        "electricianToAll": 1.192
+      },
+      {
+        "year": 1994,
+        "months": 12,
+        "rn": 682.3,
+        "rnN": 2303,
+        "rnUnemployed": 1.67,
+        "rnUnemployedSe": 0.22,
+        "electrician": 575.1,
+        "electricianN": 860,
+        "electricianUnemployed": 6.63,
+        "electricianUnemployedSe": 0.75,
+        "all": 468.1,
+        "allN": 137282,
+        "allUnemployed": 6.03,
+        "allUnemployedSe": 0.05,
+        "bachelors": 670.7,
+        "bachelorsN": 23302,
+        "bachelorsUnemployed": 2.97,
+        "bachelorsUnemployedSe": 0.1,
+        "rnToBachelors": 1.017,
+        "electricianToBachelors": 0.857,
+        "electricianToAll": 1.229
+      },
+      {
+        "year": 1995,
+        "months": 12,
+        "rn": 696.4,
+        "rnN": 2238,
+        "rnUnemployed": 1.46,
+        "rnUnemployedSe": 0.21,
+        "electrician": 596.2,
+        "electricianN": 931,
+        "electricianUnemployed": 6.28,
+        "electricianUnemployedSe": 0.71,
+        "all": 480.0,
+        "allN": 137533,
+        "allUnemployed": 5.53,
+        "allUnemployedSe": 0.05,
+        "bachelors": 687.0,
+        "bachelorsN": 23875,
+        "bachelorsUnemployed": 2.63,
+        "bachelorsUnemployedSe": 0.09,
+        "rnToBachelors": 1.014,
+        "electricianToBachelors": 0.868,
+        "electricianToAll": 1.242
+      },
+      {
+        "year": 1996,
+        "months": 12,
+        "rn": 697.7,
+        "rnN": 2022,
+        "rnUnemployed": 1.48,
+        "rnUnemployedSe": 0.22,
+        "electrician": 611.4,
+        "electricianN": 870,
+        "electricianUnemployed": 3.85,
+        "electricianUnemployedSe": 0.59,
+        "all": 491.3,
+        "allN": 122903,
+        "allUnemployed": 5.31,
+        "allUnemployedSe": 0.05,
+        "bachelors": 698.8,
+        "bachelorsN": 21605,
+        "bachelorsUnemployed": 2.34,
+        "bachelorsUnemployedSe": 0.09,
+        "rnToBachelors": 0.998,
+        "electricianToBachelors": 0.875,
+        "electricianToAll": 1.244
+      },
+      {
+        "year": 1997,
+        "months": 12,
+        "rn": 709.8,
+        "rnN": 2059,
+        "rnUnemployed": 1.7,
+        "rnUnemployedSe": 0.24,
+        "electrician": 625.2,
+        "electricianN": 904,
+        "electricianUnemployed": 3.82,
+        "electricianUnemployedSe": 0.58,
+        "all": 504.3,
+        "allN": 125806,
+        "allUnemployed": 4.9,
+        "allUnemployedSe": 0.05,
+        "bachelors": 726.0,
+        "bachelorsN": 22581,
+        "bachelorsUnemployed": 2.09,
+        "bachelorsUnemployedSe": 0.08,
+        "rnToBachelors": 0.978,
+        "electricianToBachelors": 0.861,
+        "electricianToAll": 1.24
+      },
+      {
+        "year": 1998,
+        "months": 12,
+        "rn": 738.9,
+        "rnN": 2111,
+        "rnUnemployed": 1.54,
+        "rnUnemployedSe": 0.23,
+        "electrician": 644.3,
+        "electricianN": 929,
+        "electricianUnemployed": 3.06,
+        "electricianUnemployedSe": 0.52,
+        "all": 523.5,
+        "allN": 127829,
+        "allUnemployed": 4.45,
+        "allUnemployedSe": 0.05,
+        "bachelors": 754.2,
+        "bachelorsN": 23171,
+        "bachelorsUnemployed": 2.0,
+        "bachelorsUnemployedSe": 0.08,
+        "rnToBachelors": 0.98,
+        "electricianToBachelors": 0.854,
+        "electricianToAll": 1.231
+      },
+      {
+        "year": 1999,
+        "months": 12,
+        "rn": 751.1,
+        "rnN": 2168,
+        "rnUnemployed": 0.82,
+        "rnUnemployedSe": 0.16,
+        "electrician": 646.7,
+        "electricianN": 993,
+        "electricianUnemployed": 2.87,
+        "electricianUnemployedSe": 0.49,
+        "all": 550.3,
+        "allN": 130053,
+        "allUnemployed": 4.12,
+        "allUnemployedSe": 0.05,
+        "bachelors": 788.7,
+        "bachelorsN": 23816,
+        "bachelorsUnemployed": 1.97,
+        "bachelorsUnemployedSe": 0.08,
+        "rnToBachelors": 0.952,
+        "electricianToBachelors": 0.82,
+        "electricianToAll": 1.175
+      },
+      {
+        "year": 2000,
+        "months": 12,
+        "rn": 780.4,
+        "rnN": 2264,
+        "rnUnemployed": 1.1,
+        "rnUnemployedSe": 0.19,
+        "electrician": 688.1,
+        "electricianN": 1088,
+        "electricianUnemployed": 2.7,
+        "electricianUnemployedSe": 0.46,
+        "all": 575.8,
+        "allN": 132700,
+        "allUnemployed": 3.88,
+        "allUnemployedSe": 0.04,
+        "bachelors": 832.4,
+        "bachelorsN": 24280,
+        "bachelorsUnemployed": 1.76,
+        "bachelorsUnemployedSe": 0.07,
+        "rnToBachelors": 0.938,
+        "electricianToBachelors": 0.827,
+        "electricianToAll": 1.195
+      },
+      {
+        "year": 2001,
+        "months": 12,
+        "rn": 812.7,
+        "rnN": 2638,
+        "rnUnemployed": 1.36,
+        "rnUnemployedSe": 0.19,
+        "electrician": 716.4,
+        "electricianN": 1189,
+        "electricianUnemployed": 3.94,
+        "electricianUnemployedSe": 0.52,
+        "all": 595.9,
+        "allN": 140732,
+        "allUnemployed": 4.56,
+        "allUnemployedSe": 0.05,
+        "bachelors": 859.4,
+        "bachelorsN": 26069,
+        "bachelorsUnemployed": 2.42,
+        "bachelorsUnemployedSe": 0.08,
+        "rnToBachelors": 0.946,
+        "electricianToBachelors": 0.834,
+        "electricianToAll": 1.202
+      },
+      {
+        "year": 2002,
+        "months": 12,
+        "rn": 870.3,
+        "rnN": 2834,
+        "rnUnemployed": 1.21,
+        "rnUnemployedSe": 0.18,
+        "electrician": 728.2,
+        "electricianN": 1204,
+        "electricianUnemployed": 6.34,
+        "electricianUnemployedSe": 0.63,
+        "all": 609.4,
+        "allN": 150083,
+        "allUnemployed": 5.7,
+        "allUnemployedSe": 0.05,
+        "bachelors": 877.4,
+        "bachelorsN": 28925,
+        "bachelorsUnemployed": 3.18,
+        "bachelorsUnemployedSe": 0.09,
+        "rnToBachelors": 0.992,
+        "electricianToBachelors": 0.83,
+        "electricianToAll": 1.195
+      },
+      {
+        "year": 2003,
+        "months": 12,
+        "rn": 899.8,
+        "rnN": 2736,
+        "rnUnemployed": 0.77,
+        "rnUnemployedSe": 0.14,
+        "electrician": 748.7,
+        "electricianN": 996,
+        "electricianUnemployed": 7.99,
+        "electricianUnemployedSe": 0.78,
+        "all": 620.3,
+        "allN": 147227,
+        "allUnemployed": 5.84,
+        "allUnemployedSe": 0.05,
+        "bachelors": 900.8,
+        "bachelorsN": 28565,
+        "bachelorsUnemployed": 3.26,
+        "bachelorsUnemployedSe": 0.09,
+        "rnToBachelors": 0.999,
+        "electricianToBachelors": 0.831,
+        "electricianToAll": 1.207
+      },
+      {
+        "year": 2004,
+        "months": 12,
+        "rn": 903.9,
+        "rnN": 2640,
+        "rnUnemployed": 1.16,
+        "rnUnemployedSe": 0.18,
+        "electrician": 719.8,
+        "electricianN": 983,
+        "electricianUnemployed": 7.31,
+        "electricianUnemployedSe": 0.75,
+        "all": 638.7,
+        "allN": 144691,
+        "allUnemployed": 5.4,
+        "allUnemployedSe": 0.05,
+        "bachelors": 916.8,
+        "bachelorsN": 28203,
+        "bachelorsUnemployed": 2.89,
+        "bachelorsUnemployedSe": 0.09,
+        "rnToBachelors": 0.986,
+        "electricianToBachelors": 0.785,
+        "electricianToAll": 1.127
+      },
+      {
+        "year": 2005,
+        "months": 12,
+        "rn": 935.0,
+        "rnN": 2654,
+        "rnUnemployed": 0.94,
+        "rnUnemployedSe": 0.16,
+        "electrician": 713.4,
+        "electricianN": 1057,
+        "electricianUnemployed": 5.11,
+        "electricianUnemployedSe": 0.61,
+        "all": 651.7,
+        "allN": 146271,
+        "allUnemployed": 4.94,
+        "allUnemployedSe": 0.05,
+        "bachelors": 938.6,
+        "bachelorsN": 28530,
+        "bachelorsUnemployed": 2.63,
+        "bachelorsUnemployedSe": 0.08,
+        "rnToBachelors": 0.996,
+        "electricianToBachelors": 0.76,
+        "electricianToAll": 1.095
+      },
+      {
+        "year": 2006,
+        "months": 12,
+        "rn": 979.3,
+        "rnN": 2667,
+        "rnUnemployed": 0.79,
+        "rnUnemployedSe": 0.15,
+        "electrician": 751.6,
+        "electricianN": 1093,
+        "electricianUnemployed": 5.01,
+        "electricianUnemployedSe": 0.6,
+        "all": 671.5,
+        "allN": 146687,
+        "allUnemployed": 4.43,
+        "allUnemployedSe": 0.04,
+        "bachelors": 962.9,
+        "bachelorsN": 28746,
+        "bachelorsUnemployed": 2.26,
+        "bachelorsUnemployedSe": 0.08,
+        "rnToBachelors": 1.017,
+        "electricianToBachelors": 0.781,
+        "electricianToAll": 1.119
+      },
+      {
+        "year": 2007,
+        "months": 12,
+        "rn": 985.0,
+        "rnN": 2748,
+        "rnUnemployed": 0.97,
+        "rnUnemployedSe": 0.16,
+        "electrician": 806.4,
+        "electricianN": 1035,
+        "electricianUnemployed": 3.58,
+        "electricianUnemployedSe": 0.52,
+        "all": 696.2,
+        "allN": 145406,
+        "allUnemployed": 4.48,
+        "allUnemployedSe": 0.05,
+        "bachelors": 989.3,
+        "bachelorsN": 29601,
+        "bachelorsUnemployed": 2.16,
+        "bachelorsUnemployedSe": 0.07,
+        "rnToBachelors": 0.996,
+        "electricianToBachelors": 0.815,
+        "electricianToAll": 1.158
+      },
+      {
+        "year": 2008,
+        "months": 12,
+        "rn": 1023.2,
+        "rnN": 2915,
+        "rnUnemployed": 1.19,
+        "rnUnemployedSe": 0.17,
+        "electrician": 807.9,
+        "electricianN": 991,
+        "electricianUnemployed": 5.29,
+        "electricianUnemployedSe": 0.64,
+        "all": 722.7,
+        "allN": 143312,
+        "allUnemployed": 5.59,
+        "allUnemployedSe": 0.05,
+        "bachelors": 1012.8,
+        "bachelorsN": 29729,
+        "bachelorsUnemployed": 2.75,
+        "bachelorsUnemployedSe": 0.08,
+        "rnToBachelors": 1.01,
+        "electricianToBachelors": 0.798,
+        "electricianToAll": 1.118
+      },
+      {
+        "year": 2009,
+        "months": 12,
+        "rn": 1038.9,
+        "rnN": 2988,
+        "rnUnemployed": 2.35,
+        "rnUnemployedSe": 0.24,
+        "electrician": 859.5,
+        "electricianN": 874,
+        "electricianUnemployed": 14.6,
+        "electricianUnemployedSe": 1.01,
+        "all": 740.7,
+        "allN": 135602,
+        "allUnemployed": 9.12,
+        "allUnemployedSe": 0.06,
+        "bachelors": 1026.6,
+        "bachelorsN": 29086,
+        "bachelorsUnemployed": 5.2,
+        "bachelorsUnemployedSe": 0.11,
+        "rnToBachelors": 1.012,
+        "electricianToBachelors": 0.837,
+        "electricianToAll": 1.16
+      },
+      {
+        "year": 2010,
+        "months": 12,
+        "rn": 1056.2,
+        "rnN": 3000,
+        "rnUnemployed": 2.16,
+        "rnUnemployedSe": 0.23,
+        "electrician": 890.8,
+        "electricianN": 765,
+        "electricianUnemployed": 19.14,
+        "electricianUnemployedSe": 1.16,
+        "all": 747.9,
+        "allN": 134126,
+        "allUnemployed": 9.48,
+        "allUnemployedSe": 0.06,
+        "bachelors": 1038.9,
+        "bachelorsN": 29469,
+        "bachelorsUnemployed": 5.38,
+        "bachelorsUnemployedSe": 0.11,
+        "rnToBachelors": 1.017,
+        "electricianToBachelors": 0.857,
+        "electricianToAll": 1.191
+      },
+      {
+        "year": 2011,
+        "months": 12,
+        "rn": 1038.5,
+        "rnN": 2893,
+        "rnUnemployed": 2.12,
+        "rnUnemployedSe": 0.23,
+        "electrician": 857.1,
+        "electricianN": 760,
+        "electricianUnemployed": 13.32,
+        "electricianUnemployedSe": 1.05,
+        "all": 756.9,
+        "allN": 133146,
+        "allUnemployed": 8.78,
+        "allUnemployedSe": 0.06,
+        "bachelors": 1054.4,
+        "bachelorsN": 29463,
+        "bachelorsUnemployed": 4.92,
+        "bachelorsUnemployedSe": 0.11,
+        "rnToBachelors": 0.985,
+        "electricianToBachelors": 0.813,
+        "electricianToAll": 1.132
+      },
+      {
+        "year": 2012,
+        "months": 12,
+        "rn": 1097.6,
+        "rnN": 2875,
+        "rnUnemployed": 2.07,
+        "rnUnemployedSe": 0.23,
+        "electrician": 933.0,
+        "electricianN": 780,
+        "electricianUnemployed": 11.28,
+        "electricianUnemployedSe": 0.99,
+        "all": 768.8,
+        "allN": 133590,
+        "allUnemployed": 7.89,
+        "allUnemployedSe": 0.06,
+        "bachelors": 1066.6,
+        "bachelorsN": 30237,
+        "bachelorsUnemployed": 4.43,
+        "bachelorsUnemployedSe": 0.1,
+        "rnToBachelors": 1.029,
+        "electricianToBachelors": 0.875,
+        "electricianToAll": 1.214
+      },
+      {
+        "year": 2013,
+        "months": 12,
+        "rn": 1100.4,
+        "rnN": 2935,
+        "rnUnemployed": 2.07,
+        "rnUnemployedSe": 0.23,
+        "electrician": 950.1,
+        "electricianN": 844,
+        "electricianUnemployed": 9.08,
+        "electricianUnemployedSe": 0.88,
+        "all": 776.6,
+        "allN": 133942,
+        "allUnemployed": 7.24,
+        "allUnemployedSe": 0.06,
+        "bachelors": 1108.2,
+        "bachelorsN": 30755,
+        "bachelorsUnemployed": 4.03,
+        "bachelorsUnemployedSe": 0.1,
+        "rnToBachelors": 0.993,
+        "electricianToBachelors": 0.857,
+        "electricianToAll": 1.223
+      },
+      {
+        "year": 2014,
+        "months": 12,
+        "rn": 1090.9,
+        "rnN": 2991,
+        "rnUnemployed": 2.0,
+        "rnUnemployedSe": 0.22,
+        "electrician": 884.3,
+        "electricianN": 834,
+        "electricianUnemployed": 7.07,
+        "electricianUnemployedSe": 0.79,
+        "all": 792.3,
+        "allN": 135593,
+        "allUnemployed": 5.99,
+        "allUnemployedSe": 0.05,
+        "bachelors": 1101.6,
+        "bachelorsN": 30972,
+        "bachelorsUnemployed": 3.42,
+        "bachelorsUnemployedSe": 0.09,
+        "rnToBachelors": 0.99,
+        "electricianToBachelors": 0.803,
+        "electricianToAll": 1.116
+      },
+      {
+        "year": 2015,
+        "months": 12,
+        "rn": 1116.1,
+        "rnN": 3041,
+        "rnUnemployed": 1.64,
+        "rnUnemployedSe": 0.2,
+        "electrician": 887.5,
+        "electricianN": 853,
+        "electricianUnemployed": 5.8,
+        "electricianUnemployedSe": 0.72,
+        "all": 809.6,
+        "allN": 135035,
+        "allUnemployed": 5.13,
+        "allUnemployedSe": 0.05,
+        "bachelors": 1137.8,
+        "bachelorsN": 31066,
+        "bachelorsUnemployed": 2.78,
+        "bachelorsUnemployedSe": 0.08,
+        "rnToBachelors": 0.981,
+        "electricianToBachelors": 0.78,
+        "electricianToAll": 1.096
+      },
+      {
+        "year": 2016,
+        "months": 12,
+        "rn": 1155.1,
+        "rnN": 3185,
+        "rnUnemployed": 0.97,
+        "rnUnemployedSe": 0.16,
+        "electrician": 949.2,
+        "electricianN": 895,
+        "electricianUnemployed": 5.38,
+        "electricianUnemployedSe": 0.68,
+        "all": 833.8,
+        "allN": 135338,
+        "allUnemployed": 4.77,
+        "allUnemployedSe": 0.05,
+        "bachelors": 1157.2,
+        "bachelorsN": 31111,
+        "bachelorsUnemployed": 2.6,
+        "bachelorsUnemployedSe": 0.08,
+        "rnToBachelors": 0.998,
+        "electricianToBachelors": 0.82,
+        "electricianToAll": 1.138
+      },
+      {
+        "year": 2017,
+        "months": 12,
+        "rn": 1149.9,
+        "rnN": 3115,
+        "rnUnemployed": 1.15,
+        "rnUnemployedSe": 0.17,
+        "electrician": 981.2,
+        "electricianN": 916,
+        "electricianUnemployed": 3.28,
+        "electricianUnemployedSe": 0.55,
+        "all": 860.8,
+        "allN": 134463,
+        "allUnemployed": 4.24,
+        "allUnemployedSe": 0.05,
+        "bachelors": 1173.3,
+        "bachelorsN": 31562,
+        "bachelorsUnemployed": 2.44,
+        "bachelorsUnemployedSe": 0.08,
+        "rnToBachelors": 0.98,
+        "electricianToBachelors": 0.836,
+        "electricianToAll": 1.14
+      },
+      {
+        "year": 2018,
+        "months": 12,
+        "rn": 1167.1,
+        "rnN": 3077,
+        "rnUnemployed": 1.37,
+        "rnUnemployedSe": 0.19,
+        "electrician": 966.3,
+        "electricianN": 912,
+        "electricianUnemployed": 4.12,
+        "electricianUnemployedSe": 0.6,
+        "all": 886.5,
+        "allN": 131889,
+        "allUnemployed": 3.79,
+        "allUnemployedSe": 0.04,
+        "bachelors": 1197.0,
+        "bachelorsN": 31629,
+        "bachelorsUnemployed": 2.16,
+        "bachelorsUnemployedSe": 0.07,
+        "rnToBachelors": 0.975,
+        "electricianToBachelors": 0.807,
+        "electricianToAll": 1.09
+      },
+      {
+        "year": 2019,
+        "months": 12,
+        "rn": 1224.1,
+        "rnN": 3023,
+        "rnUnemployed": 1.22,
+        "rnUnemployedSe": 0.18,
+        "electrician": 1012.3,
+        "electricianN": 897,
+        "electricianUnemployed": 2.58,
+        "electricianUnemployedSe": 0.49,
+        "all": 917.3,
+        "allN": 128340,
+        "allUnemployed": 3.54,
+        "allUnemployedSe": 0.04,
+        "bachelors": 1247.5,
+        "bachelorsN": 30736,
+        "bachelorsUnemployed": 2.23,
+        "bachelorsUnemployedSe": 0.07,
+        "rnToBachelors": 0.981,
+        "electricianToBachelors": 0.811,
+        "electricianToAll": 1.104
+      },
+      {
+        "year": 2020,
+        "months": 12,
+        "rn": 1264.4,
+        "rnN": 2831,
+        "rnUnemployed": 1.8,
+        "rnUnemployedSe": 0.22,
+        "electrician": 1023.5,
+        "electricianN": 746,
+        "electricianUnemployed": 7.58,
+        "electricianUnemployedSe": 0.86,
+        "all": 984.4,
+        "allN": 111701,
+        "allUnemployed": 8.06,
+        "allUnemployedSe": 0.07,
+        "bachelors": 1307.0,
+        "bachelorsN": 28121,
+        "bachelorsUnemployed": 5.45,
+        "bachelorsUnemployedSe": 0.12,
+        "rnToBachelors": 0.967,
+        "electricianToBachelors": 0.783,
+        "electricianToAll": 1.04
+      },
+      {
+        "year": 2021,
+        "months": 12,
+        "rn": 1305.4,
+        "rnN": 2697,
+        "rnUnemployed": 1.73,
+        "rnUnemployedSe": 0.23,
+        "electrician": 1061.0,
+        "electricianN": 726,
+        "electricianUnemployed": 4.28,
+        "electricianUnemployedSe": 0.68,
+        "all": 998.9,
+        "allN": 112478,
+        "allUnemployed": 5.19,
+        "allUnemployedSe": 0.06,
+        "bachelors": 1334.7,
+        "bachelorsN": 28166,
+        "bachelorsUnemployed": 3.39,
+        "bachelorsUnemployedSe": 0.09,
+        "rnToBachelors": 0.978,
+        "electricianToBachelors": 0.795,
+        "electricianToAll": 1.062
+      },
+      {
+        "year": 2022,
+        "months": 12,
+        "rn": 1395.5,
+        "rnN": 2585,
+        "rnUnemployed": 0.98,
+        "rnUnemployedSe": 0.17,
+        "electrician": 1117.1,
+        "electricianN": 740,
+        "electricianUnemployed": 3.61,
+        "electricianUnemployedSe": 0.63,
+        "all": 1059.4,
+        "allN": 108847,
+        "allUnemployed": 3.55,
+        "allUnemployedSe": 0.05,
+        "bachelors": 1431.6,
+        "bachelorsN": 27581,
+        "bachelorsUnemployed": 2.25,
+        "bachelorsUnemployedSe": 0.08,
+        "rnToBachelors": 0.975,
+        "electricianToBachelors": 0.78,
+        "electricianToAll": 1.054
+      },
+      {
+        "year": 2023,
+        "months": 12,
+        "rn": 1445.3,
+        "rnN": 2476,
+        "rnUnemployed": 1.38,
+        "rnUnemployedSe": 0.21,
+        "electrician": 1195.0,
+        "electricianN": 744,
+        "electricianUnemployed": 2.34,
+        "electricianUnemployedSe": 0.51,
+        "all": 1117.7,
+        "allN": 105066,
+        "allUnemployed": 3.46,
+        "allUnemployedSe": 0.05,
+        "bachelors": 1493.9,
+        "bachelorsN": 26531,
+        "bachelorsUnemployed": 2.19,
+        "bachelorsUnemployedSe": 0.08,
+        "rnToBachelors": 0.967,
+        "electricianToBachelors": 0.8,
+        "electricianToAll": 1.069
+      },
+      {
+        "year": 2024,
+        "months": 12,
+        "rn": 1508.0,
+        "rnN": 2579,
+        "rnUnemployed": 1.43,
+        "rnUnemployedSe": 0.21,
+        "electrician": 1214.1,
+        "electricianN": 785,
+        "electricianUnemployed": 2.86,
+        "electricianUnemployedSe": 0.55,
+        "all": 1159.6,
+        "allN": 104200,
+        "allUnemployed": 3.95,
+        "allUnemployedSe": 0.05,
+        "bachelors": 1544.3,
+        "bachelorsN": 26731,
+        "bachelorsUnemployed": 2.56,
+        "bachelorsUnemployedSe": 0.08,
+        "rnToBachelors": 0.976,
+        "electricianToBachelors": 0.786,
+        "electricianToAll": 1.047
+      },
+      {
+        "year": 2025,
+        "months": 11,
+        "rn": 1565.4,
+        "rnN": 2208,
+        "rnUnemployed": 1.2,
+        "electrician": 1378.6,
+        "electricianN": 669,
+        "electricianUnemployed": 3.03,
+        "all": 1205.5,
+        "allN": 90651,
+        "allUnemployed": 4.28,
+        "bachelors": 1577.7,
+        "bachelorsN": 23596,
+        "bachelorsUnemployed": 2.77,
+        "rnToBachelors": 0.992,
+        "electricianToBachelors": 0.874,
+        "electricianToAll": 1.144
+      },
+      {
+        "year": 2026,
+        "months": 11,
+        "rn": 1589.5,
+        "rnN": 2127,
+        "rnUnemployed": 1.2,
+        "electrician": 1363.5,
+        "electricianN": 730,
+        "electricianUnemployed": 3.93,
+        "all": 1247.5,
+        "allN": 87404,
+        "allUnemployed": 4.24,
+        "bachelors": 1611.7,
+        "bachelorsN": 22628,
+        "bachelorsUnemployed": 2.97,
+        "rnToBachelors": 0.986,
+        "electricianToBachelors": 0.846,
+        "electricianToAll": 1.093
+      }
+    ],
+    "windows": {
+      "1979-81": {
+        "rnToBachelors": 0.83,
+        "rnToBachelorsSe": 0.004,
+        "rnToAll": 1.129,
+        "rnToAllSe": 0.005,
+        "electricianToAll": 1.442,
+        "electricianToAllSe": 0.011,
+        "electricianToBachelors": 1.06,
+        "electricianToBachelorsSe": 0.009
+      },
+      "1989-91": {
+        "rnToBachelors": 1.013,
+        "rnToBachelorsSe": 0.006,
+        "rnToAll": 1.464,
+        "rnToAllSe": 0.007,
+        "electricianToAll": 1.253,
+        "electricianToAllSe": 0.014,
+        "electricianToBachelors": 0.867,
+        "electricianToBachelorsSe": 0.01
+      },
+      "1999-01": {
+        "rnToBachelors": 0.945,
+        "rnToBachelorsSe": 0.005,
+        "rnToAll": 1.361,
+        "rnToAllSe": 0.008,
+        "electricianToAll": 1.191,
+        "electricianToAllSe": 0.013,
+        "electricianToBachelors": 0.827,
+        "electricianToBachelorsSe": 0.009
+      },
+      "2009-11": {
+        "rnToBachelors": 1.005,
+        "rnToBachelorsSe": 0.008,
+        "rnToAll": 1.396,
+        "rnToAllSe": 0.01,
+        "electricianToAll": 1.161,
+        "electricianToAllSe": 0.017,
+        "electricianToBachelors": 0.836,
+        "electricianToBachelorsSe": 0.012
+      },
+      "2017-19": {
+        "rnToBachelors": 0.979,
+        "rnToBachelorsSe": 0.006,
+        "rnToAll": 1.329,
+        "rnToAllSe": 0.008,
+        "electricianToAll": 1.111,
+        "electricianToAllSe": 0.015,
+        "electricianToBachelors": 0.818,
+        "electricianToBachelorsSe": 0.011
+      },
+      "2023-25": {
+        "rnToBachelors": 0.979,
+        "rnToBachelorsSe": 0.007,
+        "rnToAll": 1.297,
+        "rnToAllSe": 0.009,
+        "electricianToAll": 1.087,
+        "electricianToAllSe": 0.016,
+        "electricianToBachelors": 0.82,
+        "electricianToBachelorsSe": 0.013
+      }
+    }
+  },
+  "acs2024": {
+    "pay": {
+      "rn": {
+        "all25to64": {
+          "median": 85281,
+          "se": 1489,
+          "n": 24253
+        },
+        "byAge": {
+          "18-21": {
+            "median": 37564,
+            "se": 14137,
+            "n": 67
+          },
+          "22-24": {
+            "median": 61930,
+            "se": 2154,
+            "n": 991
+          },
+          "25-29": {
+            "median": 75128,
+            "se": 2005,
+            "n": 3205
+          },
+          "30-34": {
+            "median": 79190,
+            "se": 1889,
+            "n": 3420
+          },
+          "35-39": {
+            "median": 84266,
+            "se": 2445,
+            "n": 3328
+          },
+          "40-44": {
+            "median": 87312,
+            "se": 1559,
+            "n": 3086
+          },
+          "45-49": {
+            "median": 91372,
+            "se": 321,
+            "n": 2906
+          },
+          "50-54": {
+            "median": 91372,
+            "se": 1845,
+            "n": 3170
+          },
+          "55-59": {
+            "median": 91372,
+            "se": 1399,
+            "n": 2728
+          },
+          "60-64": {
+            "median": 93403,
+            "se": 2300,
+            "n": 2410
+          }
+        }
+      },
+      "rnAssociate": {
+        "all25to64": {
+          "median": 77159,
+          "se": 1506,
+          "n": 6069
+        },
+        "byAge": {
+          "22-24": {
+            "median": 60915,
+            "se": 3194,
+            "n": 177
+          },
+          "25-29": {
+            "median": 61930,
+            "se": 2456,
+            "n": 528
+          },
+          "30-34": {
+            "median": 68022,
+            "se": 2466,
+            "n": 639
+          },
+          "35-39": {
+            "median": 76144,
+            "se": 2598,
+            "n": 730
+          },
+          "40-44": {
+            "median": 76144,
+            "se": 1264,
+            "n": 814
+          },
+          "45-49": {
+            "median": 81220,
+            "se": 227,
+            "n": 808
+          },
+          "50-54": {
+            "median": 81220,
+            "se": 2466,
+            "n": 885
+          },
+          "55-59": {
+            "median": 81220,
+            "se": 1065,
+            "n": 839
+          },
+          "60-64": {
+            "median": 86296,
+            "se": 2093,
+            "n": 826
+          }
+        }
+      },
+      "rnBachelors": {
+        "all25to64": {
+          "median": 86296,
+          "se": 321,
+          "n": 13174
+        },
+        "byAge": {
+          "22-24": {
+            "median": 65991,
+            "se": 2578,
+            "n": 716
+          },
+          "25-29": {
+            "median": 76144,
+            "se": 0,
+            "n": 2240
+          },
+          "30-34": {
+            "median": 81220,
+            "se": 0,
+            "n": 2129
+          },
+          "35-39": {
+            "median": 86296,
+            "se": 321,
+            "n": 1875
+          },
+          "40-44": {
+            "median": 91372,
+            "se": 0,
+            "n": 1570
+          },
+          "45-49": {
+            "median": 91372,
+            "se": 2827,
+            "n": 1421
+          },
+          "50-54": {
+            "median": 96449,
+            "se": 1381,
+            "n": 1587
+          },
+          "55-59": {
+            "median": 97464,
+            "se": 2117,
+            "n": 1291
+          },
+          "60-64": {
+            "median": 99494,
+            "se": 2548,
+            "n": 1061
+          }
+        }
+      },
+      "np": {
+        "all25to64": {
+          "median": 121830,
+          "se": 718,
+          "n": 2619
+        },
+        "byAge": {
+          "25-29": {
+            "median": 102540,
+            "se": 3839,
+            "n": 118
+          },
+          "30-34": {
+            "median": 119800,
+            "se": 4953,
+            "n": 399
+          },
+          "35-39": {
+            "median": 121830,
+            "se": 3435,
+            "n": 560
+          },
+          "40-44": {
+            "median": 126906,
+            "se": 4337,
+            "n": 439
+          },
+          "45-49": {
+            "median": 126906,
+            "se": 2270,
+            "n": 341
+          },
+          "50-54": {
+            "median": 126906,
+            "se": 4367,
+            "n": 321
+          },
+          "55-59": {
+            "median": 126906,
+            "se": 3329,
+            "n": 269
+          },
+          "60-64": {
+            "median": 136044,
+            "se": 5324,
+            "n": 172
+          }
+        }
+      },
+      "crna": {
+        "all25to64": {
+          "median": 228431,
+          "se": 9230,
+          "n": 399
+        },
+        "byAge": {
+          "35-39": {
+            "median": 223355,
+            "se": 16093,
+            "n": 77
+          },
+          "40-44": {
+            "median": 238584,
+            "se": 13047,
+            "n": 67
+          },
+          "45-49": {
+            "median": 245741,
+            "se": 19748,
+            "n": 67
+          },
+          "50-54": {
+            "median": 243660,
+            "se": 15427,
+            "n": 63
+          }
+        }
+      },
+      "electrician": {
+        "all25to64": {
+          "median": 65991,
+          "se": 3079,
+          "n": 6718
+        },
+        "byAge": {
+          "18-21": {
+            "median": 35534,
+            "se": 368,
+            "n": 479
+          },
+          "22-24": {
+            "median": 40610,
+            "se": 1732,
+            "n": 585
+          },
+          "25-29": {
+            "median": 53808,
+            "se": 2245,
+            "n": 950
+          },
+          "30-34": {
+            "median": 60915,
+            "se": 227,
+            "n": 992
+          },
+          "35-39": {
+            "median": 65991,
+            "se": 1987,
+            "n": 875
+          },
+          "40-44": {
+            "median": 76144,
+            "se": 4697,
+            "n": 908
+          },
+          "45-49": {
+            "median": 72083,
+            "se": 2342,
+            "n": 788
+          },
+          "50-54": {
+            "median": 79190,
+            "se": 3848,
+            "n": 764
+          },
+          "55-59": {
+            "median": 71068,
+            "se": 1714,
+            "n": 740
+          },
+          "60-64": {
+            "median": 76144,
+            "se": 2154,
+            "n": 701
+          }
+        }
+      },
+      "bachelors": {
+        "all25to64": {
+          "median": 81220,
+          "se": 0,
+          "n": 275755
+        },
+        "byAge": {
+          "18-21": {
+            "median": 33503,
+            "se": 2149,
+            "n": 512
+          },
+          "22-24": {
+            "median": 50661,
+            "se": 1117,
+            "n": 13239
+          },
+          "25-29": {
+            "median": 65991,
+            "se": 454,
+            "n": 40767
+          },
+          "30-34": {
+            "median": 76144,
+            "se": 494,
+            "n": 42056
+          },
+          "35-39": {
+            "median": 84266,
+            "se": 903,
+            "n": 39223
+          },
+          "40-44": {
+            "median": 91372,
+            "se": 1333,
+            "n": 36263
+          },
+          "45-49": {
+            "median": 91372,
+            "se": 0,
+            "n": 32133
+          },
+          "50-54": {
+            "median": 93403,
+            "se": 728,
+            "n": 32336
+          },
+          "55-59": {
+            "median": 92388,
+            "se": 1621,
+            "n": 29349
+          },
+          "60-64": {
+            "median": 91372,
+            "se": 601,
+            "n": 23628
+          }
+        }
+      },
+      "bachelorsNotRn": {
+        "all25to64": {
+          "median": 81220,
+          "se": 0,
+          "n": 262581
+        },
+        "byAge": {
+          "18-21": {
+            "median": 33503,
+            "se": 2028,
+            "n": 497
+          },
+          "22-24": {
+            "median": 48732,
+            "se": 199,
+            "n": 12523
+          },
+          "25-29": {
+            "median": 63961,
+            "se": 765,
+            "n": 38527
+          },
+          "30-34": {
+            "median": 75128,
+            "se": 1183,
+            "n": 39927
+          },
+          "35-39": {
+            "median": 83352,
+            "se": 1320,
+            "n": 37348
+          },
+          "40-44": {
+            "median": 90357,
+            "se": 1325,
+            "n": 34693
+          },
+          "45-49": {
+            "median": 91372,
+            "se": 0,
+            "n": 30712
+          },
+          "50-54": {
+            "median": 93403,
+            "se": 1390,
+            "n": 30749
+          },
+          "55-59": {
+            "median": 91372,
+            "se": 1816,
+            "n": 28058
+          },
+          "60-64": {
+            "median": 90357,
+            "se": 1471,
+            "n": 22567
+          }
+        }
+      },
+      "highSchool": {
+        "all25to64": {
+          "median": 48732,
+          "se": 0,
+          "n": 211629
+        },
+        "byAge": {
+          "18-21": {
+            "median": 30458,
+            "se": 0,
+            "n": 15614
+          },
+          "22-24": {
+            "median": 35534,
+            "se": 0,
+            "n": 16226
+          },
+          "25-29": {
+            "median": 40610,
+            "se": 0,
+            "n": 25288
+          },
+          "30-34": {
+            "median": 44671,
+            "se": 214,
+            "n": 25380
+          },
+          "35-39": {
+            "median": 49747,
+            "se": 1015,
+            "n": 24250
+          },
+          "40-44": {
+            "median": 50762,
+            "se": 0,
+            "n": 24929
+          },
+          "45-49": {
+            "median": 50762,
+            "se": 0,
+            "n": 24640
+          },
+          "50-54": {
+            "median": 50762,
+            "se": 0,
+            "n": 27397
+          },
+          "55-59": {
+            "median": 50762,
+            "se": 0,
+            "n": 30452
+          },
+          "60-64": {
+            "median": 50762,
+            "se": 0,
+            "n": 29293
+          }
+        }
+      },
+      "all": {
+        "all25to64": {
+          "median": 65991,
+          "se": 227,
+          "n": 1005279
+        },
+        "byAge": {
+          "18-21": {
+            "median": 30458,
+            "se": 0,
+            "n": 27230
+          },
+          "22-24": {
+            "median": 39087,
+            "se": 337,
+            "n": 47205
+          },
+          "25-29": {
+            "median": 50762,
+            "se": 0,
+            "n": 114273
+          },
+          "30-34": {
+            "median": 60915,
+            "se": 0,
+            "n": 132505
+          },
+          "35-39": {
+            "median": 67006,
+            "se": 1393,
+            "n": 134275
+          },
+          "40-44": {
+            "median": 71068,
+            "se": 0,
+            "n": 133788
+          },
+          "45-49": {
+            "median": 71068,
+            "se": 0,
+            "n": 125463
+          },
+          "50-54": {
+            "median": 71068,
+            "se": 0,
+            "n": 130142
+          },
+          "55-59": {
+            "median": 69037,
+            "se": 1300,
+            "n": 125713
+          },
+          "60-64": {
+            "median": 65991,
+            "se": 0,
+            "n": 109120
+          }
+        }
+      }
+    },
+    "work": {
+      "rn": {
+        "underThirtyFive": 0.1758,
+        "fortyFivePlus": 0.1206,
+        "selfEmployed": 0.0119
+      },
+      "electrician": {
+        "underThirtyFive": 0.0544,
+        "fortyFivePlus": 0.257,
+        "selfEmployed": 0.1232
+      },
+      "all": {
+        "underThirtyFive": 0.1441,
+        "fortyFivePlus": 0.235,
+        "selfEmployed": 0.1004
+      }
+    },
+    "undergraduatePay": {
+      "mean": 7731,
+      "n": 98596
+    }
+  },
+  "nssrn2022": {
+    "leftNursingWithinAYear": {
+      "share": 0.0686,
+      "se": 0.0031
+    },
+    "leftNursingUnder50": {
+      "share": 0.0652,
+      "se": 0.0041
+    },
+    "returnedWithinAYear": {
+      "share": 0.2338,
+      "se": 0.0099
+    },
+    "partTime": {
+      "share": 0.1976,
+      "se": 0.0037
+    },
+    "union": {
+      "share": 0.1697,
+      "se": 0.0045
+    },
+    "belowBachelors": {
+      "share": 0.2545,
+      "se": 0.0056
+    },
+    "aboveBachelors": {
+      "share": 0.1541,
+      "se": 0.0044
+    },
+    "payByExperience": {
+      "1-5": {
+        "median": 70000,
+        "se": 0,
+        "n": 2433
+      },
+      "6-10": {
+        "median": 78000,
+        "se": 2107,
+        "n": 2685
+      },
+      "11-15": {
+        "median": 82000,
+        "se": 2530,
+        "n": 2382
+      },
+      "16-20": {
+        "median": 90000,
+        "se": 500,
+        "n": 1640
+      },
+      "21-25": {
+        "median": 90000,
+        "se": 447,
+        "n": 1261
+      },
+      "26-30": {
+        "median": 90000,
+        "se": 316,
+        "n": 1450
+      },
+      "31-35": {
+        "median": 90000,
+        "se": 2377,
+        "n": 894
+      },
+      "36-40": {
+        "median": 95000,
+        "se": 4279,
+        "n": 857
+      },
+      "41+": {
+        "median": 92000,
+        "se": 3473,
+        "n": 813
+      }
+    },
+    "payByTitle": {
+      "np": {
+        "median": 110000,
+        "se": 707,
+        "n": 15015
+      },
+      "crna": {
+        "median": 200000,
+        "se": 6438,
+        "n": 535
+      },
+      "staff": {
+        "median": 80000,
+        "se": 0,
+        "n": 7545
+      }
+    },
+    "degreePremium": {
+      "adnThenBsn": {
+        "percent": 4.8,
+        "se": 1.1
+      },
+      "bsnFirst": {
+        "percent": 4.9,
+        "se": 0.9
+      },
+      "n": 11797
+    }
+  },
+  "sipp": {
+    "rn": {
+      "median": 153740,
+      "se": 22097,
+      "records": 735,
+      "people": 564
+    },
+    "electrician": {
+      "median": 112410,
+      "se": 28089,
+      "records": 161,
+      "people": 137
+    },
+    "bachelors": {
+      "median": 152625,
+      "se": 5678,
+      "records": 9593,
+      "people": 6430
+    },
+    "highSchool": {
+      "median": 31381,
+      "se": 1934,
+      "records": 8404,
+      "people": 5967
+    },
+    "all": {
+      "median": 94858,
+      "se": 2161,
+      "records": 35609,
+      "people": 23957
+    }
+  },
+  "bls": {
+    "constructionToPrivate": [
+      {
+        "year": 1970,
+        "ratio": 1.39
+      },
+      {
+        "year": 1971,
+        "ratio": 1.423
+      },
+      {
+        "year": 1972,
+        "ratio": 1.42
+      },
+      {
+        "year": 1973,
+        "ratio": 1.421
+      },
+      {
+        "year": 1974,
+        "ratio": 1.415
+      },
+      {
+        "year": 1975,
+        "ratio": 1.43
+      },
+      {
+        "year": 1976,
+        "ratio": 1.414
+      },
+      {
+        "year": 1977,
+        "ratio": 1.39
+      },
+      {
+        "year": 1978,
+        "ratio": 1.376
+      },
+      {
+        "year": 1979,
+        "ratio": 1.373
+      },
+      {
+        "year": 1980,
+        "ratio": 1.368
+      },
+      {
+        "year": 1981,
+        "ratio": 1.377
+      },
+      {
+        "year": 1982,
+        "ratio": 1.404
+      },
+      {
+        "year": 1983,
+        "ratio": 1.386
+      },
+      {
+        "year": 1984,
+        "ratio": 1.362
+      },
+      {
+        "year": 1985,
+        "ratio": 1.346
+      },
+      {
+        "year": 1986,
+        "ratio": 1.335
+      },
+      {
+        "year": 1987,
+        "ratio": 1.329
+      },
+      {
+        "year": 1988,
+        "ratio": 1.326
+      },
+      {
+        "year": 1989,
+        "ratio": 1.323
+      },
+      {
+        "year": 1990,
+        "ratio": 1.316
+      },
+      {
+        "year": 1991,
+        "ratio": 1.298
+      },
+      {
+        "year": 1992,
+        "ratio": 1.281
+      },
+      {
+        "year": 1993,
+        "ratio": 1.27
+      },
+      {
+        "year": 1994,
+        "ratio": 1.267
+      },
+      {
+        "year": 1995,
+        "ratio": 1.263
+      },
+      {
+        "year": 1996,
+        "ratio": 1.254
+      },
+      {
+        "year": 1997,
+        "ratio": 1.252
+      },
+      {
+        "year": 1998,
+        "ratio": 1.246
+      },
+      {
+        "year": 1999,
+        "ratio": 1.244
+      },
+      {
+        "year": 2000,
+        "ratio": 1.247
+      },
+      {
+        "year": 2001,
+        "ratio": 1.237
+      },
+      {
+        "year": 2002,
+        "ratio": 1.237
+      },
+      {
+        "year": 2003,
+        "ratio": 1.233
+      },
+      {
+        "year": 2004,
+        "ratio": 1.226
+      },
+      {
+        "year": 2005,
+        "ratio": 1.207
+      },
+      {
+        "year": 2006,
+        "ratio": 1.195
+      },
+      {
+        "year": 2007,
+        "ratio": 1.203
+      },
+      {
+        "year": 2008,
+        "ratio": 1.211
+      },
+      {
+        "year": 2009,
+        "ratio": 1.218
+      },
+      {
+        "year": 2010,
+        "ratio": 1.219
+      },
+      {
+        "year": 2011,
+        "ratio": 1.216
+      },
+      {
+        "year": 2012,
+        "ratio": 1.214
+      },
+      {
+        "year": 2013,
+        "ratio": 1.203
+      },
+      {
+        "year": 2014,
+        "ratio": 1.197
+      },
+      {
+        "year": 2015,
+        "ratio": 1.198
+      },
+      {
+        "year": 2016,
+        "ratio": 1.205
+      },
+      {
+        "year": 2017,
+        "ratio": 1.212
+      },
+      {
+        "year": 2018,
+        "ratio": 1.221
+      },
+      {
+        "year": 2019,
+        "ratio": 1.213
+      },
+      {
+        "year": 2020,
+        "ratio": 1.182
+      },
+      {
+        "year": 2021,
+        "ratio": 1.176
+      },
+      {
+        "year": 2022,
+        "ratio": 1.173
+      },
+      {
+        "year": 2023,
+        "ratio": 1.183
+      },
+      {
+        "year": 2024,
+        "ratio": 1.186
+      },
+      {
+        "year": 2025,
+        "ratio": 1.189
+      },
+      {
+        "year": 2026,
+        "ratio": 1.204
+      }
+    ],
+    "jobs2007to2011": {
+      "electricalContractorJobs": -23.6,
+      "healthCareJobs": 8.3
+    }
+  }
+}
