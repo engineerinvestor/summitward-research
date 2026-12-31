@@ -130,6 +130,101 @@
   "200904": -34.36,
   "200905": -12.54
  },
+ "us_adjusted": {
+  "by_era": {
+   "before": {
+    "mean": 0.795,
+    "se": 0.149,
+    "t": 5.33
+   },
+   "ratings": {
+    "mean": 1.038,
+    "se": 0.276,
+    "t": 3.76
+   },
+   "after": {
+    "mean": 0.361,
+    "se": 0.209,
+    "t": 1.72
+   },
+   "after_minus_before": {
+    "diff": -0.43,
+    "se": 0.26,
+    "t": -1.69,
+    "lo": -0.94,
+    "hi": 0.07
+   }
+  },
+  "by_decade": {
+   "before": {
+    "mean": 0.72,
+    "se": 0.151,
+    "t": 4.78
+   },
+   "ratings": {
+    "mean": 0.846,
+    "se": 0.29,
+    "t": 2.92
+   },
+   "after": {
+    "mean": 0.259,
+    "se": 0.246,
+    "t": 1.05
+   },
+   "after_minus_before": {
+    "diff": -0.46,
+    "se": 0.29,
+    "t": -1.6,
+    "lo": -1.03,
+    "hi": 0.1
+   }
+  },
+  "by_5_years": {
+   "before": {
+    "mean": 0.679,
+    "se": 0.16,
+    "t": 4.26
+   },
+   "ratings": {
+    "mean": 0.836,
+    "se": 0.287,
+    "t": 2.92
+   },
+   "after": {
+    "mean": 0.237,
+    "se": 0.254,
+    "t": 0.93
+   },
+   "after_minus_before": {
+    "diff": -0.44,
+    "se": 0.3,
+    "t": -1.47,
+    "lo": -1.03,
+    "hi": 0.15
+   }
+  }
+ },
+ "us_1985_1997": {
+  "mean": 0.808,
+  "se": 0.236,
+  "t": 3.43,
+  "lo": 0.346,
+  "hi": 1.271,
+  "n": 156
+ },
+ "us_1998_200206": {
+  "mean": 1.67,
+  "se": 0.735,
+  "t": 2.27,
+  "lo": 0.229,
+  "hi": 3.111,
+  "n": 54
+ },
+ "ratings_ex_1998_2000": {
+  "minus_before": 0.137,
+  "after_minus": -0.797,
+  "ratio": 0.17
+ },
  "half_premium": {
   "month": 0.3,
   "year": 3.7
@@ -154,7 +249,24 @@
    "premium": 0.0,
    "after_fee": -0.01,
    "with_shortfall": -0.09
+  },
+  "low_end": {
+   "premium": -5.9,
+   "after_fee": -0.28,
+   "with_shortfall": -0.35
   }
+ },
+ "mtum": {
+  "loading": [
+   0.45,
+   0.33,
+   0.56
+  ],
+  "gap": [
+   -0.87,
+   -3.9,
+   2.1
+  ]
  },
  "wsj": {
   "1927_1939": -4.6,
@@ -163,15 +275,41 @@
   "1985_200206": 22.2,
   "200207_202310": -3.9,
   "200207_end": -2.5,
-  "after_arithmetic_month": {
-   "mean": 0.215,
-   "se": 0.529,
-   "t": 0.41,
-   "lo": -0.821,
-   "hi": 1.251,
-   "n": 292
-  },
+  "200207_202310_mean_month": 0.081,
   "1927_1939_without_jul_aug_1932": 15.6
+ },
+ "deciles": {
+  "1927_1939": {
+   "winners": 9.3,
+   "market": 3.3,
+   "losers": -14.6
+  },
+  "1940_200206": {
+   "winners": 19.9,
+   "market": 11.5,
+   "losers": -0.6
+  },
+  "200207_202310": {
+   "winners": 10.0,
+   "market": 9.4,
+   "losers": 4.7
+  },
+  "200207_end": {
+   "winners": 12.9,
+   "market": 11.0,
+   "losers": 6.5
+  }
+ },
+ "decile_mean_year_200207_202310": {
+  "winners": 11.6,
+  "market": 10.2,
+  "losers": 10.6
+ },
+ "spread_sd_year": 30.5,
+ "crash_2009": {
+  "winners": 7,
+  "market": 26,
+  "losers": 159
  },
  "regions": {
   "us": {
@@ -348,6 +486,65 @@
    "lo": -1.84,
    "hi": -0.09
   }
+ },
+ "regions_adjusted": {
+  "by_era": {
+   "us": {
+    "pre": 1.156,
+    "post": 0.361
+   },
+   "devx": {
+    "pre": 0.787,
+    "post": 0.74
+   }
+  },
+  "by_decade": {
+   "us": {
+    "pre": 0.831,
+    "post": 0.259
+   },
+   "devx": {
+    "pre": 0.727,
+    "post": 0.733
+   }
+  },
+  "by_5_years": {
+   "us": {
+    "pre": 0.831,
+    "post": 0.237
+   },
+   "devx": {
+    "pre": 0.692,
+    "post": 0.7
+   }
+  }
+ },
+ "us_minus_devx_adjusted": {
+  "by_era": {
+   "diff": -0.748,
+   "se": 0.372,
+   "t": -2.01,
+   "lo": -1.48,
+   "hi": -0.02
+  },
+  "by_decade": {
+   "diff": -0.578,
+   "se": 0.382,
+   "t": -1.51,
+   "lo": -1.33,
+   "hi": 0.17
+  },
+  "by_5_years": {
+   "diff": -0.602,
+   "se": 0.376,
+   "t": -1.6,
+   "lo": -1.34,
+   "hi": 0.13
+  }
+ },
+ "value_momentum_correlation": {
+  "us": -0.28,
+  "devx": -0.25
  },
  "others": {
   "SMB": {
@@ -694,103 +891,77 @@
    "n": 292
   }
  },
- "small_winners_minus_market": {
+ "small_spread_change_from_1963": {
+  "diff": 0.438,
+  "se": 0.31,
+  "t": 1.41,
+  "lo": -0.17,
+  "hi": 1.05
+ },
+ "small_winners_minus_neutral": {
   "before": {
-   "mean": 0.773,
-   "se": 0.158,
-   "t": 4.9,
-   "lo": 0.463,
-   "hi": 1.082,
+   "mean": 0.332,
+   "se": 0.108,
+   "t": 3.07,
+   "lo": 0.12,
+   "hi": 0.543,
    "n": 696
   },
   "ratings": {
-   "mean": 0.664,
-   "se": 0.266,
+   "mean": 0.581,
+   "se": 0.233,
    "t": 2.5,
-   "lo": 0.143,
-   "hi": 1.185,
+   "lo": 0.125,
+   "hi": 1.037,
    "n": 210
   },
   "after": {
-   "mean": 0.15,
-   "se": 0.168,
-   "t": 0.89,
-   "lo": -0.18,
-   "hi": 0.479,
+   "mean": 0.074,
+   "se": 0.131,
+   "t": 0.57,
+   "lo": -0.183,
+   "hi": 0.332,
    "n": 292
   },
   "ratings_minus_before": {
-   "diff": -0.109,
-   "se": 0.309,
-   "t": -0.35,
-   "lo": -0.71,
-   "hi": 0.5
+   "diff": 0.249,
+   "se": 0.256,
+   "t": 0.97,
+   "lo": -0.25,
+   "hi": 0.75
   }
  },
- "market_minus_small_losers": {
+ "small_neutral_minus_losers": {
   "before": {
-   "mean": -0.013,
-   "se": 0.215,
-   "t": -0.06,
-   "lo": -0.435,
-   "hi": 0.409,
+   "mean": 0.428,
+   "se": 0.098,
+   "t": 4.38,
+   "lo": 0.236,
+   "hi": 0.62,
    "n": 696
   },
   "ratings": {
-   "mean": 0.842,
-   "se": 0.27,
-   "t": 3.12,
-   "lo": 0.314,
-   "hi": 1.371,
+   "mean": 0.926,
+   "se": 0.195,
+   "t": 4.75,
+   "lo": 0.544,
+   "hi": 1.307,
    "n": 210
   },
   "after": {
-   "mean": -0.046,
-   "se": 0.31,
-   "t": -0.15,
-   "lo": -0.653,
-   "hi": 0.562,
+   "mean": 0.03,
+   "se": 0.234,
+   "t": 0.13,
+   "lo": -0.43,
+   "hi": 0.489,
    "n": 292
   },
   "ratings_minus_before": {
-   "diff": 0.855,
-   "se": 0.345,
-   "t": 2.48,
-   "lo": 0.18,
-   "hi": 1.53
-  }
- },
- "market_minus_large_losers": {
-  "before": {
-   "mean": 0.34,
-   "se": 0.126,
-   "t": 2.69,
-   "lo": 0.092,
-   "hi": 0.587,
-   "n": 696
-  },
-  "ratings": {
-   "mean": 0.247,
-   "se": 0.224,
-   "t": 1.1,
-   "lo": -0.191,
-   "hi": 0.685,
-   "n": 210
-  },
-  "after": {
-   "mean": -0.004,
+   "diff": 0.498,
    "se": 0.218,
-   "t": -0.02,
-   "lo": -0.432,
-   "hi": 0.424,
-   "n": 292
-  },
-  "ratings_minus_before": {
-   "diff": -0.093,
-   "se": 0.257,
-   "t": -0.36,
-   "lo": -0.6,
-   "hi": 0.41
+   "t": 2.28,
+   "lo": 0.07,
+   "hi": 0.92
   }
  },
  "small_spread": {
@@ -886,6 +1057,12 @@
   ],
   "at_reform": -2.67,
   "sup_abs_t": 2.85,
+  "sharpest_within_12_months": {
+   "break_200207": 0.28,
+   "break_200101": 0.15,
+   "no_break": 0.04
+  },
+  "best_from_1927": "200210",
   "bootstrap_p": 0.058,
   "bootstrap_p_by_block": {
    "1": 0.083,

@@ -80,11 +80,19 @@ INTL_START = "199011"  # first month of French's developed ex-US momentum
 WSJ_END = "202310"  # last full month before the December 3, 2023 column
 CRASH = ("200903", "200905")
 SCAN_START = "196307"  # start of French's five-factor sample
+# Months at which the market slope may change, three versions
+SLOPES = {
+    "by_era": ["194001", AFTER_START],
+    "by_decade": [f"{y}01" for y in range(1930, 2030, 10)],
+    "by_5_years": [f"{y}01" for y in range(1930, 2030, 5)],
+}
+BUBBLE = ("199801", "200012")
 BLOCK, DRAWS, SEED = 12, 20_000, 20021
 # From ../engineer-investor-factor-model/output/momentum_sleeve.txt: MTUM minus
 # VTI on French's US factors, May 2013 to October 2026. The shortfall is the
 # regression constant, fees included (t -0.57).
 MTUM_LOADING, MTUM_SHORTFALL, ADDED_FEE, SLEEVE = 0.45, 0.87, 0.12, 0.10
+MTUM_SHORTFALL_T, MTUM_LOADING_RANGE = 0.57, (0.33, 0.56)  # same source
 MTUM_OTHER = {"SMB": -0.15, "HML": -0.03, "RMW": -0.30, "CMA": 0.07}
 
 Series = dict[str, float]
@@ -161,6 +169,53 @@ def change(later: np.ndarray, earlier: np.ndarray, lags: int = LAGS) -> dict:
     }
 
 
+def without_market(y: Series, market: Series, a: str, b: str, edges: list) -> Series:
+    """y less its fitted market part, so the mean is the adjusted average."""
+    keys = [k for k in sorted(y) if k in market and a <= k <= b]
+    part = np.array([sum(k >= e for e in edges) for k in keys])
+    m = np.array([market[k] for k in keys])
+    v = np.array([y[k] for k in keys])
+    cols = np.column_stack([m * (part == g) for g in set(part)])
+    x = np.column_stack([np.ones(len(keys)), cols])
+    slopes = np.linalg.lstsq(x, v, rcond=None)[0][1:]
+    return dict(zip(keys, v - cols @ slopes, strict=True))
+
+
+def market_adjusted(y: Series, market: Series, a: str, b: str, edges: list) -> dict:
+    """Intercept of y on the market's excess return, Newey-West errors.
+
+    The slope is re-estimated from each month in `edges`. Momentum's slope has
+    changed a lot (-0.56 in 1927-39, -0.01 in 1940-84), and forcing one slope on
+    a period that spans such a change distorts the intercept.
+    """
+    keys = [k for k in sorted(y) if k in market and a <= k <= b]
+    v = np.array([y[k] for k in keys])
+    m = np.array([market[k] for k in keys])
+    part = np.array([sum(k >= e for e in edges) for k in keys])
+    x = np.column_stack([np.ones(len(keys))] + [m * (part == g) for g in set(part)])
+    inv = np.linalg.inv(x.T @ x)
+    coef = inv @ x.T @ v
+    u = x * (v - x @ coef)[:, None]
+    meat = u.T @ u
+    for k in range(1, LAGS + 1):
+        g = u[k:].T @ u[:-k]
+        meat += (1 - k / (LAGS + 1)) * (g + g.T)
+    c, se = float(coef[0]), float((inv @ meat @ inv)[0, 0] ** 0.5)
+    return {"mean": round(c, 3), "se": round(se, 3), "t": round(c / se, 2)}
+
+
+def gap(a: dict, b: dict) -> dict:
+    """Difference between two estimates from non-overlapping periods."""
+    d, se = a["mean"] - b["mean"], float(np.hypot(a["se"], b["se"]))
+    return {
+        "diff": round(d, 2),
+        "se": round(se, 2),
+        "t": round(d / se, 2),
+        "lo": round(d - 1.96 * se, 2),
+        "hi": round(d + 1.96 * se, 2),
+    }
+
+
 def cagr(x: np.ndarray) -> float:
     """Annual rate from compounding a percent-a-month spread."""
     return round(float((np.prod(1 + x / 100) ** (12 / len(x)) - 1) * 100), 1)
@@ -170,8 +225,8 @@ def split_ts(x: np.ndarray, splits: range) -> np.ndarray:
     return np.array([change(x[i:], x[:i])["t"] for i in splits])
 
 
-def max_abs_t(x: np.ndarray, splits: range) -> np.ndarray:
-    """Largest |t| over all splits, for each row of x. Same formula as nw()."""
+def all_t(x: np.ndarray, splits: range) -> np.ndarray:
+    """t of the change at every split, for each row of x. Same formula as nw()."""
     i = np.array(splits)
     n = x.shape[1]
 
@@ -193,7 +248,39 @@ def max_abs_t(x: np.ndarray, splits: range) -> np.ndarray:
             var = var + (1 if lag == 0 else 2 * (1 - lag / (LAGS + 1))) * g
         means.append(mu)
         total = total + var / m**2
-    return np.abs((means[1] - means[0]) / np.sqrt(total)).max(axis=1)
+    return (means[1] - means[0]) / np.sqrt(total)
+
+
+def max_abs_t(x: np.ndarray, splits: range) -> np.ndarray:
+    return np.abs(all_t(x, splits)).max(axis=1)
+
+
+def best_split(s: Series, start: str) -> str:
+    keys = [k for k in sorted(s) if k >= start]
+    x = np.array([s[k] for k in keys])
+    splits = range(int(0.15 * len(x)), int(0.85 * len(x)))
+    return keys[splits[int(all_t(x[None, :], splits)[0].argmin())]]
+
+
+def planted_break(x: np.ndarray, splits: range, reform: int, at: int | None) -> float:
+    """How often the sharpest drop lands within 12 months of the reform.
+
+    The simulated break has the observed size and sits at `at`, or nowhere.
+    """
+    rng = np.random.default_rng(SEED)
+    n = len(x)
+    before, after = x[:reform].mean(), x[reform:].mean()
+    noise = np.concatenate([x[:reform] - before, x[reform:] - after])
+    step = np.zeros(n)
+    if at is not None:
+        step[at:] = after - before
+    hits = []
+    for _ in range(12):
+        starts = rng.integers(0, n, (500, n // BLOCK + 1))
+        idx = (starts[:, :, None] + np.arange(BLOCK)).reshape(500, -1)[:, :n] % n
+        t = all_t(noise[idx] + step, splits)
+        hits.append(np.abs(np.array(splits)[t.argmin(axis=1)] - reform) <= 12)
+    return round(float(np.concatenate(hits).mean()), 2)
 
 
 def bootstrap_p(x: np.ndarray, splits: range, block: int) -> tuple[float, float]:
@@ -240,6 +327,25 @@ def main() -> None:
     res["us_after_ex_crash"] = stat(cut(no_crash, *after))
     res["us_change_ex_crash"] = change(cut(no_crash, *after), cut(no_crash, *BEFORE))
     res["crash_months"] = {k: mom[k] for k in sorted(mom) if CRASH[0] <= k <= CRASH[1]}
+    usm = col(ff3, 0)
+    res["us_adjusted"] = {}
+    for name, edges in SLOPES.items():
+        adj = {k: market_adjusted(mom, usm, *w, edges) for k, w in eras.items()}
+        res["us_adjusted"][name] = adj | {
+            "after_minus_before": gap(adj["after"], adj["before"])
+        }
+    res["us_1985_1997"] = stat(cut(mom, "198501", "199712"))
+    res["us_1998_200206"] = stat(cut(mom, "199801", RATINGS[1]))
+    calm = cut(
+        {k: v for k, v in mom.items() if not BUBBLE[0] <= k <= BUBBLE[1]}, *RATINGS
+    )
+    up = change(calm, cut(mom, *BEFORE))["diff"]
+    down = change(cut(mom, *after), calm)["diff"]
+    res["ratings_ex_1998_2000"] = {
+        "minus_before": up,
+        "after_minus": down,
+        "ratio": round(-up / down, 2),
+    }
     full = res["us_full"]["mean"]
     res["half_premium"] = {"month": round(full / 2, 2), "year": round(full * 6, 1)}
 
@@ -249,6 +355,7 @@ def main() -> None:
         "half": full * 6,
         "since_2002": res["us"]["after"]["mean"] * 12,
         "zero": 0.0,
+        "low_end": res["us"]["after"]["lo"] * 12,
     }
     res["sleeve"] = {
         k: {
@@ -259,6 +366,16 @@ def main() -> None:
         for k, v in premiums.items()
     }
 
+    half_width = 1.96 * MTUM_SHORTFALL / MTUM_SHORTFALL_T
+    res["mtum"] = {
+        "loading": [MTUM_LOADING, *MTUM_LOADING_RANGE],
+        "gap": [
+            -MTUM_SHORTFALL,
+            round(-MTUM_SHORTFALL - half_width, 1),
+            round(-MTUM_SHORTFALL + half_width, 1),
+        ],
+    }
+
     # 2. The WSJ chart: top minus bottom decile, compounded
     res["wsj"] = {
         "1927_1939": cagr(cut(spread, "192701", "193912")),
@@ -267,7 +384,31 @@ def main() -> None:
         "1985_200206": cagr(cut(spread, *RATINGS)),
         "200207_202310": cagr(cut(spread, AFTER_START, WSJ_END)),
         "200207_end": cagr(cut(spread, *after)),
-        "after_arithmetic_month": stat(cut(spread, *after)),
+        "200207_202310_mean_month": stat(cut(spread, AFTER_START, WSJ_END))["mean"],
+    }
+    mkt = {k: v[0] + v[3] for k, v in ff3.items()}
+    sides = {
+        "winners": {k: v[-1] for k, v in dec.items()},
+        "market": mkt,
+        "losers": {k: v[0] for k, v in dec.items()},
+    }
+    windows = {
+        "1927_1939": ("192701", "193912"),
+        "1940_200206": ("194001", "200206"),
+        "200207_202310": (AFTER_START, WSJ_END),
+        "200207_end": after,
+    }
+    res["deciles"] = {
+        w: {k: cagr(cut(s, *p)) for k, s in sides.items()} for w, p in windows.items()
+    }
+    res["decile_mean_year_200207_202310"] = {
+        k: round(float(cut(s, AFTER_START, WSJ_END).mean() * 12), 1)
+        for k, s in sides.items()
+    }
+    res["spread_sd_year"] = round(float(cut(spread, *after).std() * 12**0.5), 1)
+    res["crash_2009"] = {
+        k: round(float(np.prod(1 + cut(s, *CRASH) / 100) - 1) * 100)
+        for k, s in sides.items()
     }
     crash_1932 = {k: v for k, v in spread.items() if k not in ("193207", "193208")}
     res["wsj"]["1927_1939_without_jul_aug_1932"] = cagr(
@@ -300,8 +441,36 @@ def main() -> None:
     res["devx_since_2007"] = stat(cut(regions["devx"], "200701", end))
     res["us_minus"] = {}
     for k in ("devx", "em"):
-        gap = {m: mom[m] - regions[k][m] for m in mom if m in regions[k]}
-        res["us_minus"][k] = change(cut(gap, *after), cut(gap, *pre))
+        lead = {m: mom[m] - regions[k][m] for m in mom if m in regions[k]}
+        res["us_minus"][k] = change(cut(lead, *after), cut(lead, *pre))
+    res["regions_adjusted"] = {
+        name: {
+            k: {
+                "pre": market_adjusted(y, m, *pre, edges)["mean"],
+                "post": market_adjusted(y, m, *after, edges)["mean"],
+            }
+            for k, y, m in (
+                ("us", mom, usm),
+                ("devx", regions["devx"], col(dx5, 0)),
+            )
+        }
+        for name, edges in SLOPES.items()
+    }
+    res["us_minus_devx_adjusted"] = {}
+    for name, edges in SLOPES.items():
+        lead = []
+        for w in (pre, after):
+            u = without_market(mom, usm, *w, edges)
+            d = without_market(regions["devx"], col(dx5, 0), *w, edges)
+            lead.append(np.array([u[k] - d[k] for k in sorted(u) if k in d]))
+        res["us_minus_devx_adjusted"][name] = change(lead[1], lead[0])
+    res["value_momentum_correlation"] = {}
+    for k, s, h in (
+        ("us", mom, col(ff5, 2)),
+        ("devx", regions["devx"], col(dx5, 2)),
+    ):
+        both = np.corrcoef(cut(s, *after), cut(h, *after))
+        res["value_momentum_correlation"][k] = round(float(both[0, 1]), 2)
 
     # 4. Other factors over the same dates
     names = {"SMB": 1, "HML": 2, "RMW": 3, "CMA": 4}
@@ -340,18 +509,20 @@ def main() -> None:
     }
 
     # 5. Winners against the market, the part a long-only fund holds
-    mkt = {k: v[0] + v[3] for k, v in ff3.items()}
     big = {k: six[k][5] - mkt[k] for k in six if k in mkt}
     both = {k: (six[k][2] + six[k][5]) / 2 - mkt[k] for k in six if k in mkt}
     res["big_winners_minus_market"] = {k: stat(cut(big, *w)) for k, w in eras.items()}
     res["winners_minus_market"] = {k: stat(cut(both, *w)) for k, w in eras.items()}
     parts = {
-        "small_winners_minus_market": lambda k: six[k][2] - mkt[k],
-        "market_minus_small_losers": lambda k: mkt[k] - six[k][0],
-        "market_minus_large_losers": lambda k: mkt[k] - six[k][3],
+        "small_winners_minus_neutral": lambda k: six[k][2] - six[k][1],
+        "small_neutral_minus_losers": lambda k: six[k][1] - six[k][0],
         "small_spread": lambda k: six[k][2] - six[k][0],
         "large_spread": lambda k: six[k][5] - six[k][3],
     }
+    small = {k: v[2] - v[0] for k, v in six.items()}
+    res["small_spread_change_from_1963"] = change(
+        cut(small, *RATINGS), cut(small, "196307", BEFORE[1])
+    )
     for name, f in parts.items():
         s = {k: f(k) for k in six if k in mkt}
         res[name] = {k: stat(cut(s, *w)) for k, w in eras.items()}
@@ -366,12 +537,19 @@ def main() -> None:
     observed, p = bootstrap_p(x, splits, BLOCK)
     assert abs(observed - np.abs(ts).max()) < 0.006  # the two formulas agree
     clear = [keys[i] for i, t in zip(splits, ts, strict=True) if t <= -2]
+    i0 = keys.index(AFTER_START)
     res["break"] = {
         "first_split": keys[splits[0]],
         "last_split": keys[splits[-1]],
         "best": [[keys[splits[i]], round(float(ts[i]), 2)] for i in order[:5]],
-        "at_reform": round(float(ts[keys.index(AFTER_START) - splits[0]]), 2),
+        "at_reform": round(float(ts[i0 - splits[0]]), 2),
         "sup_abs_t": round(observed, 2),
+        "sharpest_within_12_months": {
+            "break_200207": planted_break(x, splits, i0, i0),
+            "break_200101": planted_break(x, splits, i0, keys.index("200101")),
+            "no_break": planted_break(x, splits, i0, None),
+        },
+        "best_from_1927": best_split(mom, "192701"),
         "bootstrap_p": round(p, 3),
         "bootstrap_p_by_block": {
             b: round(bootstrap_p(x, splits, b)[1], 3) for b in (1, 24)
