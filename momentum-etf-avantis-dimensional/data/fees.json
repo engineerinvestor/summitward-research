@@ -1,0 +1,96 @@
+{
+ "accessed": "2026-12-31",
+ "note": "Percent a year, net of waivers.",
+ "funds": {
+  "VFMO": {
+   "net_expense_ratio": 0.13,
+   "source": "Vanguard fact sheet, 2026-09-30",
+   "url": "https://fund-docs.vanguard.com/F4418.pdf"
+  },
+  "MTUM": {
+   "net_expense_ratio": 0.15,
+   "source": "Summary prospectus, 2026-11-30",
+   "url": "https://www.ishares.com/us/literature/summary-prospectus/sp-ishares-edge-msci-usa-momentum-factor-etf-7-31.pdf"
+  },
+  "QMOM": {
+   "net_expense_ratio": 0.28,
+   "source": "Summary prospectus, 2026-02-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1592900/000159290026000385/alphaarchitectusquantitati.htm"
+  },
+  "IMTM": {
+   "net_expense_ratio": 0.3,
+   "source": "Summary prospectus, 2026-11-30",
+   "url": "https://www.ishares.com/us/literature/summary-prospectus/sp-ishares-edge-msci-intl-momentum-factor-etf-7-31.pdf"
+  },
+  "IMOM": {
+   "net_expense_ratio": 0.38,
+   "source": "Summary prospectus, 2026-02-01",
+   "url": "https://etfarchitect.com/wp-content/uploads/compliance/etf/summary_prospectus/IMOM_Summary_Prospectus.pdf"
+  },
+  "AVUS": {
+   "net_expense_ratio": 0.15,
+   "source": "Summary prospectus, 2027-01-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710607/000171060726000483/acetftavus497k.htm"
+  },
+  "AVUV": {
+   "net_expense_ratio": 0.25,
+   "source": "Summary prospectus, 2027-01-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710607/000171060726000490/acetftavuv497k.htm"
+  },
+  "AVDE": {
+   "net_expense_ratio": 0.23,
+   "source": "Summary prospectus, 2027-01-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710607/000171060726000471/acetftavde497k.htm"
+  },
+  "AVDV": {
+   "net_expense_ratio": 0.36,
+   "source": "Summary prospectus, 2027-01-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710607/000171060726000474/acetftavdv497k.htm"
+  },
+  "DFQTX": {
+   "net_expense_ratio": 0.17,
+   "source": "Fee sheet effective 2026-11-01; same net ratio as its ETF class DFAC",
+   "url": "https://www.dimensional.com/chmedia/534805/source/download/fee-updates-november-1-2026.pdf"
+  },
+  "DFSVX": {
+   "net_expense_ratio": 0.27,
+   "source": "Fee sheet effective 2026-11-01; same net ratio as its ETF class DFSV",
+   "url": "https://www.dimensional.com/chmedia/534805/source/download/fee-updates-november-1-2026.pdf"
+  },
+  "DFIEX": {
+   "net_expense_ratio": 0.22,
+   "source": "Fee of DFIC, the ETF with the same strategy; summary prospectus, 2026-02-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816125/000181612526000072/c497k.htm"
+  },
+  "DISVX": {
+   "net_expense_ratio": 0.42,
+   "source": "Fee of DISV, the ETF with the same strategy; summary prospectus, 2026-02-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816125/000181612526000069/c497k.htm"
+  },
+  "VTI": {
+   "net_expense_ratio": 0.03,
+   "source": "Vanguard fact sheet, 2026-09-30",
+   "url": "https://fund-docs.vanguard.com/F0970.pdf"
+  },
+  "VXUS": {
+   "net_expense_ratio": 0.05,
+   "source": "Vanguard fact sheet, 2026-09-30",
+   "url": "https://fund-docs.vanguard.com/F3369.pdf"
+  },
+  "VEA": {
+   "net_expense_ratio": 0.03,
+   "source": "Vanguard fact sheet, 2026-09-30",
+   "url": "https://fund-docs.vanguard.com/F0936.pdf"
+  },
+  "AVGE": {
+   "net_expense_ratio": 0.23,
+   "source": "Summary prospectus, 2027-01-01, including fees of the funds it holds",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710607/000171060726000458/acetftavge497k.htm"
+  },
+  "AVGV": {
+   "net_expense_ratio": 0.26,
+   "source": "Summary prospectus, 2027-01-01, including fees of the funds it holds",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710607/000171060726000459/acetftavgv497k.htm"
+  }
+ }
+}

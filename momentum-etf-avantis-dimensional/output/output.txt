@@ -1,0 +1,229 @@
+Validation: published loadings reproduced (largest absolute gap)
+  AVUV: 0.0000  (2019-10 to 2026-10, n=85)
+  AVDV: 0.0000  (2019-10 to 2026-10, n=85)
+  MTUM: 0.0000  (2013-05 to 2026-10, n=162)
+  IMTM: 0.0000  (2015-02 to 2026-10, n=141)
+
+Long-run average premiums, % a year
+  us   {'Mkt-RF': 7.17, 'SMB': 2.18, 'HML': 3.58, 'RMW': 2.92, 'CMA': 3.02, 'WML': 7.11} momentum since Jul 2002: 0.67
+  x    {'Mkt-RF': 5.04, 'SMB': 0.56, 'HML': 5.19, 'RMW': 3.26, 'CMA': 1.96, 'WML': 7.84} momentum since Jul 2002: 7.08
+  dev  {'Mkt-RF': 7.06, 'SMB': 0.29, 'HML': 3.3, 'RMW': 3.59, 'CMA': 2.38, 'WML': 6.41} momentum since Jul 2002: 4.13
+
+Fund loadings, main window (over T-bills) and own-history surprise
+  VFMO   Mkt-RF +1.08 SMB +0.53 HML +0.08 RMW -0.23 CMA +0.04 WML +0.39 | mom CI +0.32 to +0.47 | R2 0.960 | surprise +0.63 (se 1.19) -> +0.26, from 2018-03
+  MTUM   Mkt-RF +1.13 SMB -0.09 HML +0.04 RMW -0.30 CMA +0.04 WML +0.51 | mom CI +0.38 to +0.64 | R2 0.900 | surprise -0.75 (se 1.53) -> -0.23, from 2013-05
+  QMOM   Mkt-RF +1.15 SMB +0.61 HML -0.08 RMW -0.16 CMA +0.17 WML +0.46 | mom CI +0.29 to +0.63 | R2 0.793 | surprise -2.26 (se 2.73) -> -0.27, from 2016-01
+  AVUS   Mkt-RF +1.00 SMB +0.12 HML +0.16 RMW +0.06 CMA +0.02 WML +0.02 | mom CI -0.00 to +0.05 | R2 0.994 | surprise +0.29 (se 0.49) -> +0.24, from 2019-10
+  AVUV   Mkt-RF +1.06 SMB +0.90 HML +0.54 RMW +0.24 CMA -0.05 WML +0.02 | mom CI -0.04 to +0.08 | R2 0.976 | surprise +1.39 (se 1.31) -> +0.51, from 2019-10
+  DFQTX  Mkt-RF +0.98 SMB +0.15 HML +0.14 RMW +0.11 CMA +0.04 WML +0.00 | mom CI -0.02 to +0.02 | R2 0.994 | surprise -0.37 (se 0.32) -> -0.34, from 2005-10
+  DFSVX  Mkt-RF +0.98 SMB +0.81 HML +0.49 RMW +0.22 CMA +0.01 WML -0.01 | mom CI -0.05 to +0.03 | R2 0.984 | surprise -0.26 (se 0.59) -> -0.20, from 2001-07
+  IMTM   Mkt-RF +0.92 SMB -0.31 HML +0.06 RMW +0.09 CMA -0.23 WML +0.40 | mom CI +0.31 to +0.48 | R2 0.955 | surprise -0.89 (se 1.31) -> -0.33, from 2015-02
+  IMOM   Mkt-RF +1.09 SMB +0.27 HML +0.22 RMW +0.19 CMA -0.69 WML +0.57 | mom CI +0.39 to +0.74 | R2 0.914 | surprise -6.46 (se 1.65) -> -1.73, from 2016-01
+  AVDE   Mkt-RF +1.04 SMB +0.04 HML +0.21 RMW +0.15 CMA -0.06 WML +0.04 | mom CI -0.02 to +0.10 | R2 0.986 | surprise -0.15 (se 0.96) -> -0.08, from 2019-10
+  AVDV   Mkt-RF +1.17 SMB +0.73 HML +0.48 RMW +0.26 CMA -0.13 WML +0.09 | mom CI -0.01 to +0.20 | R2 0.964 | surprise +0.95 (se 1.24) -> +0.37, from 2019-10
+  DFIEX  Mkt-RF +1.05 SMB +0.13 HML +0.22 RMW +0.24 CMA -0.03 WML +0.01 | mom CI -0.06 to +0.07 | R2 0.985 | surprise +0.19 (se 0.71) -> +0.12, from 2011-02
+  DISVX  Mkt-RF +1.14 SMB +0.57 HML +0.52 RMW +0.20 CMA -0.08 WML +0.07 | mom CI -0.03 to +0.18 | R2 0.968 | surprise +0.97 (se 1.16) -> +0.42, from 2011-02
+
+One-for-one swaps, main window: change in loading per 100% moved
+  AVUS  >VFMO: Mkt-RF +0.08 SMB +0.41 HML -0.08 RMW -0.29 CMA +0.01 WML +0.37 | 10% gain at half +0.126 (no surprise +0.123), zero -0.006 | break-even 0.2% (0.2%) | TE 8.5
+  AVUS  >MTUM: Mkt-RF +0.13 SMB -0.21 HML -0.12 RMW -0.36 CMA +0.02 WML +0.49 | 10% gain at half +0.034 (no surprise +0.080), zero -0.140 | break-even 2.9% (1.9%) | TE 12.4
+  AVUS  >QMOM: Mkt-RF +0.15 SMB +0.49 HML -0.24 RMW -0.22 CMA +0.15 WML +0.44 | 10% gain at half +0.093 (no surprise +0.144), zero -0.063 | break-even 1.4% (0.3%) | TE 13.6
+  AVUV  >VFMO: Mkt-RF +0.02 SMB -0.37 HML -0.46 RMW -0.47 CMA +0.08 WML +0.37 | 10% gain at half -0.060 (no surprise -0.035), zero -0.193 | break-even 5.2% (4.5%) | TE 14.6
+  AVUV  >MTUM: Mkt-RF +0.07 SMB -0.99 HML -0.50 RMW -0.54 CMA +0.08 WML +0.49 | 10% gain at half -0.152 (no surprise -0.078), zero -0.327 | break-even 6.6% (5.1%) | TE 21.7
+  AVUV  >QMOM: Mkt-RF +0.09 SMB -0.29 HML -0.62 RMW -0.40 CMA +0.22 WML +0.44 | 10% gain at half -0.092 (no surprise -0.014), zero -0.250 | break-even 5.6% (3.9%) | TE 18.5
+  DFQTX >VFMO: Mkt-RF +0.10 SMB +0.38 HML -0.06 RMW -0.34 CMA -0.01 WML +0.39 | 10% gain at half +0.184 (no surprise +0.124), zero +0.044 | break-even -1.1% (0.4%) | TE 8.9
+  DFQTX >MTUM: Mkt-RF +0.15 SMB -0.24 HML -0.10 RMW -0.41 CMA -0.00 WML +0.51 | 10% gain at half +0.092 (no surprise +0.081), zero -0.090 | break-even 1.8% (2.0%) | TE 13.0
+  DFQTX >QMOM: Mkt-RF +0.17 SMB +0.46 HML -0.22 RMW -0.27 CMA +0.13 WML +0.46 | 10% gain at half +0.152 (no surprise +0.145), zero -0.013 | break-even 0.3% (0.4%) | TE 14.0
+  DFSVX >VFMO: Mkt-RF +0.10 SMB -0.28 HML -0.42 RMW -0.45 CMA +0.02 WML +0.40 | 10% gain at half +0.035 (no surprise -0.010), zero -0.108 | break-even 2.7% (3.8%) | TE 13.8
+  DFSVX >MTUM: Mkt-RF +0.15 SMB -0.90 HML -0.45 RMW -0.52 CMA +0.03 WML +0.52 | 10% gain at half -0.056 (no surprise -0.053), zero -0.242 | break-even 4.6% (4.6%) | TE 20.7
+  DFSVX >QMOM: Mkt-RF +0.17 SMB -0.20 HML -0.58 RMW -0.39 CMA +0.16 WML +0.47 | 10% gain at half +0.003 (no surprise +0.010), zero -0.165 | break-even 3.5% (3.3%) | TE 17.7
+  AVDE  >IMTM: Mkt-RF -0.12 SMB -0.36 HML -0.15 RMW -0.06 CMA -0.16 WML +0.36 | 10% gain at half +0.034 (no surprise +0.059), zero -0.106 | break-even 3.0% (2.3%) | TE 6.4
+  AVDE  >IMOM: Mkt-RF +0.05 SMB +0.23 HML +0.01 RMW +0.04 CMA -0.63 WML +0.53 | 10% gain at half -0.020 (no surprise +0.146), zero -0.227 | break-even 4.3% (1.2%) | TE 9.7
+  AVDV  >IMTM: Mkt-RF -0.25 SMB -1.04 HML -0.42 RMW -0.16 CMA -0.10 WML +0.30 | 10% gain at half -0.119 (no surprise -0.049), zero -0.239 | break-even 7.8% (5.5%) | TE 10.2
+  AVDV  >IMOM: Mkt-RF -0.08 SMB -0.46 HML -0.26 RMW -0.07 CMA -0.57 WML +0.48 | 10% gain at half -0.173 (no surprise +0.038), zero -0.360 | break-even 7.6% (3.1%) | TE 10.4
+  DFIEX >IMTM: Mkt-RF -0.13 SMB -0.44 HML -0.16 RMW -0.14 CMA -0.20 WML +0.39 | 10% gain at half +0.005 (no surprise +0.050), zero -0.148 | break-even 3.8% (2.6%) | TE 7.0
+  DFIEX >IMOM: Mkt-RF +0.04 SMB +0.14 HML +0.00 RMW -0.05 CMA -0.66 WML +0.56 | 10% gain at half -0.049 (no surprise +0.136), zero -0.269 | break-even 4.8% (1.5%) | TE 9.8
+  DISVX >IMTM: Mkt-RF -0.22 SMB -0.89 HML -0.46 RMW -0.10 CMA -0.14 WML +0.32 | 10% gain at half -0.110 (no surprise -0.035), zero -0.237 | break-even 7.3% (5.0%) | TE 9.9
+  DISVX >IMOM: Mkt-RF -0.05 SMB -0.30 HML -0.30 RMW -0.01 CMA -0.61 WML +0.49 | 10% gain at half -0.164 (no surprise +0.051), zero -0.358 | break-even 7.2% (2.9%) | TE 11.1
+
+The sizing rule (best size %, by belief about momentum's premium)
+  avantis|VFMO+IMTM|core                 zero:0 since_2002:19 quarter:6 half:23 full:50 | suggested 5 ceiling 20 | gain10 half +0.089 | ratio now 0.31 best 0.32 | TE now 4.01 corr -0.01 | break-even share 0.17
+  avantis|VFMO+IMTM|small                zero:0 since_2002:15 quarter:10 half:19 full:30 | suggested 0 ceiling 0 | gain10 half -0.084 | ratio now 0.31 best 0.32 | TE now 4.01 corr -0.64 | break-even share 0.83
+  avantis|VFMO+IMTM|proportional         zero:0 since_2002:18 quarter:8 half:23 full:46 | suggested 5 ceiling 20 | gain10 half +0.037 | ratio now 0.31 best 0.32 | TE now 4.01 corr -0.27 | break-even share 0.36
+  avantis|VFMO+IMOM|core                 zero:0 since_2002:11 quarter:0 half:10 full:41 | suggested 0 ceiling 5 | gain10 half +0.068 | ratio now 0.31 best 0.31 | TE now 4.01 corr +0.06 | break-even share 0.29
+  avantis|VFMO+IMOM|small                zero:0 since_2002:10 quarter:0 half:12 full:27 | suggested 0 ceiling 0 | gain10 half -0.105 | ratio now 0.31 best 0.31 | TE now 4.01 corr -0.56 | break-even share 0.84
+  avantis|VFMO+IMOM|proportional         zero:0 since_2002:11 quarter:0 half:11 full:37 | suggested 0 ceiling 10 | gain10 half +0.016 | ratio now 0.31 best 0.31 | TE now 4.01 corr -0.16 | break-even share 0.45
+  avantis|MTUM+IMTM|core                 zero:0 since_2002:15 quarter:8 half:21 full:39 | suggested 5 ceiling 20 | gain10 half +0.034 | ratio now 0.31 best 0.32 | TE now 4.01 corr -0.34 | break-even share 0.39
+  avantis|MTUM+IMTM|small                zero:0 since_2002:11 quarter:9 half:15 full:23 | suggested 0 ceiling 0 | gain10 half -0.139 | ratio now 0.31 best 0.32 | TE now 4.01 corr -0.71 | break-even share 0.95
+  avantis|MTUM+IMTM|proportional         zero:0 since_2002:14 quarter:9 half:19 full:33 | suggested 0 ceiling 0 | gain10 half -0.018 | ratio now 0.31 best 0.32 | TE now 4.01 corr -0.50 | break-even share 0.56
+  avantis|MTUM+IMOM|core                 zero:0 since_2002:10 quarter:0 half:13 full:34 | suggested 0 ceiling 10 | gain10 half +0.012 | ratio now 0.31 best 0.31 | TE now 4.01 corr -0.25 | break-even share 0.47
+  avantis|MTUM+IMOM|small                zero:0 since_2002:9 quarter:2 half:12 full:22 | suggested 0 ceiling 0 | gain10 half -0.160 | ratio now 0.31 best 0.32 | TE now 4.01 corr -0.67 | break-even share 0.94
+  avantis|MTUM+IMOM|proportional         zero:0 since_2002:10 quarter:0 half:13 full:30 | suggested 0 ceiling 0 | gain10 half -0.039 | ratio now 0.31 best 0.31 | TE now 4.01 corr -0.42 | break-even share 0.61
+  avantis|QMOM+IMTM|core                 zero:0 since_2002:4 quarter:0 half:8 full:27 | suggested 0 ceiling 5 | gain10 half +0.070 | ratio now 0.31 best 0.31 | TE now 4.01 corr +0.03 | break-even share 0.27
+  avantis|QMOM+IMTM|small                zero:0 since_2002:4 quarter:1 half:8 full:19 | suggested 0 ceiling 0 | gain10 half -0.103 | ratio now 0.31 best 0.31 | TE now 4.01 corr -0.49 | break-even share 0.86
+  avantis|QMOM+IMTM|proportional         zero:0 since_2002:4 quarter:0 half:8 full:24 | suggested 0 ceiling 5 | gain10 half +0.018 | ratio now 0.31 best 0.31 | TE now 4.01 corr -0.15 | break-even share 0.44
+  avantis|QMOM+IMOM|core                 zero:0 since_2002:1 quarter:0 half:2 full:20 | suggested 0 ceiling 0 | gain10 half +0.048 | ratio now 0.31 best 0.31 | TE now 4.01 corr +0.08 | break-even share 0.36
+  avantis|QMOM+IMOM|small                zero:0 since_2002:2 quarter:0 half:4 full:16 | suggested 0 ceiling 0 | gain10 half -0.124 | ratio now 0.31 best 0.31 | TE now 4.01 corr -0.41 | break-even share 0.87
+  avantis|QMOM+IMOM|proportional         zero:0 since_2002:1 quarter:0 half:2 full:19 | suggested 0 ceiling 0 | gain10 half -0.004 | ratio now 0.31 best 0.31 | TE now 4.01 corr -0.08 | break-even share 0.51
+  dimensional|VFMO+IMTM|core             zero:0 since_2002:35 quarter:18 half:38 full:50 | suggested 15 ceiling 35 | gain10 half +0.112 | ratio now 0.25 best 0.26 | TE now 3.92 corr -0.12 | break-even share 0.11
+  dimensional|VFMO+IMTM|small            zero:0 since_2002:20 quarter:14 half:25 full:30 | suggested 0 ceiling 0 | gain10 half -0.023 | ratio now 0.25 best 0.26 | TE now 3.92 corr -0.65 | break-even share 0.58
+  dimensional|VFMO+IMTM|proportional     zero:0 since_2002:30 quarter:17 half:34 full:50 | suggested 15 ceiling 30 | gain10 half +0.072 | ratio now 0.25 best 0.26 | TE now 3.92 corr -0.32 | break-even share 0.25
+  dimensional|VFMO+IMOM|core             zero:0 since_2002:24 quarter:3 half:23 full:50 | suggested 0 ceiling 20 | gain10 half +0.091 | ratio now 0.25 best 0.25 | TE now 3.92 corr -0.05 | break-even share 0.24
+  dimensional|VFMO+IMOM|small            zero:0 since_2002:15 quarter:3 half:17 full:30 | suggested 0 ceiling 0 | gain10 half -0.044 | ratio now 0.25 best 0.25 | TE now 3.92 corr -0.57 | break-even share 0.63
+  dimensional|VFMO+IMOM|proportional     zero:0 since_2002:22 quarter:3 half:21 full:50 | suggested 0 ceiling 20 | gain10 half +0.050 | ratio now 0.25 best 0.25 | TE now 3.92 corr -0.23 | break-even share 0.35
+  dimensional|MTUM+IMTM|core             zero:0 since_2002:22 quarter:14 half:27 full:47 | suggested 10 ceiling 25 | gain10 half +0.057 | ratio now 0.25 best 0.26 | TE now 3.92 corr -0.43 | break-even share 0.33
+  dimensional|MTUM+IMTM|small            zero:0 since_2002:13 quarter:11 half:18 full:27 | suggested 0 ceiling 0 | gain10 half -0.078 | ratio now 0.25 best 0.26 | TE now 3.92 corr -0.73 | break-even share 0.74
+  dimensional|MTUM+IMTM|proportional     zero:0 since_2002:19 quarter:13 half:24 full:39 | suggested 10 ceiling 20 | gain10 half +0.017 | ratio now 0.25 best 0.26 | TE now 3.92 corr -0.55 | break-even share 0.45
+  dimensional|MTUM+IMOM|core             zero:0 since_2002:18 quarter:4 half:20 full:43 | suggested 0 ceiling 15 | gain10 half +0.036 | ratio now 0.25 best 0.25 | TE now 3.92 corr -0.35 | break-even share 0.41
+  dimensional|MTUM+IMOM|small            zero:0 since_2002:11 quarter:3 half:14 full:26 | suggested 0 ceiling 0 | gain10 half -0.099 | ratio now 0.25 best 0.25 | TE now 3.92 corr -0.69 | break-even share 0.76
+  dimensional|MTUM+IMOM|proportional     zero:0 since_2002:15 quarter:4 half:18 full:37 | suggested 0 ceiling 0 | gain10 half -0.005 | ratio now 0.25 best 0.25 | TE now 3.92 corr -0.49 | break-even share 0.51
+  dimensional|QMOM+IMTM|core             zero:0 since_2002:12 quarter:4 half:17 full:43 | suggested 0 ceiling 15 | gain10 half +0.093 | ratio now 0.25 best 0.25 | TE now 3.92 corr -0.06 | break-even share 0.21
+  dimensional|QMOM+IMTM|small            zero:0 since_2002:7 quarter:4 half:13 full:26 | suggested 0 ceiling 0 | gain10 half -0.042 | ratio now 0.25 best 0.25 | TE now 3.92 corr -0.50 | break-even share 0.64
+  dimensional|QMOM+IMTM|proportional     zero:0 since_2002:11 quarter:4 half:15 full:36 | suggested 0 ceiling 15 | gain10 half +0.052 | ratio now 0.25 best 0.25 | TE now 3.92 corr -0.21 | break-even share 0.33
+  dimensional|QMOM+IMOM|core             zero:0 since_2002:9 quarter:0 half:9 full:35 | suggested 0 ceiling 5 | gain10 half +0.071 | ratio now 0.25 best 0.25 | TE now 3.92 corr -0.01 | break-even share 0.31
+  dimensional|QMOM+IMOM|small            zero:0 since_2002:5 quarter:0 half:7 full:22 | suggested 0 ceiling 0 | gain10 half -0.063 | ratio now 0.25 best 0.25 | TE now 3.92 corr -0.43 | break-even share 0.68
+  dimensional|QMOM+IMOM|proportional     zero:0 since_2002:7 quarter:0 half:9 full:30 | suggested 0 ceiling 5 | gain10 half +0.031 | ratio now 0.25 best 0.25 | TE now 3.92 corr -0.15 | break-even share 0.42
+
+Variants for the headline pair (suggested / ceiling, w* at quarter / half)
+  avantis     core         base                         5 /  20   6.1 / 23.2
+  avantis     core         no_surprise                  5 /  30   9.9 / 30.4
+  avantis     core         momentum_surprise_in_full    5 /  20   6.0 / 23.1
+  avantis     core         with_market_term             5 /  20   7.1 / 20.6
+  avantis     core         sample_covariance           25 /  50   29.7 / 50.0
+  avantis     core         vea_benchmark                5 /  25   7.1 / 25.9
+  avantis     core         us_only                      0 /  10   2.2 / 12.1
+  avantis     core         international_only          10 /  30   11.6 / 30.2
+  avantis     core         style_premiums_full          0 /   5   0.0 / 7.5
+  avantis     core         style_premiums_quarter      20 /  50   20.1 / 50.0
+  avantis     small        base                         0 /   0   9.5 / 18.6
+  avantis     small        no_surprise                  0 /   0   13.0 / 22.4
+  avantis     small        momentum_surprise_in_full    0 /   0   9.4 / 18.6
+  avantis     small        with_market_term             0 /   0   9.4 / 16.9
+  avantis     small        sample_covariance            0 /   0   22.5 / 29.1
+  avantis     small        vea_benchmark                0 /   0   8.0 / 18.7
+  avantis     small        us_only                      0 /   0   10.9 / 16.4
+  avantis     small        international_only           0 /   0   0.0 / 5.5
+  avantis     small        style_premiums_full          0 /   0   6.2 / 11.9
+  avantis     small        style_premiums_quarter      10 /  25   14.8 / 27.4
+  avantis     proportional base                         5 /  20   7.9 / 22.8
+  avantis     proportional no_surprise                 10 /  25   11.9 / 28.9
+  avantis     proportional momentum_surprise_in_full    5 /  20   7.7 / 22.7
+  avantis     proportional with_market_term             5 /  20   8.5 / 20.3
+  avantis     proportional sample_covariance           25 /  40   28.7 / 44.4
+  avantis     proportional vea_benchmark                5 /  20   7.7 / 23.9
+  avantis     proportional us_only                      5 /  15   6.0 / 15.4
+  avantis     proportional international_only           0 /   0   5.0 / 20.4
+  avantis     proportional style_premiums_full          0 /   0   1.4 / 9.9
+  avantis     proportional style_premiums_quarter      15 /  40   19.0 / 42.8
+  dimensional core         base                        15 /  35   17.7 / 38.1
+  dimensional core         no_surprise                 10 /  30   12.2 / 31.1
+  dimensional core         momentum_surprise_in_full   15 /  35   17.6 / 38.0
+  dimensional core         with_market_term            20 /  35   20.2 / 37.4
+  dimensional core         sample_covariance           40 /  50   42.5 / 50.0
+  dimensional core         vea_benchmark               10 /  30   14.0 / 34.4
+  dimensional core         us_only                     15 /  30   17.9 / 31.4
+  dimensional core         international_only           0 /  20   0.0 / 23.2
+  dimensional core         style_premiums_full          5 /  10   5.1 / 14.2
+  dimensional core         style_premiums_quarter      50 /  50   50.0 / 50.0
+  dimensional small        base                         0 /   0   14.4 / 24.7
+  dimensional small        no_surprise                  0 /   0   16.3 / 25.2
+  dimensional small        momentum_surprise_in_full    0 /   0   14.3 / 24.6
+  dimensional small        with_market_term             0 /   0   16.7 / 25.0
+  dimensional small        sample_covariance            0 /   0   27.1 / 30.0
+  dimensional small        vea_benchmark                0 /   0   13.2 / 23.9
+  dimensional small        us_only                     15 /  20   17.0 / 22.9
+  dimensional small        international_only           0 /   0   0.0 / 2.5
+  dimensional small        style_premiums_full          0 /   0   10.1 / 15.7
+  dimensional small        style_premiums_quarter      25 /  30   25.3 / 30.0
+  dimensional proportional base                        15 /  30   17.0 / 33.6
+  dimensional proportional no_surprise                 10 /  25   14.3 / 29.9
+  dimensional proportional momentum_surprise_in_full   15 /  30   16.9 / 33.5
+  dimensional proportional with_market_term            15 /  30   19.6 / 33.3
+  dimensional proportional sample_covariance           35 /  50   37.3 / 50.0
+  dimensional proportional vea_benchmark               10 /  30   14.1 / 31.0
+  dimensional proportional us_only                     15 /  25   18.6 / 29.5
+  dimensional proportional international_only           0 /   0   0.0 / 15.8
+  dimensional proportional style_premiums_full          0 /   0   7.0 / 15.3
+  dimensional proportional style_premiums_quarter      40 /  50   43.8 / 50.0
+
+Resampled inputs
+  avantis|VFMO+IMTM|core                 quarter 5/25/50/75/95: [0.0, 0.0, 5.7, 21.4, 50.0]  half: [0.0, 8.4, 23.4, 42.8, 50.0]  zero share 0.38  gain10 half [-0.065, 0.092, 0.25]
+  avantis|VFMO+IMTM|small                quarter 5/25/50/75/95: [0.0, 0.0, 9.1, 17.8, 29.0]  half: [0.0, 10.4, 18.4, 25.6, 30.0]  zero share 0.29  gain10 half [-0.278, -0.082, 0.119]
+  avantis|VFMO+IMTM|proportional         quarter 5/25/50/75/95: [0.0, 0.0, 7.6, 20.0, 42.8]  half: [0.0, 11.0, 22.9, 36.3, 50.0]  zero share 0.34  gain10 half [-0.116, 0.04, 0.195]
+  avantis|VFMO+IMOM|core                 quarter 5/25/50/75/95: [0.0, 0.0, 0.0, 5.0, 28.8]  half: [0.0, 0.0, 8.9, 23.3, 50.0]  zero share 0.65  gain10 half [-0.117, 0.066, 0.244]
+  avantis|VFMO+IMOM|small                quarter 5/25/50/75/95: [0.0, 0.0, 0.0, 8.3, 20.8]  half: [0.0, 1.2, 11.0, 19.0, 30.0]  zero share 0.54  gain10 half [-0.318, -0.108, 0.101]
+  avantis|VFMO+IMOM|proportional         quarter 5/25/50/75/95: [0.0, 0.0, 0.0, 5.3, 23.6]  half: [0.0, 0.0, 9.9, 22.0, 46.8]  zero share 0.63  gain10 half [-0.164, 0.014, 0.187]
+  avantis|MTUM+IMTM|core                 quarter 5/25/50/75/95: [0.0, 0.0, 8.6, 17.8, 34.3]  half: [0.0, 12.8, 21.6, 30.9, 49.4]  zero share 0.26  gain10 half [-0.14, 0.036, 0.209]
+  avantis|MTUM+IMTM|small                quarter 5/25/50/75/95: [0.0, 0.5, 8.8, 14.3, 20.7]  half: [0.0, 9.9, 15.2, 19.6, 25.2]  zero share 0.24  gain10 half [-0.366, -0.137, 0.091]
+  avantis|MTUM+IMTM|proportional         quarter 5/25/50/75/95: [0.0, 1.1, 9.2, 16.3, 27.4]  half: [0.6, 12.9, 19.8, 26.4, 38.2]  zero share 0.23  gain10 half [-0.193, -0.015, 0.16]
+  avantis|MTUM+IMOM|core                 quarter 5/25/50/75/95: [0.0, 0.0, 0.0, 7.3, 22.2]  half: [0.0, 3.4, 12.5, 22.1, 40.6]  zero share 0.55  gain10 half [-0.188, 0.011, 0.199]
+  avantis|MTUM+IMOM|small                quarter 5/25/50/75/95: [0.0, 0.0, 1.9, 9.2, 16.8]  half: [0.0, 4.2, 11.3, 16.6, 23.3]  zero share 0.45  gain10 half [-0.407, -0.161, 0.07]
+  avantis|MTUM+IMOM|proportional         quarter 5/25/50/75/95: [0.0, 0.0, 0.0, 7.7, 19.0]  half: [0.0, 4.7, 12.5, 20.0, 32.6]  zero share 0.52  gain10 half [-0.241, -0.04, 0.15]
+  avantis|QMOM+IMTM|core                 quarter 5/25/50/75/95: [0.0, 0.0, 0.0, 5.8, 24.8]  half: [0.0, 0.0, 7.6, 17.9, 44.2]  zero share 0.58  gain10 half [-0.115, 0.066, 0.248]
+  avantis|QMOM+IMTM|small                quarter 5/25/50/75/95: [0.0, 0.0, 0.8, 7.5, 16.9]  half: [0.0, 1.5, 8.2, 14.3, 23.8]  zero share 0.47  gain10 half [-0.325, -0.109, 0.112]
+  avantis|QMOM+IMTM|proportional         quarter 5/25/50/75/95: [0.0, 0.0, 0.0, 6.0, 20.3]  half: [0.0, 0.9, 8.1, 16.4, 34.8]  zero share 0.55  gain10 half [-0.164, 0.013, 0.192]
+  avantis|QMOM+IMOM|core                 quarter 5/25/50/75/95: [0.0, 0.0, 0.0, 0.0, 11.6]  half: [0.0, 0.0, 1.6, 9.5, 30.0]  zero share 0.78  gain10 half [-0.16, 0.041, 0.233]
+  avantis|QMOM+IMOM|small                quarter 5/25/50/75/95: [0.0, 0.0, 0.0, 1.6, 10.8]  half: [0.0, 0.0, 3.4, 9.5, 19.0]  zero share 0.69  gain10 half [-0.363, -0.133, 0.094]
+  avantis|QMOM+IMOM|proportional         quarter 5/25/50/75/95: [0.0, 0.0, 0.0, 0.0, 10.1]  half: [0.0, 0.0, 2.2, 9.3, 24.7]  zero share 0.77  gain10 half [-0.208, -0.012, 0.177]
+  dimensional|VFMO+IMTM|core             quarter 5/25/50/75/95: [0.0, 3.4, 17.2, 34.4, 50.0]  half: [2.6, 21.8, 37.8, 50.0, 50.0]  zero share 0.20  gain10 half [-0.039, 0.115, 0.265]
+  dimensional|VFMO+IMTM|small            quarter 5/25/50/75/95: [0.0, 1.7, 14.1, 23.0, 30.0]  half: [0.0, 15.8, 24.7, 30.0, 30.0]  zero share 0.23  gain10 half [-0.207, -0.02, 0.16]
+  dimensional|VFMO+IMTM|proportional     quarter 5/25/50/75/95: [0.0, 4.2, 16.4, 29.9, 50.0]  half: [3.4, 21.0, 33.3, 48.7, 50.0]  zero share 0.19  gain10 half [-0.079, 0.074, 0.224]
+  dimensional|VFMO+IMOM|core             quarter 5/25/50/75/95: [0.0, 0.0, 2.4, 15.3, 45.0]  half: [0.0, 7.9, 21.1, 40.3, 50.0]  zero share 0.45  gain10 half [-0.09, 0.088, 0.263]
+  dimensional|VFMO+IMOM|small            quarter 5/25/50/75/95: [0.0, 0.0, 2.1, 12.7, 25.8]  half: [0.0, 5.7, 16.1, 25.0, 30.0]  zero share 0.46  gain10 half [-0.25, -0.046, 0.151]
+  dimensional|VFMO+IMOM|proportional     quarter 5/25/50/75/95: [0.0, 0.0, 2.2, 13.8, 35.6]  half: [0.0, 8.1, 19.8, 34.2, 50.0]  zero share 0.45  gain10 half [-0.128, 0.048, 0.22]
+  dimensional|MTUM+IMTM|core             quarter 5/25/50/75/95: [0.0, 4.1, 13.9, 23.3, 40.3]  half: [4.8, 18.9, 27.8, 37.6, 50.0]  zero share 0.18  gain10 half [-0.11, 0.058, 0.23]
+  dimensional|MTUM+IMTM|small            quarter 5/25/50/75/95: [0.0, 0.4, 10.7, 16.6, 23.8]  half: [0.0, 12.4, 18.3, 22.8, 29.5]  zero share 0.24  gain10 half [-0.287, -0.076, 0.135]
+  dimensional|MTUM+IMTM|proportional     quarter 5/25/50/75/95: [0.0, 4.1, 13.0, 20.5, 32.8]  half: [3.8, 17.3, 24.4, 31.6, 44.7]  zero share 0.18  gain10 half [-0.155, 0.019, 0.192]
+  dimensional|MTUM+IMOM|core             quarter 5/25/50/75/95: [0.0, 0.0, 3.1, 12.9, 29.4]  half: [0.0, 9.7, 19.3, 29.8, 50.0]  zero share 0.42  gain10 half [-0.161, 0.035, 0.221]
+  dimensional|MTUM+IMOM|small            quarter 5/25/50/75/95: [0.0, 0.0, 2.4, 10.8, 19.5]  half: [0.0, 5.6, 13.8, 19.6, 27.6]  zero share 0.44  gain10 half [-0.339, -0.101, 0.122]
+  dimensional|MTUM+IMOM|proportional     quarter 5/25/50/75/95: [0.0, 0.0, 2.9, 11.8, 24.6]  half: [0.0, 9.2, 17.6, 25.9, 41.1]  zero share 0.42  gain10 half [-0.205, -0.006, 0.185]
+  dimensional|QMOM+IMTM|core             quarter 5/25/50/75/95: [0.0, 0.0, 3.7, 12.8, 35.8]  half: [0.0, 7.0, 15.9, 28.7, 50.0]  zero share 0.38  gain10 half [-0.086, 0.088, 0.267]
+  dimensional|QMOM+IMTM|small            quarter 5/25/50/75/95: [0.0, 0.0, 3.3, 10.5, 21.6]  half: [0.0, 4.9, 12.2, 19.0, 30.0]  zero share 0.40  gain10 half [-0.252, -0.048, 0.149]
+  dimensional|QMOM+IMTM|proportional     quarter 5/25/50/75/95: [0.0, 0.0, 3.6, 11.8, 28.8]  half: [0.0, 7.0, 14.8, 25.0, 49.0]  zero share 0.38  gain10 half [-0.126, 0.047, 0.223]
+  dimensional|QMOM+IMOM|core             quarter 5/25/50/75/95: [0.0, 0.0, 0.0, 4.3, 20.5]  half: [0.0, 0.6, 8.5, 19.2, 49.2]  zero share 0.61  gain10 half [-0.135, 0.063, 0.251]
+  dimensional|QMOM+IMOM|small            quarter 5/25/50/75/95: [0.0, 0.0, 0.0, 3.9, 14.2]  half: [0.0, 0.0, 6.7, 13.7, 25.5]  zero share 0.61  gain10 half [-0.291, -0.074, 0.138]
+  dimensional|QMOM+IMOM|proportional     quarter 5/25/50/75/95: [0.0, 0.0, 0.0, 3.8, 16.9]  half: [0.0, 0.6, 8.0, 16.9, 38.1]  zero share 0.62  gain10 half [-0.171, 0.023, 0.209]
+  lead of each pair over VFMO+IMTM: {'avantis|VFMO+IMOM': [-0.021, -0.007, 0.005], 'avantis|MTUM+IMTM': [-0.017, 0.003, 0.021], 'avantis|MTUM+IMOM': [-0.029, -0.005, 0.017], 'avantis|QMOM+IMTM': [-0.025, -0.006, 0.012], 'avantis|QMOM+IMOM': [-0.037, -0.014, 0.009], 'dimensional|VFMO+IMOM': [-0.062, -0.021, 0.017], 'dimensional|MTUM+IMTM': [-0.061, -0.0, 0.058], 'dimensional|MTUM+IMOM': [-0.097, -0.023, 0.046], 'dimensional|QMOM+IMTM': [-0.078, -0.022, 0.033], 'dimensional|QMOM+IMOM': [-0.114, -0.043, 0.023]}
+  core minus proportional funding: {'avantis': [-0.0217, 0.0, 0.0288], 'dimensional': [-0.021, 0.0, 0.0291]}
+  dropped draws: 1
+
+What a 10% sleeve did
+  avantis|MTUM+IMTM|core|2019-10                   avg -0.06 (se 0.36) TE 0.95 vol 18.19->17.96 total -0.10% worst {'12': {'pct': -1.4, 'end': '2022-01'}, '36': {'pct': -2.74, 'end': '2023-07'}, '60': {'pct': -1.35, 'end': '2025-08'}}
+  avantis|MTUM+IMTM|proportional|2019-10           avg -0.13 (se 0.42) TE 1.12 vol 18.19->17.82 total -0.39% worst {'12': {'pct': -1.88, 'end': '2021-09'}, '36': {'pct': -3.4, 'end': '2023-07'}, '60': {'pct': -1.92, 'end': '2025-03'}}
+  avantis|MTUM+IMTM|small|2019-10                  avg -0.28 (se 0.60) TE 1.61 vol 18.19->17.5 total -1.09% worst {'12': {'pct': -3.31, 'end': '2021-03'}, '36': {'pct': -4.93, 'end': '2023-07'}, '60': {'pct': -3.38, 'end': '2025-03'}}
+  avantis|QMOM+IMOM|core|2019-10                   avg -0.14 (se 0.40) TE 1.06 vol 18.19->18.32 total -1.11% worst {'12': {'pct': -3.22, 'end': '2022-01'}, '36': {'pct': -3.16, 'end': '2024-01'}, '60': {'pct': -3.32, 'end': '2026-01'}}
+  avantis|QMOM+IMOM|proportional|2019-10           avg -0.20 (se 0.42) TE 1.11 vol 18.19->18.17 total -1.39% worst {'12': {'pct': -3.37, 'end': '2022-01'}, '36': {'pct': -3.44, 'end': '2024-01'}, '60': {'pct': -3.59, 'end': '2026-01'}}
+  avantis|QMOM+IMOM|small|2019-10                  avg -0.36 (se 0.54) TE 1.43 vol 18.19->17.85 total -2.05% worst {'12': {'pct': -3.72, 'end': '2022-01'}, '36': {'pct': -4.86, 'end': '2023-09'}, '60': {'pct': -4.22, 'end': '2026-01'}}
+  avantis|VFMO+IMTM|core|2019-10                   avg +0.04 (se 0.25) TE 0.67 vol 18.19->18.14 total +0.35% worst {'12': {'pct': -1.33, 'end': '2022-01'}, '36': {'pct': -1.46, 'end': '2023-09'}, '60': {'pct': -0.75, 'end': '2026-01'}}
+  avantis|VFMO+IMTM|proportional|2019-10           avg -0.03 (se 0.29) TE 0.77 vol 18.19->17.99 total +0.07% worst {'12': {'pct': -1.48, 'end': '2022-01'}, '36': {'pct': -2.12, 'end': '2023-09'}, '60': {'pct': -1.16, 'end': '2025-07'}}
+  avantis|VFMO+IMTM|small|2019-10                  avg -0.19 (se 0.45) TE 1.20 vol 18.19->17.67 total -0.62% worst {'12': {'pct': -2.45, 'end': '2021-09'}, '36': {'pct': -3.66, 'end': '2023-09'}, '60': {'pct': -2.5, 'end': '2025-03'}}
+  dimensional|MTUM+IMTM|core|2015-02               avg +0.10 (se 0.26) TE 0.87 vol 16.16->15.88 total +1.68% worst {'12': {'pct': -1.38, 'end': '2022-01'}, '36': {'pct': -2.77, 'end': '2023-09'}, '60': {'pct': -1.31, 'end': '2025-08'}}
+  dimensional|MTUM+IMTM|core|2019-10               avg -0.02 (se 0.38) TE 1.00 vol 17.83->17.57 total +0.19% worst {'12': {'pct': -1.38, 'end': '2022-01'}, '36': {'pct': -2.77, 'end': '2023-09'}, '60': {'pct': -1.31, 'end': '2025-08'}}
+  dimensional|MTUM+IMTM|proportional|2015-02       avg +0.10 (se 0.29) TE 1.00 vol 16.16->15.79 total +1.85% worst {'12': {'pct': -1.81, 'end': '2021-09'}, '36': {'pct': -3.36, 'end': '2023-09'}, '60': {'pct': -1.84, 'end': '2025-08'}}
+  dimensional|MTUM+IMTM|proportional|2019-10       avg -0.07 (se 0.43) TE 1.14 vol 17.83->17.47 total -0.00% worst {'12': {'pct': -1.81, 'end': '2021-09'}, '36': {'pct': -3.36, 'end': '2023-09'}, '60': {'pct': -1.84, 'end': '2025-08'}}
+  dimensional|MTUM+IMTM|small|2015-02              avg +0.10 (se 0.40) TE 1.37 vol 16.16->15.6 total +2.24% worst {'12': {'pct': -2.9, 'end': '2021-09'}, '36': {'pct': -4.75, 'end': '2023-09'}, '60': {'pct': -3.07, 'end': '2025-08'}}
+  dimensional|MTUM+IMTM|small|2019-10              avg -0.17 (se 0.58) TE 1.54 vol 17.83->17.25 total -0.47% worst {'12': {'pct': -2.9, 'end': '2021-09'}, '36': {'pct': -4.75, 'end': '2023-09'}, '60': {'pct': -3.07, 'end': '2025-08'}}
+  dimensional|QMOM+IMOM|core|2016-01               avg -0.20 (se 0.31) TE 1.03 vol 16.4->16.46 total -2.16% worst {'12': {'pct': -3.21, 'end': '2022-01'}, '36': {'pct': -3.16, 'end': '2024-01'}, '60': {'pct': -3.13, 'end': '2026-01'}}
+  dimensional|QMOM+IMOM|core|2019-10               avg -0.10 (se 0.41) TE 1.09 vol 17.83->17.94 total -0.81% worst {'12': {'pct': -3.21, 'end': '2022-01'}, '36': {'pct': -3.16, 'end': '2024-01'}, '60': {'pct': -3.13, 'end': '2026-01'}}
+  dimensional|QMOM+IMOM|proportional|2016-01       avg -0.20 (se 0.33) TE 1.09 vol 16.4->16.36 total -1.99% worst {'12': {'pct': -3.36, 'end': '2022-01'}, '36': {'pct': -3.41, 'end': '2024-01'}, '60': {'pct': -3.44, 'end': '2026-01'}}
+  dimensional|QMOM+IMOM|proportional|2019-10       avg -0.14 (se 0.43) TE 1.15 vol 17.83->17.83 total -1.00% worst {'12': {'pct': -3.36, 'end': '2022-01'}, '36': {'pct': -3.41, 'end': '2024-01'}, '60': {'pct': -3.44, 'end': '2026-01'}}
+  dimensional|QMOM+IMOM|small|2016-01              avg -0.20 (se 0.40) TE 1.33 vol 16.4->16.14 total -1.61% worst {'12': {'pct': -3.71, 'end': '2022-01'}, '36': {'pct': -4.69, 'end': '2023-09'}, '60': {'pct': -4.17, 'end': '2026-01'}}
+  dimensional|QMOM+IMOM|small|2019-10              avg -0.25 (se 0.53) TE 1.41 vol 17.83->17.6 total -1.44% worst {'12': {'pct': -3.71, 'end': '2022-01'}, '36': {'pct': -4.69, 'end': '2023-09'}, '60': {'pct': -4.17, 'end': '2026-01'}}
+  dimensional|VFMO+IMTM|core|2018-03               avg +0.09 (se 0.24) TE 0.70 vol 17.65->17.56 total +0.97% worst {'12': {'pct': -1.32, 'end': '2022-01'}, '36': {'pct': -1.49, 'end': '2023-09'}, '60': {'pct': -0.6, 'end': '2025-07'}}
+  dimensional|VFMO+IMTM|core|2019-10               avg +0.08 (se 0.27) TE 0.71 vol 17.83->17.76 total +0.64% worst {'12': {'pct': -1.32, 'end': '2022-01'}, '36': {'pct': -1.49, 'end': '2023-09'}, '60': {'pct': -0.6, 'end': '2025-07'}}
+  dimensional|VFMO+IMTM|proportional|2018-03       avg +0.09 (se 0.27) TE 0.79 vol 17.65->17.46 total +1.09% worst {'12': {'pct': -1.47, 'end': '2022-01'}, '36': {'pct': -2.09, 'end': '2023-09'}, '60': {'pct': -1.01, 'end': '2025-07'}}
+  dimensional|VFMO+IMTM|proportional|2019-10       avg +0.03 (se 0.30) TE 0.80 vol 17.83->17.66 total +0.46% worst {'12': {'pct': -1.47, 'end': '2022-01'}, '36': {'pct': -2.09, 'end': '2023-09'}, '60': {'pct': -1.01, 'end': '2025-07'}}
+  dimensional|VFMO+IMTM|small|2018-03              avg +0.08 (se 0.38) TE 1.12 vol 17.65->17.22 total +1.38% worst {'12': {'pct': -2.16, 'end': '2021-09'}, '36': {'pct': -3.49, 'end': '2023-09'}, '60': {'pct': -2.17, 'end': '2025-08'}}
+  dimensional|VFMO+IMTM|small|2019-10              avg -0.08 (se 0.43) TE 1.14 vol 17.83->17.42 total +0.00% worst {'12': {'pct': -2.16, 'end': '2021-09'}, '36': {'pct': -3.49, 'end': '2023-09'}, '60': {'pct': -2.17, 'end': '2025-08'}}
+
+Correlations, main window {'VFMO|AVUV': {'raw': 0.817, 'vs_index': 0.369}, 'MTUM|AVUV': {'raw': 0.572, 'vs_index': -0.298}, 'QMOM|AVUV': {'raw': 0.719, 'vs_index': 0.211}, 'VFMO|AVUS': {'raw': 0.914, 'vs_index': 0.401}, 'MTUM|AVUS': {'raw': 0.801, 'vs_index': -0.154}, 'QMOM|AVUS': {'raw': 0.824, 'vs_index': 0.262}, 'VFMO|DFSVX': {'raw': 0.811, 'vs_index': 0.334}, 'MTUM|DFSVX': {'raw': 0.562, 'vs_index': -0.343}, 'IMTM|AVDV': {'raw': 0.867, 'vs_index': -0.22}, 'IMOM|AVDV': {'raw': 0.865, 'vs_index': 0.228}, 'IMTM|AVDE': {'raw': 0.927, 'vs_index': 0.202}, 'IMOM|AVDE': {'raw': 0.874, 'vs_index': 0.133}}
+
+AVGE alone (2022-10 on, n=49): {'Mkt-RF': 1.0829, 'SMB': 0.0124, 'HML': 0.2889, 'RMW': -0.1265, 'CMA': 0.0399, 'WML': -0.0234} {'zero': (0.0, -0.064), 'since_2002': (50.0, 0.085), 'quarter': (0.0, -0.007), 'half': (50.0, 0.051), 'full': (50.0, 0.167)}
+
+AVGV alone (2023-07 on, n=40): {'Mkt-RF': 1.0624, 'SMB': 0.2258, 'HML': 0.4796, 'RMW': -0.0283, 'CMA': 0.0777, 'WML': -0.0258} {'zero': (0.0, -0.11), 'since_2002': (50.0, 0.054), 'quarter': (0.1, -0.046), 'half': (50.0, 0.017), 'full': (50.0, 0.144)}
+
+Sharpe-maximizing size {'avantis|core': {'zero': {'best': 0.0, 'sharpe_best': 0.496, 'sharpe_now': 0.496}, 'quarter': {'best': 0.167, 'sharpe_best': 0.502, 'sharpe_now': 0.501}, 'half': {'best': 0.5, 'sharpe_best': 0.522, 'sharpe_now': 0.505}}, 'avantis|small': {'zero': {'best': 0.0, 'sharpe_best': 0.496, 'sharpe_now': 0.496}, 'quarter': {'best': 0.0, 'sharpe_best': 0.501, 'sharpe_now': 0.501}, 'half': {'best': 0.06, 'sharpe_best': 0.505, 'sharpe_now': 0.505}}, 'avantis|proportional': {'zero': {'best': 0.0, 'sharpe_best': 0.496, 'sharpe_now': 0.496}, 'quarter': {'best': 0.026, 'sharpe_best': 0.501, 'sharpe_now': 0.501}, 'half': {'best': 0.414, 'sharpe_best': 0.515, 'sharpe_now': 0.505}}, 'dimensional|core': {'zero': {'best': 0.0, 'sharpe_best': 0.481, 'sharpe_now': 0.481}, 'quarter': {'best': 0.315, 'sharpe_best': 0.488, 'sharpe_now': 0.483}, 'half': {'best': 0.5, 'sharpe_best': 0.511, 'sharpe_now': 0.484}}, 'dimensional|small': {'zero': {'best': 0.0, 'sharpe_best': 0.481, 'sharpe_now': 0.481}, 'quarter': {'best': 0.01, 'sharpe_best': 0.483, 'sharpe_now': 0.483}, 'half': {'best': 0.256, 'sharpe_best': 0.49, 'sharpe_now': 0.484}}, 'dimensional|proportional': {'zero': {'best': 0.0, 'sharpe_best': 0.481, 'sharpe_now': 0.481}, 'quarter': {'best': 0.213, 'sharpe_best': 0.485, 'sharpe_now': 0.483}, 'half': {'best': 0.5, 'sharpe_best': 0.505, 'sharpe_now': 0.484}}}
+
+Size matching 10% of the headline fund's momentum loading {'QMOM': 8.51, 'MTUM': 7.69, 'IMOM': 6.56}
+
+Saved output/results.json

@@ -24,6 +24,7 @@ numpy, pandas, openpyxl and yfinance, and downloads its AQR and Yahoo inputs;
 `2026-factor-investing-review` needs numpy, pandas and yfinance;
 `is-nursing-a-good-career-financially` needs numpy and pandas;
 `is-momentum-investing-dead` needs numpy;
+`momentum-etf-avantis-dimensional` needs numpy and pandas and downloads Yahoo prices;
 `r-squared-trap`, `most-stocks-lose-to-tbills` and `dividends-are-not-free-money`
 need numpy and matplotlib, and `safe-withdrawal-rate` and `tals-leverage-simulator`
 also need pandas; these five render Shorts and need ffmpeg for the video, and
@@ -35,6 +36,7 @@ python3 <folder>/<script>.py
 
 | Folder | Guide | What it reproduces |
 | --- | --- | --- |
+| `momentum-etf-avantis-dimensional` | [Should You Add a Momentum ETF to an Avantis or Dimensional Portfolio?](https://summitward.com/learn/momentum-etf-avantis-dimensional) | Six-factor loadings of VFMO, MTUM, QMOM, IMTM and IMOM against eight Avantis and Dimensional funds, October 2019 to October 2026; the expected gain from each swap; and a sizing rule written before the results, with 10,000 resampled sizes |
 | `is-momentum-investing-dead` | [Did Morningstar Break Momentum Investing?](https://summitward.com/learn/is-momentum-investing-dead) | US momentum before, during and after Morningstar's original star rating, 1927 to October 2026; momentum in five other regions around the June 2002 change; a break-date test; and the Wall Street Journal's 1940 to 2023 chart rebuilt from public data |
 | `emergency-fund-vs-brokerage-account` | [Do You Need an Emergency Fund If You Have a Large Brokerage Account?](https://summitward.com/learn/emergency-fund-vs-brokerage-account) | How many years of spending in stocks covered one or two years without pay from every US starting month since 1926, how much stock was sold, what a six-month T-bill reserve changed, and whether new unemployment lined up with market declines |
 | `emergency-fund-long-term-wealth` | [What an Emergency Fund Costs and Protects Over 20 Years](https://summitward.com/learn/emergency-fund-long-term-wealth) | Ending wealth with 0 to 12 months of bills in cash on 10,000 simulated 20-year paths with layoffs and surprise bills, at stock premiums of 2.6 and 6.9 points; the same paths with no emergencies; real 20-year windows since 1926; and checks on tax, bill size, premium and how the history is joined |
