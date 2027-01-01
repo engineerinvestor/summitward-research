@@ -5072,10 +5072,10 @@
   },
   "avantis|core|international_only": {
    "suggested": 10,
-   "ceiling": 30,
+   "ceiling": 25,
    "best_zero": 0.0,
    "best_quarter": 0.116,
-   "best_half": 0.302,
+   "best_half": 0.28,
    "gain10_half": 0.0342
   },
   "avantis|core|style_premiums_full": {
@@ -5384,10 +5384,10 @@
   },
   "dimensional|small|us_only": {
    "suggested": 15,
-   "ceiling": 20,
+   "ceiling": 15,
    "best_zero": 0.095,
    "best_quarter": 0.17,
-   "best_half": 0.229,
+   "best_half": 0.18,
    "gain10_half": 0.0355
   },
   "dimensional|small|international_only": {
@@ -5493,6 +5493,92 @@
    "best_quarter": 0.438,
    "best_half": 0.5,
    "gain10_half": 0.1148
+  }
+ },
+ "free_split": {
+  "avantis|base|quarter": {
+   "us": 0.0,
+   "x": 0.116,
+   "ratio": 0.3204,
+   "gain": -0.0419,
+   "te": 3.8074
+  },
+  "avantis|base|since_2002": {
+   "us": 0.0,
+   "x": 0.28,
+   "ratio": 0.4319,
+   "gain": 0.4132,
+   "te": 3.771
+  },
+  "avantis|base|half": {
+   "us": 0.019,
+   "x": 0.28,
+   "ratio": 0.3637,
+   "gain": 0.1195,
+   "te": 3.833
+  },
+  "avantis|no_surprise|quarter": {
+   "us": 0.0,
+   "x": 0.182,
+   "ratio": 0.2733,
+   "gain": -0.0203,
+   "te": 3.7566
+  },
+  "avantis|no_surprise|since_2002": {
+   "us": 0.0,
+   "x": 0.28,
+   "ratio": 0.3935,
+   "gain": 0.4831,
+   "te": 3.771
+  },
+  "avantis|no_surprise|half": {
+   "us": 0.035,
+   "x": 0.28,
+   "ratio": 0.3261,
+   "gain": 0.2088,
+   "te": 3.891
+  },
+  "dimensional|base|quarter": {
+   "us": 0.179,
+   "x": 0.0,
+   "ratio": 0.2681,
+   "gain": 0.2041,
+   "te": 4.358
+  },
+  "dimensional|base|since_2002": {
+   "us": 0.0,
+   "x": 0.28,
+   "ratio": 0.3404,
+   "gain": 0.358,
+   "te": 3.6327
+  },
+  "dimensional|base|half": {
+   "us": 0.261,
+   "x": 0.108,
+   "ratio": 0.2998,
+   "gain": 0.4852,
+   "te": 4.7177
+  },
+  "dimensional|no_surprise|quarter": {
+   "us": 0.025,
+   "x": 0.136,
+   "ratio": 0.28,
+   "gain": -0.0227,
+   "te": 3.6957
+  },
+  "dimensional|no_surprise|since_2002": {
+   "us": 0.0,
+   "x": 0.28,
+   "ratio": 0.4008,
+   "gain": 0.4843,
+   "te": 3.6327
+  },
+  "dimensional|no_surprise|half": {
+   "us": 0.068,
+   "x": 0.28,
+   "ratio": 0.3244,
+   "gain": 0.2236,
+   "te": 3.841
   }
  },
  "bootstrap": {

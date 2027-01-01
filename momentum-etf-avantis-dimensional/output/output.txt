@@ -92,7 +92,7 @@ Variants for the headline pair (suggested / ceiling, w* at quarter / half)
   avantis     core         sample_covariance           25 /  50   29.7 / 50.0
   avantis     core         vea_benchmark                5 /  25   7.1 / 25.9
   avantis     core         us_only                      0 /  10   2.2 / 12.1
-  avantis     core         international_only          10 /  30   11.6 / 30.2
+  avantis     core         international_only          10 /  25   11.6 / 28.0
   avantis     core         style_premiums_full          0 /   5   0.0 / 7.5
   avantis     core         style_premiums_quarter      20 /  50   20.1 / 50.0
   avantis     small        base                         0 /   0   9.5 / 18.6
@@ -131,7 +131,7 @@ Variants for the headline pair (suggested / ceiling, w* at quarter / half)
   dimensional small        with_market_term             0 /   0   16.7 / 25.0
   dimensional small        sample_covariance            0 /   0   27.1 / 30.0
   dimensional small        vea_benchmark                0 /   0   13.2 / 23.9
-  dimensional small        us_only                     15 /  20   17.0 / 22.9
+  dimensional small        us_only                     15 /  15   17.0 / 18.0
   dimensional small        international_only           0 /   0   0.0 / 2.5
   dimensional small        style_premiums_full          0 /   0   10.1 / 15.7
   dimensional small        style_premiums_quarter      25 /  30   25.3 / 30.0
@@ -145,6 +145,20 @@ Variants for the headline pair (suggested / ceiling, w* at quarter / half)
   dimensional proportional international_only           0 /   0   0.0 / 15.8
   dimensional proportional style_premiums_full          0 /   0   7.0 / 15.3
   dimensional proportional style_premiums_quarter      40 /  50   43.8 / 50.0
+
+Best sleeve when the US and international parts are sized separately
+  avantis     base         quarter    VFMO 0.0 IMTM 11.6 ratio 0.3204 gain -0.042 TE 3.81
+  avantis     base         since_2002 VFMO 0.0 IMTM 28.0 ratio 0.4319 gain +0.413 TE 3.77
+  avantis     base         half       VFMO 1.9 IMTM 28.0 ratio 0.3637 gain +0.120 TE 3.83
+  avantis     no_surprise  quarter    VFMO 0.0 IMTM 18.2 ratio 0.2733 gain -0.020 TE 3.76
+  avantis     no_surprise  since_2002 VFMO 0.0 IMTM 28.0 ratio 0.3935 gain +0.483 TE 3.77
+  avantis     no_surprise  half       VFMO 3.5 IMTM 28.0 ratio 0.3261 gain +0.209 TE 3.89
+  dimensional base         quarter    VFMO 17.9 IMTM 0.0 ratio 0.2681 gain +0.204 TE 4.36
+  dimensional base         since_2002 VFMO 0.0 IMTM 28.0 ratio 0.3404 gain +0.358 TE 3.63
+  dimensional base         half       VFMO 26.1 IMTM 10.8 ratio 0.2998 gain +0.485 TE 4.72
+  dimensional no_surprise  quarter    VFMO 2.5 IMTM 13.6 ratio 0.2800 gain -0.023 TE 3.70
+  dimensional no_surprise  since_2002 VFMO 0.0 IMTM 28.0 ratio 0.4008 gain +0.484 TE 3.63
+  dimensional no_surprise  half       VFMO 6.8 IMTM 28.0 ratio 0.3244 gain +0.224 TE 3.84
 
 Resampled inputs
   avantis|VFMO+IMTM|core                 quarter 5/25/50/75/95: [0.0, 0.0, 5.7, 21.4, 50.0]  half: [0.0, 8.4, 23.4, 42.8, 50.0]  zero share 0.38  gain10 half [-0.065, 0.092, 0.25]

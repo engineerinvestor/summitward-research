@@ -78,6 +78,7 @@ mix, suggested size and ceiling:
 | The same four at a quarter | 20% | 50% |
 | Sample covariance in place of the factor model | 25% | 50% |
 | US sleeve only | 0% | 10% |
+| International sleeve only | 10% | 25% |
 
 ## Deviations from the test plan
 
@@ -93,6 +94,31 @@ Added after the results were seen:
 
 - `international_only`, a sleeve held only in the international fund.
 - `source_lead`, the resampled lead of core over proportional funding described above.
+
+- `free_split`, the best US and international sleeves when the 60/40 split is dropped. At the quarter
+  premium it puts 11.6% in IMTM and nothing in VFMO for Avantis, and 17.9% in VFMO and nothing in IMTM
+  for Dimensional. The Avantis answer lowers the expected return by 0.04 points a year and wins by
+  cutting tracking error. With past surprises removed, the Dimensional answer becomes 2.5% VFMO and
+  13.6% IMTM. The guide keeps the simple split.
+
+## Corrections
+
+- **December 31, 2026: one-region sleeves could sell more than the mix held.** The largest sleeve was a
+  fixed number for each funding source (70% from core, 30% from small value), which is right only when
+  the sleeve is split 60/40 like the portfolio. An international-only sleeve can take at most 28% from
+  core, and a US-only sleeve at most 18% from small value. The limit now comes from the weights held,
+  and `analyze.py` stops if any fund would go below zero. Two results changed:
+  - Avantis, international only, from core: ceiling 30% to 25% (best size at half 30.2% to 28.0%).
+  - Dimensional, US only, from small value: ceiling 20% to 15% (22.9% to 18.0%).
+
+  No 60/40 sleeve changed, so the headline, the resampled ranges and the calculator are the same. An
+  outside reviewer found the first one.
+
+## Inputs
+
+`output/results.json` records the day prices were downloaded and a SHA-256 of each fund's monthly
+returns (month and return to five decimals, one per line). The prices themselves are not republished here. Yahoo
+revises them, so a checksum that differs explains a small gap from these results.
 
 ## Limits
 

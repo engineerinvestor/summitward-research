@@ -66,6 +66,7 @@ site = {
     "swaps": swaps,
     "rule": rule,
     "variants": R["variants"],
+    "free_split": R["free_split"],
     "bootstrap": R["bootstrap"],
     "history": R["history"],
     "correlations": R["correlations"],

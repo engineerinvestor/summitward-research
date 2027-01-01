@@ -12,6 +12,7 @@ Writes: output/results.json, output/output.txt
 
 from __future__ import annotations
 
+import hashlib
 import json
 import sys
 import time
@@ -53,8 +54,8 @@ FUNDS = [*US, *X]
 TICKERS = [*FUNDS, "VTI", "VXUS", "VEA", "AVGE", "AVGV"]
 REGION_W = {"us": 0.6, "x": 0.4}
 CORE_W, SMALL_W = 0.7, 0.3
-SOURCES = {"core": 0.70, "small": 0.30, "proportional": 1.00}  # largest sleeve
-CAP = 0.50
+SOURCES = ("core", "small", "proportional")
+CAP = 0.50  # no sleeve above half the portfolio is considered
 GRID = np.round(np.arange(0, CAP + 1e-9, 0.001), 3)
 BELIEFS = ["zero", "since_2002", "quarter", "half", "full"]
 HEADLINE = ("VFMO", "IMTM")
@@ -300,6 +301,12 @@ def swap(
     return vec(w)
 
 
+def room(a: np.ndarray, d: np.ndarray) -> float:
+    """Largest sleeve the mix can pay for before a fund it sells runs out."""
+    sold = d < 0
+    return round(float((a[sold] / -d[sold]).min()), 9)
+
+
 # --------------------------------------------------- the model's moments
 def load_matrix(fit: dict[str, dict]) -> np.ndarray:
     """Funds x 12 factors (US six, then ex-US six)."""
@@ -365,8 +372,9 @@ def solve(B, V, surprises, sponsor, pair, source, **kw) -> dict:
     a = base_mix(sponsor)
     d = swap(sponsor, pair, source, only=kw.pop("only", None))
     vA, cAD, vD = a @ V @ a, a @ V @ d, d @ V @ d
-    cap = SOURCES[source]
+    cap = room(a, d)
     out = {
+        "limit": min(cap, CAP),
         "te_now": float(np.sqrt(vA)),
         "te_swap": float(np.sqrt(vD)),
         "corr_swap_tilt": float(cAD / np.sqrt(vA * vD)),
@@ -396,6 +404,8 @@ def solve(B, V, surprises, sponsor, pair, source, **kw) -> dict:
                 if s / 100 <= cap
             },
         }
+        if (a + w * d).min() < -1e-9:
+            raise ValueError((sponsor, pair, source, bel, w, "sells more than it holds"))
     b = out["beliefs"]
     worth = b["half"]["mu_swap"] > 0
     out["worth_it"] = bool(worth)
@@ -405,6 +415,34 @@ def solve(B, V, surprises, sponsor, pair, source, **kw) -> dict:
     lo, hi = b["zero"]["mu_swap"], b["full"]["mu_swap"]
     out["break_even_share"] = float(-lo / (hi - lo))
     return out
+
+
+def free_split(B, V, surprises, sponsor, belief) -> dict:
+    """Best US and international sleeves from core funds when the 60/40 split is
+    dropped. Added after the results were seen; see README."""
+    a = base_mix(sponsor)
+    mu = fund_mu(B, belief, surprises)
+    du, dx = (swap(sponsor, HEADLINE, "core", only=r) for r in ("us", "x"))
+    u = np.arange(0, room(a, du) + 1e-9, 0.001)[:, None]
+    x = np.arange(0, room(a, dx) + 1e-9, 0.001)[None, :]
+    gain = u * (du @ mu) + x * (dx @ mu)
+    var = (
+        a @ V @ a
+        + 2 * u * (a @ V @ du)
+        + 2 * x * (a @ V @ dx)
+        + u**2 * (du @ V @ du)
+        + x**2 * (dx @ V @ dx)
+        + 2 * u * x * (du @ V @ dx)
+    )
+    ratio = (a @ mu + gain) / np.sqrt(var)
+    i, j = np.unravel_index(int(ratio.argmax()), ratio.shape)
+    return {
+        "us": float(u[i, 0]),
+        "x": float(x[0, j]),
+        "ratio": float(ratio[i, j]),
+        "gain": float(gain[i, j]),
+        "te": float(np.sqrt(var[i, j])),
+    }
 
 
 # ------------------------------------------------------------- bootstrap
@@ -483,7 +521,7 @@ def bootstrap(surp: dict[str, dict], sizes: dict[str, int]) -> dict:
             vA = np.einsum("f,dfg,g->d", a, V, a)[:, None]
             cAD = np.einsum("f,dfg,g->d", a, V, d)[:, None]
             vD = np.einsum("f,dfg,g->d", d, V, d)[:, None]
-            g = GRID[GRID <= min(SOURCES[src], CAP) + 1e-9]
+            g = GRID[GRID <= min(room(a, d), CAP) + 1e-9]
             for bel, mu in mus.items():
                 r = ratio_curve((mu @ a)[:, None], (mu @ d)[:, None], vA, cAD, vD, g)
                 w = g[np.argmax(r, axis=1)]
@@ -671,7 +709,7 @@ def sharpe_best(sponsor: str, pair, source: str, surprises: np.ndarray) -> dict:
     for bel in ("zero", "quarter", "half"):
         mu = fund_mu(B, bel, surprises, market=True)
         w, r = best(
-            a @ mu, d @ mu, a @ V @ a, a @ V @ d, d @ V @ d, SOURCES[source]
+            a @ mu, d @ mu, a @ V @ a, a @ V @ d, d @ V @ d, room(a, d)
         )
         out[bel] = {
             "best": w,
@@ -692,8 +730,25 @@ def rounded(x, nd=4):
     return x
 
 
+def input_record() -> dict:
+    """When prices were downloaded, and a checksum of each fund's monthly returns.
+    The prices are not committed, and Yahoo revises them over time."""
+    when = (CACHE / "yahoo_daily.csv").stat().st_mtime
+    out = {"prices_retrieved": time.strftime("%Y-%m-%d", time.localtime(when))}
+    out["monthly_returns_sha256"] = {
+        t: hashlib.sha256(
+            "\n".join(
+                f"{d:%Y-%m} {v:.5f}" for d, v in rets[t].loc[:END].dropna().items()
+            ).encode()
+        ).hexdigest()
+        for t in TICKERS
+    }
+    return out
+
+
 def main() -> None:
     gate()
+    RES["inputs"] = input_record()
     fit, surp = main_fit(), surprise()
     s_vec = np.array([surp[t]["shrunk"] for t in FUNDS])
     s_zero = np.zeros(len(FUNDS))
@@ -833,6 +888,18 @@ def main() -> None:
                 say(
                     f"  {sponsor:11s} {source:12s} {name:26s} {r['suggested']:3d} / {r['ceiling']:3d}"
                     f"   {100 * r['beliefs']['quarter']['best']:.1f} / {100 * r['beliefs']['half']['best']:.1f}"
+                )
+
+    say("\nBest sleeve when the US and international parts are sized separately")
+    RES["free_split"] = {}
+    for sponsor in SPONSORS:
+        for name, sv in (("base", s_vec), ("no_surprise", s_zero)):
+            for bel in ("quarter", "since_2002", "half"):
+                f = free_split(B, V, sv, sponsor, bel)
+                RES["free_split"][f"{sponsor}|{name}|{bel}"] = f
+                say(
+                    f"  {sponsor:11s} {name:12s} {bel:10s} VFMO {100 * f['us']:.1f} IMTM {100 * f['x']:.1f}"
+                    f" ratio {f['ratio']:.4f} gain {f['gain']:+.3f} TE {f['te']:.2f}"
                 )
 
     say("\nResampled inputs")
