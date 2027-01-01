@@ -26,6 +26,12 @@
     "medianBalanceOwners": 60300.0
   },
   "sampleTop01": 230,
+  "sameWealth": {
+    "from": 750000,
+    "to": 1250000,
+    "householdsM": 11.604,
+    "sample": 312
+  },
   "balanceBuckets": [
     {
       "over": 0,
@@ -370,6 +376,30 @@
     "exempt5000000.levyPctNetWorth.top01": {
       "value": 0.00713048,
       "se": 0.00297609
+    },
+    "sameWealth.billP10": {
+      "value": 0.0,
+      "se": 0.0
+    },
+    "sameWealth.billP25": {
+      "value": 372.0,
+      "se": 141.428
+    },
+    "sameWealth.billP50": {
+      "value": 2150.0,
+      "se": 255.963
+    },
+    "sameWealth.billP75": {
+      "value": 4158.0,
+      "se": 173.234
+    },
+    "sameWealth.billP90": {
+      "value": 5452.0,
+      "se": 123.816
+    },
+    "sameWealth.noAccount": {
+      "value": 0.167658,
+      "se": 0.0162562
     }
   },
   "dfa": {

@@ -46,6 +46,9 @@ INCOME_GROUPS = (
 )
 EXEMPTIONS = (0, 250_000, 500_000, 1_000_000, 2_000_000, 5_000_000)
 BALANCE_EDGES = (0, 100_000, 500_000, 1_000_000, 2_000_000, np.inf)
+# Households with about the same net worth, to see how far their bills differ.
+SAME_WEALTH = (750_000, 1_250_000)
+BILL_QUANTILES = (0.1, 0.25, 0.5, 0.75, 0.9)
 
 
 def fetch(url: str) -> zipfile.ZipFile:
@@ -108,6 +111,10 @@ def stats(nw, ret, age, inc, w) -> dict[str, float]:
             out[f"exempt{e}.levyPctNetWorth.{name}"] = (
                 100 * RATE * b[m].sum() / wn[m].sum()
             )
+    near = (nw >= SAME_WEALTH[0]) & (nw <= SAME_WEALTH[1])
+    for q, bill in zip(BILL_QUANTILES, wquant(ret[near], w[near], BILL_QUANTILES)):
+        out[f"sameWealth.billP{100 * q:.0f}"] = RATE * bill
+    out["sameWealth.noAccount"] = w[near & (ret <= 0)].sum() / w[near].sum()
     return out
 
 
@@ -168,6 +175,8 @@ def main() -> None:
     ilo, ihi = wquant(inc, w, (0.2, 0.8))
     mid = (inc >= ilo) & (inc < ihi) & own
 
+    near = (nw >= SAME_WEALTH[0]) & (nw <= SAME_WEALTH[1])
+
     f = fetch(DFA)
     name = next(n for n in f.namelist() if "networth-levels-detail" in n)
     q = pd.read_csv(f.open(name))
@@ -195,6 +204,12 @@ def main() -> None:
             "medianBalanceOwners": float(wquant(ret[mid], w[mid], 0.5)),
         },
         "sampleTop01": int((g == 4).sum() / 5),
+        "sameWealth": {
+            "from": SAME_WEALTH[0],
+            "to": SAME_WEALTH[1],
+            "householdsM": w[near].sum() / 1e6,
+            "sample": int(near.sum() / 5),
+        },
         "balanceBuckets": buckets,
         "estimates": {
             k: {"value": float(e), "se": float(s)} for k, e, s in zip(keys, est, se)
