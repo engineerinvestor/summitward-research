@@ -1,0 +1,381 @@
+{
+  "source": "Federal Reserve, 2025 Survey of Consumer Finances, public data",
+  "households": 4360,
+  "replicates": 999,
+  "ratePct": 1.0,
+  "cutoffs": {
+    "p50": 216100.0,
+    "p90": 2538520.0,
+    "p99": 16269700.0,
+    "p999": 63983000.0
+  },
+  "medianBalanceOwners": 106000.0,
+  "meanBalanceOwners": 451118.0,
+  "medianNetWorth": 216100.0,
+  "ownersM": 74.0649,
+  "medianLevyOwnersByGroup": {
+    "bottom50": 200.0,
+    "p50to90": 1640.0,
+    "p90to99": 13500.0,
+    "p99to999": 18800.0,
+    "top01": 13900.0
+  },
+  "middle60": {
+    "incomeFrom": 40054.1,
+    "incomeTo": 174595.0,
+    "medianBalanceOwners": 60300.0
+  },
+  "sampleTop01": 230,
+  "balanceBuckets": [
+    {
+      "over": 0,
+      "upTo": 100000,
+      "shareOfOwners": 0.490631,
+      "shareOfLevy": 0.0365672
+    },
+    {
+      "over": 100000,
+      "upTo": 500000,
+      "shareOfOwners": 0.290665,
+      "shareOfLevy": 0.156892
+    },
+    {
+      "over": 500000,
+      "upTo": 1000000,
+      "shareOfOwners": 0.09514,
+      "shareOfLevy": 0.150283
+    },
+    {
+      "over": 1000000,
+      "upTo": 2000000,
+      "shareOfOwners": 0.0701494,
+      "shareOfLevy": 0.218986
+    },
+    {
+      "over": 2000000,
+      "upTo": null,
+      "shareOfOwners": 0.0534143,
+      "shareOfLevy": 0.437272
+    }
+  ],
+  "estimates": {
+    "levyShare.bottom50": {
+      "value": 0.0234666,
+      "se": 0.00149509
+    },
+    "wealthShare.bottom50": {
+      "value": 0.0213022,
+      "se": 0.000918069
+    },
+    "levyPctNetWorth.bottom50": {
+      "value": 0.221345,
+      "se": 0.0109006
+    },
+    "levyShare.p50to90": {
+      "value": 0.327474,
+      "se": 0.0123429
+    },
+    "wealthShare.p50to90": {
+      "value": 0.257671,
+      "se": 0.00683754
+    },
+    "levyPctNetWorth.p50to90": {
+      "value": 0.255365,
+      "se": 0.00738774
+    },
+    "levyShare.p90to99": {
+      "value": 0.533317,
+      "se": 0.0146728
+    },
+    "wealthShare.p90to99": {
+      "value": 0.407183,
+      "se": 0.00809649
+    },
+    "levyPctNetWorth.p90to99": {
+      "value": 0.263173,
+      "se": 0.0108982
+    },
+    "levyShare.p99to999": {
+      "value": 0.104183,
+      "se": 0.0124559
+    },
+    "wealthShare.p99to999": {
+      "value": 0.192318,
+      "se": 0.0058867
+    },
+    "levyPctNetWorth.p99to999": {
+      "value": 0.108791,
+      "se": 0.0126921
+    },
+    "levyShare.top01": {
+      "value": 0.0115592,
+      "se": 0.00242086
+    },
+    "wealthShare.top01": {
+      "value": 0.121525,
+      "se": 0.00753303
+    },
+    "levyPctNetWorth.top01": {
+      "value": 0.0191302,
+      "se": 0.00437639
+    },
+    "top10LevyShare": {
+      "value": 0.649059,
+      "se": 0.01272
+    },
+    "rateRatio": {
+      "value": 13.4766,
+      "se": 3.20932
+    },
+    "under65LevyShare": {
+      "value": 0.559607,
+      "se": 0.0198311
+    },
+    "under55LevyShare": {
+      "value": 0.26571,
+      "se": 0.0141023
+    },
+    "age65Top10LevyShare": {
+      "value": 0.332613,
+      "se": 0.0202917
+    },
+    "age55Top10LevyShare": {
+      "value": 0.527569,
+      "se": 0.0171497
+    },
+    "age65.levyPctNetWorth.bottom50": {
+      "value": 0.0485325,
+      "se": 0.0154884
+    },
+    "age65.levyPctNetWorth.p50to90": {
+      "value": 0.210757,
+      "se": 0.0127427
+    },
+    "age65.levyPctNetWorth.p90to99": {
+      "value": 0.283702,
+      "se": 0.0170237
+    },
+    "age65.levyPctNetWorth.p99to999": {
+      "value": 0.106189,
+      "se": 0.0153837
+    },
+    "age65.levyPctNetWorth.top01": {
+      "value": 0.0195643,
+      "se": 0.00627729
+    },
+    "levyPctIncome.q1": {
+      "value": 0.438196,
+      "se": 0.0897731
+    },
+    "levyPctIncome.q2": {
+      "value": 0.611947,
+      "se": 0.0962725
+    },
+    "levyPctIncome.q3": {
+      "value": 0.981169,
+      "se": 0.116861
+    },
+    "levyPctIncome.q4": {
+      "value": 1.62299,
+      "se": 0.122938
+    },
+    "levyPctIncome.p80to90": {
+      "value": 1.98164,
+      "se": 0.136421
+    },
+    "levyPctIncome.p90to99": {
+      "value": 2.9355,
+      "se": 0.16018
+    },
+    "levyPctIncome.p99to999": {
+      "value": 1.5219,
+      "se": 0.221091
+    },
+    "levyPctIncome.top01": {
+      "value": 0.353171,
+      "se": 0.0527107
+    },
+    "top20IncomeLevyShare": {
+      "value": 0.721919,
+      "se": 0.0175125
+    },
+    "middle60IncomeLevyShare": {
+      "value": 0.269427,
+      "se": 0.0172352
+    },
+    "ownShare": {
+      "value": 0.548777,
+      "se": 0.00846169
+    },
+    "revenueB": {
+      "value": 334.12,
+      "se": 13.0849
+    },
+    "exempt250000.revenueB": {
+      "value": 238.708,
+      "se": 11.5701
+    },
+    "exempt250000.payersM": {
+      "value": 24.9461,
+      "se": 0.872961
+    },
+    "exempt250000.top10Share": {
+      "value": 0.791,
+      "se": 0.0137546
+    },
+    "exempt250000.top01Share": {
+      "value": 0.0150515,
+      "se": 0.00338375
+    },
+    "exempt250000.levyPctNetWorth.p50to90": {
+      "value": 0.116418,
+      "se": 0.00660378
+    },
+    "exempt250000.levyPctNetWorth.p90to99": {
+      "value": 0.226094,
+      "se": 0.0105066
+    },
+    "exempt250000.levyPctNetWorth.p99to999": {
+      "value": 0.100384,
+      "se": 0.0126053
+    },
+    "exempt250000.levyPctNetWorth.top01": {
+      "value": 0.0177966,
+      "se": 0.00430938
+    },
+    "exempt500000.revenueB": {
+      "value": 188.49,
+      "se": 10.2664
+    },
+    "exempt500000.payersM": {
+      "value": 16.1983,
+      "se": 0.704279
+    },
+    "exempt500000.top10Share": {
+      "value": 0.869528,
+      "se": 0.0130117
+    },
+    "exempt500000.top01Share": {
+      "value": 0.0177541,
+      "se": 0.00427988
+    },
+    "exempt500000.levyPctNetWorth.p50to90": {
+      "value": 0.0573898,
+      "se": 0.00519694
+    },
+    "exempt500000.levyPctNetWorth.p90to99": {
+      "value": 0.19315,
+      "se": 0.0100695
+    },
+    "exempt500000.levyPctNetWorth.p99to999": {
+      "value": 0.0929706,
+      "se": 0.0124544
+    },
+    "exempt500000.levyPctNetWorth.top01": {
+      "value": 0.0165754,
+      "se": 0.00424962
+    },
+    "exempt1000000.revenueB": {
+      "value": 127.751,
+      "se": 8.45599
+    },
+    "exempt1000000.payersM": {
+      "value": 9.15173,
+      "se": 0.494285
+    },
+    "exempt1000000.top10Share": {
+      "value": 0.956539,
+      "se": 0.00875719
+    },
+    "exempt1000000.top01Share": {
+      "value": 0.0228789,
+      "se": 0.00631206
+    },
+    "exempt1000000.levyPctNetWorth.p50to90": {
+      "value": 0.0129573,
+      "se": 0.00248662
+    },
+    "exempt1000000.levyPctNetWorth.p90to99": {
+      "value": 0.138445,
+      "se": 0.00903965
+    },
+    "exempt1000000.levyPctNetWorth.p99to999": {
+      "value": 0.0797342,
+      "se": 0.0120238
+    },
+    "exempt1000000.levyPctNetWorth.top01": {
+      "value": 0.0144731,
+      "se": 0.00413958
+    },
+    "exempt2000000.revenueB": {
+      "value": 66.9788,
+      "se": 6.26214
+    },
+    "exempt2000000.payersM": {
+      "value": 3.95612,
+      "se": 0.293089
+    },
+    "exempt2000000.top10Share": {
+      "value": 1.0,
+      "se": 1.2447e-16
+    },
+    "exempt2000000.top01Share": {
+      "value": 0.0353046,
+      "se": 0.0114908
+    },
+    "exempt2000000.levyPctNetWorth.p50to90": {
+      "value": 0.0,
+      "se": 0.0
+    },
+    "exempt2000000.levyPctNetWorth.p90to99": {
+      "value": 0.067658,
+      "se": 0.00696572
+    },
+    "exempt2000000.levyPctNetWorth.p99to999": {
+      "value": 0.0586894,
+      "se": 0.0111887
+    },
+    "exempt2000000.levyPctNetWorth.top01": {
+      "value": 0.0117027,
+      "se": 0.0038104
+    },
+    "exempt5000000.revenueB": {
+      "value": 15.1663,
+      "se": 3.25783
+    },
+    "exempt5000000.payersM": {
+      "value": 0.665819,
+      "se": 0.110098
+    },
+    "exempt5000000.top10Share": {
+      "value": 1.0,
+      "se": 2.06098e-16
+    },
+    "exempt5000000.top01Share": {
+      "value": 0.0968558,
+      "se": 0.0453352
+    },
+    "exempt5000000.levyPctNetWorth.p50to90": {
+      "value": 0.0,
+      "se": 0.0
+    },
+    "exempt5000000.levyPctNetWorth.p90to99": {
+      "value": 0.00860308,
+      "se": 0.00206865
+    },
+    "exempt5000000.levyPctNetWorth.p99to999": {
+      "value": 0.0246315,
+      "se": 0.00991718
+    },
+    "exempt5000000.levyPctNetWorth.top01": {
+      "value": 0.00713048,
+      "se": 0.00297609
+    }
+  },
+  "dfa": {
+    "date": "2026:Q3",
+    "dbEntitlementsT": 18.5852,
+    "dcEntitlementsT": 14.3201,
+    "dcShareTop01": 0.01185
+  }
+}
